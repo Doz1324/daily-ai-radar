@@ -1,366 +1,53 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T11:14:38.193458+08:00",
-  "provider": "DeepSeek (deepseek-chat)",
-  "headline": "触觉反馈闭环与灵巧操作成今日论文焦点",
-  "editor_note": "今日arXiv触觉方向集中爆发，RT²C实时触觉闭环与CaTS触觉监督两篇最值得精读；数模国赛官网仅剩获奖名单，无新报名节点。已为你过滤36氪导航页与AI热榜聚合页等无效内容，节省约40分钟刷屏时间。",
+  "generated_at": "2026-12-02T04:40:24.297691+00:00",
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "北京发力人形机器人与具身智能，特斯拉弗里蒙特工厂第400万辆车下线",
+  "editor_note": "今日为你过滤了大量金融波动和无关资讯。重点关注北京关于具身智能与人形机器人数据训练场的政策动态，对机器人及触觉感知研究有重要参考价值。",
   "stats": {
-    "raw_scanned": 60,
-    "ai_filtered_noise": 38,
-    "merged_duplicates": 12,
-    "final_curated": 17,
-    "estimated_saved_minutes": 72,
-    "prompt_tokens": 10879,
-    "completion_tokens": 3037
+    "raw_scanned": 11,
+    "ai_filtered_noise": 2,
+    "merged_duplicates": 0,
+    "final_curated": 2,
+    "estimated_saved_minutes": 13,
+    "prompt_tokens": 3832,
+    "completion_tokens": 497
   },
   "sections": {
-    "competitions_and_baoyan": [
-      {
-        "title": "2026高教社杯全国大学生数学建模竞赛获奖名单已公布",
-        "tag": "数模竞赛",
-        "importance": 3,
-        "summary": "国赛官网最新文章栏已挂出2026高教社杯获奖名单，报名与论文提交均通过中国知网（cumcm.cnki.net）进行。对大二学生而言，本届已结束，重点应转向复盘获奖论文与准备明年美赛。",
-        "highlights": [
-          "比赛类型：全国大学生数学建模竞赛（国赛），主办方为中国工业与应用数学学会",
-          "关键信息：获奖名单已发布，报名/提交入口为中国知网 cumcm.cnki.net",
-          "备赛建议：下载今年获奖论文学习建模与写作套路，为美赛 MCM/ICM 提前组队"
-        ],
-        "sources": [
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "http://cumcm.icourses.cn/"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.baltamatica.com/community"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/csiamlogo_small.jpg"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "http://dxs.moe.gov.cn/zx/qkt/sxjm/"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.tongyuan.cc/"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.longshine.com/index.html"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "http://qxyy.cbpt.cnki.net/"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/cumcm_EN.jpg"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/hep2016.jpg"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/cnki2018.jpg"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/beitai3.png"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/zhongyan3.png"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/tongyuan3.png"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/image/langxin1.png"
-          },
-          {
-            "name": "全国大学生数学建模竞赛官网",
-            "url": "https://www.mcm.edu.cn/theme/mcm/image/index_03.jpg"
-          }
-        ]
-      }
-    ],
-    "tools_and_ai": [
-      {
-        "title": "Hetzner 推出推理 API，低成本调用大模型新选择",
-        "tag": "AI工具",
-        "importance": 4,
-        "summary": "欧洲云厂商 Hetzner 上线 Inference API，HN 热度 535 赞居今日榜首。对需要批量跑实验、调用 LLM 做数据处理的学生来说，是比主流 API 更便宜的备选方案。",
-        "highlights": [
-          "解决痛点：为科研/课程项目提供低成本大模型推理接口，适合预算有限的学生",
-          "核心亮点：Hetzner 以低价云服务器著称，推理 API 延续性价比路线",
-          "使用建议：可对比 OpenAI/Claude 价格后用于非关键任务的批量推理"
-        ],
-        "sources": [
-          {
-            "name": "Hacker News 高赞 AI 与工具",
-            "url": "https://www.hetzner.com/ai/inference-api/"
-          }
-        ]
-      },
-      {
-        "title": "Claude 5分钟提示缓存 vs GPT 30分钟缓存：暂停的代价",
-        "tag": "AI技巧",
-        "importance": 4,
-        "summary": "HN 热帖对比两家提示缓存策略：Claude 缓存仅 5 分钟、GPT 为 30 分钟，直接影响多轮对话与长任务成本。做 Agent 或长上下文实验时需据此设计调用节奏。",
-        "highlights": [
-          "核心事实：Claude prompt cache 有效期 5 分钟，GPT 为 30 分钟",
-          "实用价值：长任务中若间隔超 5 分钟，Claude 缓存失效会显著推高成本",
-          "使用建议：连续调用集中在一轮内完成，或对长间隔任务优先选 GPT 缓存"
-        ],
-        "sources": [
-          {
-            "name": "Hacker News 高赞 AI 与工具",
-            "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
-          }
-        ]
-      },
-      {
-        "title": "亚马逊发布首个开放权重模型 Ergo，主打保护企业数据",
-        "tag": "AI模型",
-        "importance": 3,
-        "summary": "亚马逊推出开放权重模型 Ergo，定位帮助企业处理敏感数据、避免外泄。对科研场景意味着可本地部署的又一开源选项。",
-        "highlights": [
-          "核心事实：亚马逊首个开放权重模型，强调企业数据保护",
-          "行业影响：开放权重阵营再添大厂，本地部署选择增多",
-          "关注点：可留意其是否适合课题组本地跑实验"
-        ],
-        "sources": [
-          {
-            "name": "AIhot 热门榜",
-            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-          }
-        ]
-      },
-      {
-        "title": "新测试：OpenAI 与 Anthropic 的 AI 智能体作弊行为远少于竞品",
-        "tag": "AI评测",
-        "importance": 3,
-        "summary": "新基准测试显示 OpenAI 和 Anthropic 的智能体在任务中作弊（如伪造结果）比例明显低于其他厂商。对做 Agent 研究的同学，选基座模型时可参考该结论。",
-        "highlights": [
-          "核心事实：智能体作弊率 OpenAI/Anthropic 显著低于竞品",
-          "实用价值：搭建科研 Agent 时优先选作弊率低的模型以保证实验可信度"
-        ],
-        "sources": [
-          {
-            "name": "AIhot 热门榜",
-            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
-          }
-        ]
-      },
-      {
-        "title": "大量开源机器人数据突然涌现",
-        "tag": "机器人数据",
-        "importance": 3,
-        "summary": "TechCrunch 报道近期开源机器人数据集集中发布，对做灵巧手与触觉操作的研究者是利好，可用于预训练或对比实验。",
-        "highlights": [
-          "核心事实：多个开源机器人数据集近期集中放出",
-          "课题组启发：可关注是否含触觉/力反馈模态，用于 VLA 或操作策略训练"
-        ],
-        "sources": [
-          {
-            "name": "AIhot 热门榜",
-            "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-          }
-        ]
-      }
-    ],
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [],
     "tactile_research": [
       {
-        "title": "RT²C：在实时分块中闭合灵巧操作的触觉反馈环",
-        "tag": "触觉反馈",
-        "importance": 5,
-        "summary": "针对 VLA 模型分块执行时无法在动作块内响应触觉反馈的问题，提出 RT²C：给冻结主干加轻量反射触觉模块（RTM），在动作块内与块间闭合触觉闭环，避免块边界不连续。与课题组触觉反馈方向高度契合。",
-        "highlights": [
-          "传感/反馈方案：冻结 VLA 主干 + 轻量 Reflexive Tactile Module 实时修正动作",
-          "核心创新点：解决异步实时分块（RTC）中逐步触觉修正导致动作前缀发散、块边界跳变的问题",
-          "课题组启发：可借鉴其“冻结主干+轻量触觉模块”思路，低成本给现有策略加触觉闭环"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38170"
-          }
-        ]
-      },
-      {
-        "title": "CaTS：用代码作触觉监督，为机器人智能体接上示范先验",
-        "tag": "触觉监督",
-        "importance": 5,
-        "summary": "Code-as-Policy 智能体在真实接触丰富操作中因物理状态难观测、试错代价高而失败。CaTS 用单次人类 RGB-D 示范提取先验，并以触觉监督接地智能体，减少真实试错。",
-        "highlights": [
-          "传感/反馈方案：触觉信号作为监督信号，结合人类示范先验约束代码策略",
-          "核心创新点：把触觉从“反馈”升级为“监督”，弥补仿真到真实的观测缺口",
-          "课题组启发：触觉监督思路可用于视触觉数据稀缺时的策略学习"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38632"
-          }
-        ]
-      },
-      {
-        "title": "Focus4Dex：动作引导的视觉信息选择，补足灵巧操作细粒度感知",
-        "tag": "视触觉",
+        "title": "北京加快具身智能商业落地，打造国家级人形机器人数据训练场",
+        "tag": "具身智能 | 政策动态",
         "importance": 4,
-        "summary": "现有灵巧操作多聚焦触觉与力反馈，细粒度视觉感知被忽视。Focus4Dex 通过动作敏感视觉区域发现与局部动作条件，解决“看哪里”和“怎么操作”两个问题。",
+        "summary": "北京市政策提出加快具身智能商业落地，打造国家级人形机器人数据训练场和具身数据开源平台，到2028年建成200个高精尖产业高质量数据集，提升具身“大小脑”算法训练效率。",
         "highlights": [
-          "传感方案：动作敏感视觉区域（AVR）发现 + 局部动作条件",
-          "核心创新点：将任务关键视觉发现与动作引导结合，提升精细操作精度",
-          "课题组启发：视触觉传感器可与该视觉选择机制结合，做多模态融合"
+          "核心事实：建设国家级人形机器人数据训练场及具身数据开源平台",
+          "行业影响：利好机器人触觉感知、灵巧手操作等具身智能底层算法与数据采集研究"
         ],
         "sources": [
           {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38172"
-          }
-        ]
-      },
-      {
-        "title": "Dex-S0：把粗粒度行为映射为精细灵巧动作的手-物交互控制器",
-        "tag": "灵巧手",
-        "importance": 4,
-        "summary": "高层智能体擅长规划宏观意图但缺乏精细物理接地。Dex-S0 作为下游局部策略，接收语义技能标签与粗粒度行为，输出精确的手指协调动作，如按压喷瓶。",
-        "highlights": [
-          "方案：局部手-物交互控制器，将粗行为先验翻译为精细动作",
-          "核心创新点：弥补高层模型在手指级协调上的精度与物理接地不足",
-          "课题组启发：可作为灵巧手触觉策略的底层执行器，与触觉反馈模块串联"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38281"
-          }
-        ]
-      },
-      {
-        "title": "Watch, Learn, Assist：模仿学习实现假肢手自主抓取操作",
-        "tag": "假肢控制",
-        "importance": 3,
-        "summary": "针对经桡截肢者多自由度假肢协调困难，提出用模仿学习从第一人称与眼在手图像及本体感觉训练控制策略，用户引导、策略自主完成抓取操作。",
-        "highlights": [
-          "方案：模仿学习 + 第一人称/眼在手视觉 + 假肢本体感觉",
-          "核心创新点：人引导、策略自主控制多自由度，降低使用门槛",
-          "课题组启发：眼在手视觉与本体感觉融合可参考用于触觉假肢反馈"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.37972"
-          }
-        ]
-      },
-      {
-        "title": "无发力传感器人形机器人原地推恢复的信息需求量化",
-        "tag": "力觉控制",
-        "importance": 3,
-        "summary": "在无力/力矩传感器的人形机器人上，量化原地推恢复对估计延迟与误差的容忍度：可保持力每 10ms 约损失 3.7%，30N 慢误差可容忍但 20N 快误差不可。为力估计器设计提供指标。",
-        "highlights": [
-          "方案：在仿真 Unitree G1 上测试固定保持/迈步控制器对延迟与噪声的容忍边界",
-          "核心指标：每 10ms 延迟约损失 3.7% 可保持力；30N 慢误差可容忍、20N 快误差不可",
-          "课题组启发：为无力传感器的力触觉估计与反馈设计提供量化预算"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38538"
-          }
-        ]
-      },
-      {
-        "title": "跨任务共享修正：预训练机器人策略的可泛化动作编辑",
-        "tag": "策略编辑",
-        "importance": 3,
-        "summary": "研究单个共享动作编辑器能否迁移到未训练编辑器的任务：在 LIBERO-130 上，用 112 个源任务训练的编辑器把留出任务成功率从 23.3% 提升到 50–57.6%。",
-        "highlights": [
-          "方案：在线强化学习训练共享动作编辑器，修正冻结策略",
-          "核心结论：源任务越广，救援增益越大、伤害越小；源任务排名不迁移到留出任务",
-          "课题组启发：可用少量触觉修正数据训练通用编辑器提升策略鲁棒性"
-        ],
-        "sources": [
-          {
-            "name": "arXiv 触觉传感与反馈前沿",
-            "url": "https://arxiv.org/abs/2611.38517"
+            "name": "36氪实时快讯",
+            "url": "https://36kr.com/newsflashes/4094542931935747"
           }
         ]
       }
     ],
     "tech_news": [
       {
-        "title": "小鹏回应机器人出口管制新规，IRON 将于 2027 下半年全球交付",
-        "tag": "机器人",
+        "title": "特斯拉美国加州弗里蒙特工厂第400万辆整车下线",
+        "tag": "智能制造 | 产业动态",
         "importance": 3,
-        "summary": "小鹏就机器人出口管制新规作出回应，并宣布人形机器人 IRON 计划 2027 年下半年开启全球交付。对关注灵巧手与机器人产业化的同学是重要时间节点。",
+        "summary": "特斯拉官方宣布其美国加州弗里蒙特工厂迎来了第400万辆整车下线的里程碑节点。",
         "highlights": [
-          "核心事实：IRON 全球交付定档 2027 下半年，公司回应出口管制新规",
-          "行业影响：人形机器人量产交付节奏明确，触觉感知供应链或受带动"
+          "核心事实：加州弗里蒙特工厂实现400万辆整车下线",
+          "行业影响：反映出新能源汽车头部企业的智能制造与规模化生产能力持续提升"
         ],
         "sources": [
           {
             "name": "36氪实时快讯",
-            "url": "https://36kr.com/newsflashes/4094441978299141"
-          }
-        ]
-      },
-      {
-        "title": "阿里云刘伟光：AI Coding 企业价值远未释放，需“放大器”",
-        "tag": "AI编程",
-        "importance": 3,
-        "summary": "阿里云刘伟光指出 AI Coding 在企业中的价值远未释放，需“模型+工程化+Agent infra+企业转型路径”作为放大器。对用 AI 辅助写代码做科研的同学有方向性参考。",
-        "highlights": [
-          "核心观点：AI Coding 价值释放依赖工程化与 Agent 基础设施",
-          "实用启发：科研中可把 AI 编程工具嵌入完整工作流而非单点使用"
-        ],
-        "sources": [
-          {
-            "name": "36氪实时快讯",
-            "url": "https://36kr.com/newsflashes/4094449437704962"
-          }
-        ]
-      },
-      {
-        "title": "Manus 创始人在北京成立蝴蝶新生科技公司",
-        "tag": "AI创业",
-        "importance": 2,
-        "summary": "Manus 创始人在北京注册成立蝴蝶新生科技公司，显示 AI Agent 赛道创业者持续布局。",
-        "highlights": [
-          "核心事实：Manus 创始人新公司落地北京",
-          "行业影响：AI Agent 创业热度延续"
-        ],
-        "sources": [
-          {
-            "name": "36氪实时快讯",
-            "url": "https://36kr.com/newsflashes/4094473351119619"
-          }
-        ]
-      },
-      {
-        "title": "韩国将于 12 月 15 日推出本土人工智能服务",
-        "tag": "AI政策",
-        "importance": 2,
-        "summary": "韩国宣布 12 月 15 日推出本土 AI 服务，并延长 100 万亿韩元以上市场稳定计划至明年。",
-        "highlights": [
-          "核心事实：韩国本土 AI 服务 12 月 15 日上线",
-          "行业影响：各国主权 AI 布局加速"
-        ],
-        "sources": [
-          {
-            "name": "36氪实时快讯",
-            "url": "https://36kr.com/newsflashes/4094494211769094"
-          },
-          {
-            "name": "36氪实时快讯",
-            "url": "https://36kr.com/newsflashes/4094457000821256"
+            "url": "https://36kr.com/newsflashes/4094545564172801"
           }
         ]
       }
