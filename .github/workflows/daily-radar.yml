@@ -1,0 +1,95 @@
+name: Daily AI Radar
+
+on:
+  # 1. 每天早上自动运行：UTC 23:45 = 北京时间 07:45 启动（约 08:00 准点推送到微信）
+  schedule:
+    - cron: "45 23 * * *"
+    # 如到大赛报名季需开启白天重点巡检（北京时间 12:30 与 18:30），取消下一行注释即可：
+    # - cron: "30 4,10 * * *"
+
+  # 2. 支持在 GitHub Actions 页面手动一键触发测试
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "运行模式 (daily=每日全量早报, watch=重点竞赛巡检, demo=演示数据)"
+        required: true
+        default: "daily"
+        type: choice
+        options:
+          - daily
+          - watch
+          - demo
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "daily-ai-radar"
+  cancel-in-progress: false
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install lightweight dependencies
+        run: pip install -r requirements.txt
+
+      - name: Determine execution mode
+        id: calc_mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "30 4,10 * * *" ]; then
+            echo "mode=watch" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=daily" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run AI Radar pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ secrets.DEEPSEEK_MODEL }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
+          WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
+          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL }}
+          TWITTER_API_IO_KEY: ${{ secrets.TWITTER_API_IO_KEY }}
+        run: python src/main.py --mode "${{ steps.calc_mode.outputs.mode }}"
+
+      - name: Commit updated archive & seen_ids state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/
+          if git diff --cached --quiet; then
+            echo "No new data changes to commit."
+          else
+            git commit -m "chore(data): update radar archive $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./web"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

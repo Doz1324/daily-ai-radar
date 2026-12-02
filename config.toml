@@ -1,0 +1,164 @@
+# ==============================================================================
+# Daily AI Radar 核心配置文件 (config.toml)
+# 修改信源、调整关注重点、增删公众号或 X 博主，只需编辑此文件！
+# ==============================================================================
+
+[site]
+title = "个人 AI 与科研情报站"
+subtitle = "AI 工具 · 触觉传感 · 竞赛保研 · 科技动态"
+timezone = "Asia/Shanghai"
+lookback_hours = 28          # 每日早报回溯过去多少小时的新内容（留4小时缓冲防漏）
+watch_lookback_hours = 6     # 白天重点巡检模式回溯小时数
+max_items_per_source = 15    # 单个信源单次最多抓取条数（防刷屏、省 Token）
+
+[llm]
+# 默认使用 DeepSeek V3 (deepseek-chat)，跑一次全量早报仅需约 0.02~0.04 元！
+#7~8块钱余额足够每天运行坚持半年以上。
+base_url = "https://api.deepseek.com"
+model = "deepseek-chat"
+temperature = 0.2
+max_input_chars_per_item = 700
+
+[profile]
+# AI 主编为你量身定制的读者画像与过滤准则（直接注入大模型 System Prompt）
+reader_bio = """
+我是一名工科背景的大二本科生，课题组研究方向是【触觉传感与触觉反馈】（包括视触觉传感器 Visuotactile、柔性电子皮肤 e-skin、灵巧手触觉感知、力触觉反馈 Haptic Feedback 等）。
+我的核心诉求：
+1. 缓解信息焦虑：帮我发现真正好用的 AI 工具、学习/科研效率方法、前沿技术技巧（直接告诉我工具是什么、解决什么问题、怎么用，不用我自己点进去看长篇铺垫）。
+2. 追踪课题组前沿：关注触觉传感与触觉反馈领域的新设计、新材料、新算法或硬件方案，用通俗清晰的中文提炼核心创新点。
+3. 攒保研竞赛分（大二阶段重点！）：关注数学建模（国赛/美赛 MCM/ICM）、挑战杯、大创、电赛、机器人比赛等高含金量竞赛的报名节点、赛题动态与硬核备赛经验；保研方面现阶段只看真正有干货的工科科研/竞赛规划经验，不需要大三夏令营轰炸。
+4. 科技商业大事：把多平台重复报道的同一件事合并成一条，快速知晓核心动态即可。
+"""
+
+noise_filter_rules = """
+【严格过滤以下噪音，绝不放入简报正文（仅计入 filtered_noise_count 统计）】：
+1. 保研机构（如保研岛等）的卖课引流文、训练营广告、制造焦虑的软文、与工科/电子信息/机械自动化/传感无关的跨专业经验贴。
+2. 公众号尾部的商业推广、恰饭软广、拼团卖货、抽奖转发水帖。
+3. X / 社区里的政治争吵、情绪宣泄、纯恶搞玩梗、毫无实质干货的噱头标题党。
+"""
+
+# ==============================================================================
+# 订阅信源列表 [[sources]]
+# type 支持:
+#   - "rss"           : 标准 RSS / Atom 链接（36氪、WeWe-RSS 公众号链接、RSSHub 链接等）
+#   - "arxiv"         : 免登录直连 arXiv 学术接口，精准追踪课题组论文
+#   - "hn_api"        : 免登录直连 Hacker News 官方高赞接口，捕捉全球最新好工具
+#   - "jina_web"      : 免登录把任意网页（如 AIhot、竞赛官网）转为干净文本提取动态
+#   - "twitter_api"   : 精选 X 博主白名单（配合 TwitterAPI.io Key，彻底隔离推荐流）
+#
+# category 分类枚举:
+#   - "tools_and_ai"            : 🛠️ 好工具与 AI 实操
+#   - "tactile_research"        : 🦾 触觉传感与反馈前沿
+#   - "competitions_and_baoyan" : 🏆 竞赛动态与保研干货
+#   - "tech_news"               : 🌐 科技与数码大事
+# ==============================================================================
+
+# ----------------- Phase 1：开箱即用免登录信源（默认已启用） -----------------
+
+[[sources]]
+id = "36kr_feed"
+name = "36氪实时快讯"
+type = "jina_web"
+url = "https://36kr.com/newsflashes"
+category = "tech_news"
+enabled = true
+watch = false
+
+[[sources]]
+id = "aihot_today"
+name = "AIhot 热门榜"
+type = "jina_web"
+url = "https://aihot.today"
+category = "tools_and_ai"
+enabled = true
+watch = false
+
+[[sources]]
+id = "hn_ai_tools"
+name = "Hacker News 高赞 AI 与工具"
+type = "hn_api"
+query = "AI"
+min_points = 60
+category = "tools_and_ai"
+enabled = true
+watch = false
+
+[[sources]]
+id = "arxiv_tactile"
+name = "arXiv 触觉传感与反馈前沿"
+type = "arxiv"
+# 精准匹配触觉传感器、视触觉、电子皮肤、触觉反馈
+query = 'all:"tactile sensor" OR all:"tactile sensing" OR all:"visuotactile" OR all:"haptic feedback" OR all:"electronic skin"'
+category = "tactile_research"
+max_items = 8
+enabled = true
+watch = false
+
+[[sources]]
+id = "cumcm_official"
+name = "全国大学生数学建模竞赛官网"
+type = "jina_web"
+url = "https://www.mcm.edu.cn/"
+category = "competitions_and_baoyan"
+enabled = true
+watch = true   # 开启重点监控：有新比赛通知可单独推送提醒
+
+# ----------------- Phase 2：微信公众号（接入 WeWe-RSS 后把 enabled 改为 true） -----------------
+# 部署 WeWe-RSS 后，把生成的订阅地址替换下方 url 即可：
+
+[[sources]]
+id = "wx_khazix"
+name = "数字生命卡兹克"
+type = "rss"
+url = "https://你的wewe-rss地址/feeds/MP_WXS_xxxxxx.atom"
+category = "tools_and_ai"
+enabled = false
+watch = false
+
+[[sources]]
+id = "wx_chaping"
+name = "差评君"
+type = "rss"
+url = "https://你的wewe-rss地址/feeds/MP_WXS_xxxxxx.atom"
+category = "tech_news"
+enabled = false
+watch = false
+
+[[sources]]
+id = "wx_sensor"
+name = "传感器垂直公众号"
+type = "rss"
+url = "https://你的wewe-rss地址/feeds/MP_WXS_xxxxxx.atom"
+category = "tactile_research"
+enabled = false
+watch = false
+
+[[sources]]
+id = "wx_math_modeling"
+name = "数模与学科竞赛公众号"
+type = "rss"
+url = "https://你的wewe-rss地址/feeds/MP_WXS_xxxxxx.atom"
+category = "competitions_and_baoyan"
+enabled = false
+watch = true   # 竞赛报名动态支持白天单独提醒
+
+[[sources]]
+id = "wx_baoyandao"
+name = "保研岛（自动过滤卖课软广）"
+type = "rss"
+url = "https://你的wewe-rss地址/feeds/MP_WXS_xxxxxx.atom"
+category = "competitions_and_baoyan"
+enabled = false
+watch = false
+
+# ----------------- Phase 3：X (Twitter) 精选干货博主白名单 -----------------
+# 彻底戒掉手刷 For You 时间线！只拉取以下高质量 AI/工具博主的实质推文
+
+[[sources]]
+id = "x_curated_builders"
+name = "X 精选 AI 工具与技术博主"
+type = "twitter_api"
+accounts = ["karpathy", "dotey", "op7418", "simonw", "swyx"]
+category = "tools_and_ai"
+enabled = false
+watch = false
