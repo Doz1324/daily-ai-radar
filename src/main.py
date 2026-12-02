@@ -271,6 +271,10 @@ def main() -> int:
         if watch_only:
             print("[QUIET] 重点巡检无新增内容，保持静默不打扰。")
             return 0
+        existing_archive = data_dir / "archive" / f"{date_str}.json"
+        if existing_archive.exists():
+            print(f"[INFO] {date_str} 已有简报归档且暂无新增未读内容，保留现有简报不覆盖。")
+            return 0
         report = {
             "date": date_str,
             "generated_at": now_local.isoformat(),

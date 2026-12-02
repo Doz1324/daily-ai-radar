@@ -1,6 +1,11 @@
 name: Daily AI Radar
 
 on:
+  # 0. 代码推送到 main 时自动发布静态网页（不重复触发 AI 采集）
+  push:
+    branches:
+      - main
+
   # 1. 每天早上自动运行：UTC 23:45 = 北京时间 07:45 启动（约 08:00 准点推送到微信）
   schedule:
     - cron: "45 23 * * *"
@@ -43,10 +48,12 @@ jobs:
           cache: "pip"
 
       - name: Install lightweight dependencies
+        if: github.event_name != 'push'
         run: pip install -r requirements.txt
 
       - name: Determine execution mode
         id: calc_mode
+        if: github.event_name != 'push'
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
@@ -57,6 +64,7 @@ jobs:
           fi
 
       - name: Run AI Radar pipeline
+        if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
@@ -71,6 +79,7 @@ jobs:
         run: python src/main.py --mode "${{ steps.calc_mode.outputs.mode }}"
 
       - name: Commit updated archive & seen_ids state
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
