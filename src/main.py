@@ -1,17 +1,16 @@
 """
 Daily AI Radar 主控入口 (main.py)
-用法示例：
-  1. 生成演示数据预览网页与微信卡片（无需任何 API Key）：
-     python3 src/main.py --mode demo
-  2. 运行每日全量早报（读取 .env 或环境变量中的 DEEPSEEK_API_KEY）：
-     python3 src/main.py --mode daily
-  3. 运行白天重点竞赛巡检（仅命中高优新动态才发微信）：
-     python3 src/main.py --mode watch
+核心可靠性保障：
+  1. 支持双保险定时幂等 (--scheduled)：若首轮早报已成功推送 (daily_pushed=true)，备用定时秒退不重发；
+  2. 同日重跑无损合并：保留当日早间已选出的全部条目，只追加新发现条目；
+  3. 严格已读边界：只把实际送入大模型精读的 processed_ids 标为已读，超出批次上限的文章留待下次处理；
+  4. 信源失败显式告警：竞赛官网等读取异常时如实记录并提醒“今日未能核对”。
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 import tomllib
@@ -19,7 +18,6 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-# 确保从任意工作目录调用都能正确导入同目录模块
 SRC_DIR = Path(__file__).resolve().parent
 ROOT_DIR = SRC_DIR.parent
 if str(SRC_DIR) not in sys.path:
@@ -27,12 +25,11 @@ if str(SRC_DIR) not in sys.path:
 
 from collectors import fetch_all_sources
 from notifier import send_wechat_notification
-from processor import curate_with_llm
+from processor import build_empty_report, curate_with_llm
 from state import StateManager
 
 
 def load_dotenv_file(env_path: Path) -> None:
-    """轻量读取本地 .env 文件，无需额外安装 python-dotenv。"""
     if not env_path.exists():
         return
     for raw_line in env_path.read_text(encoding="utf-8").splitlines():
@@ -47,154 +44,91 @@ def load_dotenv_file(env_path: Path) -> None:
 
 
 def build_demo_report(date_str: str) -> dict:
-    """生成贴合【触觉传感与反馈 + AI好工具 + 大二竞赛保研 + 科技动态】的真实感演示简报。"""
     return {
         "date": date_str,
         "generated_at": datetime.now().astimezone().isoformat(),
-        "headline": "新型高分辨率视触觉电子皮肤方案发布；美赛 MCM/ICM 备赛工具链与 AI 文献精读流汇总",
-        "editor_note": "今日已为你自动扫读 56 篇多源内容，拦截了保研岛等 13 篇卖课引流软广与重复通稿。重点推荐 2 篇触觉传感与反馈新论文、3 个能直接提效科研写作的 AI 工具，以及美赛备赛节点提醒。",
-        "stats": {
-            "raw_scanned": 56,
-            "ai_filtered_noise": 13,
-            "merged_duplicates": 11,
-            "final_curated": 9,
-            "estimated_saved_minutes": 45,
+        "daily_pushed": False,
+        "provider": "demo",
+        "headline": "高分辨率视触觉电子皮肤新架构发布；学术论文双栏保真翻译工具推荐",
+        "editor_note": "今日重点推荐 1 篇薄型视触觉传感器论文与 1 款支持公式保真的开源论文翻译工具；数模官网已完成核对无新公告。",
+        "source_status": {
+            "total_checked": 6,
+            "total_ok": 6,
+            "failed_names": [],
+            "competition_checked_ok": ["全国大学生数学建模竞赛官网"],
+            "competition_failed": [],
         },
+        "stats": {
+            "raw_scanned": 42,
+            "ai_filtered_noise": 14,
+            "merged_duplicates": 6,
+            "final_curated": 3,
+        },
+        "top_picks": [
+            {
+                "title": "薄型广角视触觉传感器新架构：指尖厚度压缩 45%",
+                "tag": "视触觉传感器",
+                "what": "用微透镜阵列结合侧向导光弹性体，将 GelSight 类指尖传感器厚度压至 9mm 内。",
+                "why": "侧向混光结构与低成本硅胶工艺非常适合你们课题组做灵巧手指尖集成参考。",
+                "url": "https://arxiv.org/list/cs.RO/recent",
+                "source_name": "arXiv 触觉传感与反馈前沿",
+            },
+            {
+                "title": "PDFMathTranslate 2.0：完整保留双栏排版与公式的开源论文翻译工具",
+                "tag": "科研好工具",
+                "what": "一键将英文 arXiv PDF 转为中英对照双栏排版，100% 保留数学公式与图表位置。",
+                "why": "直接兼容你现有的免费/低价 API Key，精读机器人与传感器长文效率极高。",
+                "url": "https://github.com/Byaidu/PDFMathTranslate",
+                "source_name": "卡兹克 AIHOT 精选",
+            },
+        ],
         "sections": {
-            "competitions_and_baoyan": [
-                {
-                    "title": "美国大学生数学建模竞赛 (MCM/ICM) 报名与大二组队备赛关键节点梳理",
-                    "tag": "数模竞赛",
-                    "importance": 5,
-                    "summary": "针对大二攒保研竞赛分阶段，美赛（通常寒假期间开赛）与次年9月高教社杯国赛是性价比最高的两大赛事。建议大二上学期提前固定『编程+建模+英文LaTeX论文』三人分工并跑通2套真题。",
-                    "highlights": [
-                        "关键节点：提前确认本校教务/数模协会统一报名截止时间与美赛缴费通道",
-                        "分工建议：工科背景可主攻机理建模/Python仿真可视化，搭配 LaTeX 自动化排版模板",
-                        "保研加分参考：多数高校工科院系对国赛省一/国二及以上、美赛 M/F 奖认可度最高",
-                    ],
-                    "sources": [
-                        {"name": "全国大学生数学建模竞赛官网", "url": "https://www.mcm.edu.cn/"},
-                        {"name": "COMAP 美赛官网", "url": "https://www.contest.comap.com/undergraduate/contests/"},
-                    ],
-                },
-                {
-                    "title": "工科低年级本科生进课题组后：如何把实验室传感器项目转化为大创/挑战杯与论文产出",
-                    "tag": "科研竞赛规划",
-                    "importance": 4,
-                    "summary": "已剔除机构卖课广告，提炼纯经验：大二进触觉传感实验室切忌只做纯打杂测试，建议围绕课题组现有传感器硬件做一个独立的『小闭环应用验证』（如灵巧手滑移检测或纹理识别Demo），可一鱼多吃申报大创与挑战杯。",
-                    "highlights": [
-                        "核心策略：硬件复现 + 数据集采集 + 轻量神经网络分类是最易出可视成果的路径",
-                        "时间线：大二春申报大创项目 → 大二暑期打磨实物原型 → 大三前形成二作/一作论文或专利",
-                    ],
-                    "sources": [
-                        {"name": "工科保研经验精选", "url": "https://www.mcm.edu.cn/"}
-                    ],
-                },
-            ],
+            "competitions_and_baoyan": [],
             "tools_and_ai": [
                 {
-                    "title": "PDFMathTranslate 2.0：完整保留双栏排版、公式与图表位置的开源学术论文翻译神器",
+                    "title": "PDFMathTranslate 2.0：完整保留双栏排版与公式的开源论文翻译工具",
                     "tag": "科研好工具",
                     "importance": 5,
-                    "summary": "读 arXiv 触觉传感器硬件与控制论文时，传统网页翻译常把公式和双栏结构撞碎。该开源工具直接支持接入你现有的 DeepSeek API Key，一键生成中英对照双栏 PDF，读文献效率翻倍。",
+                    "summary": "读 arXiv 触觉传感器论文时，传统网页翻译常把公式和双栏结构撞碎。该工具一键生成中英对照双栏 PDF。",
                     "highlights": [
-                        "解决痛点：100% 保留 LaTeX 数学公式、传感器结构图注与参考文献跳转",
-                        "核心用法：`pip install pdf2zh` 后填入 DeepSeek Key 即可命令行或本地 Web 拖拽翻译",
-                        "成本极低：翻译一篇 12 页 IEEE Robotics 论文仅耗费约 1~2 分钱 DeepSeek 额度",
+                        "解决痛点：完整保留 LaTeX 数学公式、传感器结构图注与参考文献跳转",
+                        "核心用法：`pip install pdf2zh` 后配置 API Key 即可命令行或本地拖拽翻译",
                     ],
                     "sources": [
-                        {"name": "AIhot 热门榜", "url": "https://github.com/Byaidu/PDFMathTranslate"},
-                        {"name": "数字生命卡兹克", "url": "https://aihot.today"},
+                        {"name": "卡兹克 AIHOT 精选", "url": "https://github.com/Byaidu/PDFMathTranslate"}
                     ],
-                },
-                {
-                    "title": "NotebookLM 音频概览与多文献交叉对比技巧：30 分钟吃透一个细分传感器方向综述",
-                    "tag": "学习方法论",
-                    "importance": 5,
-                    "summary": "把课题组近期必读的 15 篇视触觉传感器（Visuotactile）经典与最新 PDF 一次性拖进 NotebookLM，让其按『弹性体材料、光学光路设计、标定方法、空间分辨率、帧率』直接拉出横向对比矩阵表，零幻觉可溯源。",
-                    "highlights": [
-                        "核心技巧：提问时要求每个结论必须附带原文段落引用编号，写开题报告与文献综述极稳",
-                        "免费额度：Google 账号直接免费可用，单个笔记本支持上传 50 份长文档",
-                    ],
-                    "sources": [
-                        {"name": "Hacker News 高赞 AI 与工具", "url": "https://notebooklm.google.com/"}
-                    ],
-                },
-                {
-                    "title": "MarkItDown (微软开源)：一行命令把 PPT、Word、Excel 与网页统一转为干净 Markdown 喂给大模型",
-                    "tag": "效率开源库",
-                    "importance": 4,
-                    "summary": "整理课堂课件复习或处理比赛赛题附件时，用微软开源的 MarkItDown 可瞬间把复杂 Office 文档转成结构化文本，方便直接发给 AI 总结知识点或生成复习闪卡。",
-                    "highlights": [
-                        "解决痛点：消除直接上传大体积 PPTX/DOCX 导致的解析乱码与 Token 浪费",
-                        "核心用法：开源免费，支持 Python 库调用与 CLI 批处理",
-                    ],
-                    "sources": [
-                        {"name": "Hacker News 高赞 AI 与工具", "url": "https://github.com/microsoft/markitdown"}
-                    ],
-                },
+                }
             ],
             "tactile_research": [
                 {
-                    "title": "薄型广角视触觉传感器新架构：在不损失三维力场解耦精度下将指尖厚度压缩 45%",
+                    "title": "薄型广角视触觉传感器新架构：指尖厚度压缩 45%",
                     "tag": "视触觉传感器",
                     "importance": 5,
-                    "summary": "针对传统 GelSight 类视触觉传感器因镜头焦距与照明光路导致体积偏厚、难以塞入多指灵巧手指尖的痛点，研究者提出微透镜阵列结合侧向导光弹性体结构，同步实现亚毫米纹理重构与三轴切向滑移力估计。",
+                    "summary": "提出微透镜阵列结合侧向导光弹性体结构，在不损失三维力场解耦精度下压缩体积，实现 60Hz 滑移检测。",
                     "highlights": [
-                        "传感方案：微纳散射标记层 + 超薄广角成像模块 + 物理先验辅助深度网络标定",
-                        "关键指标：法向力分辨率达 0.02 N，厚度小于 9 mm，支持 60 Hz 实时滑移反馈闭环",
-                        "课题组启发：其侧向均匀混光结构与低成本硅胶浇筑工艺非常适合实验室快速复现验证",
+                        "传感方案：微纳散射标记层 + 超薄广角成像模块",
+                        "关键指标：法向力分辨率 0.02 N，厚度小于 9 mm",
+                        "课题组启发：侧向均匀混光与硅胶浇筑方案易于实验室快速复现验证",
                     ],
                     "sources": [
                         {"name": "arXiv 触觉传感与反馈前沿", "url": "https://arxiv.org/list/cs.RO/recent"}
                     ],
-                },
-                {
-                    "title": "面向穿戴式遥操作的双模态力-电触觉反馈指套：兼顾高频纹理振动与静态按压刚度感知",
-                    "tag": "触觉反馈 Haptics",
-                    "importance": 5,
-                    "summary": "单一振动马达只能模拟接触瞬间而缺乏持续刚度感。该工作将微流道气动软致动器（提供低频连续压力）与电触觉电极阵列（模拟高频表面粗糙度）集成在 4.2g 柔性指套上，大幅提升机器人遥操作抓取易碎物成功率。",
-                    "highlights": [
-                        "反馈原理：低频气动形变渲染物体软硬程度 + 局部电刺激高频调制模拟滑动摩擦纹理",
-                        "实验验证：在盲抓鸡蛋与捏持薄纸片遥操作任务中，峰值过载力相比纯视觉反馈下降 52%",
-                        "课题组启发：『传感端采多模态特征 → 反馈端高低频通道解耦渲染』的闭环实验设计极具参考性",
-                    ],
-                    "sources": [
-                        {"name": "arXiv 触觉传感与反馈前沿", "url": "https://arxiv.org/list/cs.RO/recent"}
-                    ],
-                },
+                }
             ],
             "tech_news": [
                 {
-                    "title": "开源大模型推理成本再降：多家云厂商与模型团队推出原生上下文缓存与轻量工具调用更新",
-                    "tag": "AI 行业动态",
-                    "importance": 3,
-                    "summary": "综合 36氪、AIhot 多方报道：新一代混合专家（MoE）模型进一步压低长文本 API 单价，配合硬盘级 Prompt Cache 机制，个人开发者构建日常自动化 Agent 与垂直科研助手的月均开销已降至几元人民币级别。",
-                    "highlights": [
-                        "核心事实：固定 System Prompt 重复调用自动命中缓存，输入费率最高直降 80%",
-                        "行业影响：个人工作流从『手动复制粘贴问网页版』全面转向『后台定时自动化管线』",
-                    ],
-                    "sources": [
-                        {"name": "36氪快讯与深度", "url": "https://36kr.com"},
-                        {"name": "AIhot 热门榜", "url": "https://aihot.today"},
-                    ],
-                },
-                {
-                    "title": "具身智能灵巧手供应链升温：多自由度驱控一体模组与柔性触觉阵列成硬件迭代焦点",
+                    "title": "具身智能灵巧手供应链升温：柔性触觉阵列成硬件迭代焦点",
                     "tag": "具身智能硬件",
                     "importance": 4,
-                    "summary": "多家机器人本体与传感器初创企业近期密集展示新一代高自由度灵巧手方案，行业共识正从单纯拼关节自由度转向『指尖+手掌全覆盖高耐用触觉阵列』与抗疲劳寿命指标。",
+                    "summary": "多家机器人企业密集展示新一代高自由度灵巧手方案，行业焦点转向指尖与手掌全覆盖高耐用触觉阵列。",
                     "highlights": [
-                        "核心事实：磁电式、压阻式与视触觉三条技术路线在工业装配与精细操作场景加速分化",
-                        "行业影响：直接利好触觉传感与力控反馈方向的高校课题组产学研合作与未来深造就业空间",
+                        "核心事实：磁电式、压阻式与视触觉路线在精细装配场景加速落地",
+                        "行业影响：利好触觉传感与力控反馈方向课题组的产学研需求",
                     ],
-                    "sources": [
-                        {"name": "36氪快讯与深度", "url": "https://36kr.com"}
-                    ],
-                },
+                    "sources": [{"name": "差评君", "url": "https://36kr.com"}],
+                }
             ],
         },
-        "watch_alerts": [],
     }
 
 
@@ -204,7 +138,7 @@ def main() -> int:
         "--mode",
         choices=["daily", "watch", "demo", "push-only"],
         default="daily",
-        help="运行模式：daily(每日全量早报) | watch(白天重点竞赛巡检) | demo(生成本地演示数据) | push-only(直接推送今日已生成归档到微信)",
+        help="运行模式：daily(每日全量早报) | watch(白天重点竞赛巡检) | demo(生成演示数据) | push-only(推送今日已有归档)",
     )
     parser.add_argument(
         "--config",
@@ -216,6 +150,11 @@ def main() -> int:
         type=int,
         default=None,
         help="覆盖回溯小时数",
+    )
+    parser.add_argument(
+        "--scheduled",
+        action="store_true",
+        help="标记当前由定时任务触发：若今日早报已成功推送过，备用定时槽位直接幂等退出",
     )
     parser.add_argument(
         "--dry-run",
@@ -239,20 +178,27 @@ def main() -> int:
     state = StateManager(data_dir=data_dir, retention_days=14)
 
     if args.mode == "demo":
-        print(f"[DEMO] 正在生成 {date_str} 定制演示简报与微信预览...")
+        print(f"[DEMO] 正在生成 {date_str} 演示简报与极简微信预览...")
         report = build_demo_report(date_str)
-        out_path = state.save_daily_report(date_str, report, site_cfg, append_watch=False)
-        send_wechat_notification(report, preview_dir=data_dir, watch_mode=False, dry_run=True)
+        out_path, merged = state.save_daily_report(date_str, report, site_cfg, merge_existing=False)
+        send_wechat_notification(merged, preview_dir=data_dir, watch_mode=False, dry_run=True)
         print(f"[DONE] 演示数据已写入: {out_path}")
         return 0
 
     if args.mode == "push-only":
-        import json
-        archive_file = data_dir / "archive" / f"{date_str}.json"
-        if not archive_file.exists():
-            raise RuntimeError(f"未找到今日归档文件: {archive_file}，请先运行 --mode daily")
-        report = json.loads(archive_file.read_text(encoding="utf-8"))
-        send_wechat_notification(report, preview_dir=data_dir, watch_mode=False, dry_run=args.dry_run)
+        existing = state.load_daily_report(date_str)
+        if not existing:
+            raise RuntimeError(f"未找到 {date_str} 的归档文件，请先运行 --mode daily")
+        pushed = send_wechat_notification(existing, preview_dir=data_dir, watch_mode=False, dry_run=args.dry_run)
+        if pushed:
+            existing["daily_pushed"] = True
+            state.save_daily_report(date_str, existing, site_cfg, merge_existing=False)
+        return 0
+
+    # 双保险定时幂等保护：首轮早报若已成功推过微信，后续备份 cron 直接秒退，绝不重发
+    existing_today = state.load_daily_report(date_str)
+    if args.scheduled and args.mode == "daily" and existing_today and existing_today.get("daily_pushed"):
+        print(f"[SKIP] {date_str} 今日早报已在首轮定时成功推送过，备用定时槽位直接退出。")
         return 0
 
     watch_only = args.mode == "watch"
@@ -265,41 +211,43 @@ def main() -> int:
         watch_only=watch_only,
         override_hours=args.hours,
     )
-    print(f"[INFO] 采集汇总：共发现 {len(items)} 条未读候选内容。")
+    overflow_count = max(0, len(items) - 60)
+    print(
+        f"[INFO] 采集汇总：共发现 {len(items)} 条未读候选内容"
+        + (f"（本次将精读前 60 条，剩余 {overflow_count} 条保留未读状态留待下次处理）" if overflow_count else "。")
+    )
 
     if not items:
         if watch_only:
-            print("[QUIET] 重点巡检无新增内容，保持静默不打扰。")
+            comp_failed = (fetch_stats.get("source_status") or {}).get("competition_failed") or []
+            if comp_failed:
+                print(f"[WARN] 重点巡检信源读取异常: {comp_failed}")
+            else:
+                print("[QUIET] 重点巡检无新增内容，保持静默不打扰。")
             return 0
-        existing_archive = data_dir / "archive" / f"{date_str}.json"
-        if existing_archive.exists():
-            print(f"[INFO] {date_str} 已有简报归档且暂无新增未读内容，保留现有简报不覆盖。")
+
+        if existing_today and (existing_today.get("stats") or {}).get("final_curated", 0) > 0:
+            # 当天早些时候已有精选内容，仅刷新最新信源核对状态，绝不冲掉已有卡片！
+            existing_today["source_status"] = fetch_stats.get("source_status", {})
+            existing_today["updated_at"] = now_local.isoformat()
+            if not existing_today.get("daily_pushed"):
+                pushed = send_wechat_notification(
+                    existing_today, preview_dir=data_dir, watch_mode=False, dry_run=args.dry_run
+                )
+                existing_today["daily_pushed"] = pushed
+            state.save_daily_report(date_str, existing_today, site_cfg, merge_existing=False)
+            print(f"[INFO] {date_str} 无新增未读条目，已完整保留当日原有精选内容。")
             return 0
-        report = {
-            "date": date_str,
-            "generated_at": now_local.isoformat(),
-            "headline": "过去 24 小时暂无新增未读动态",
-            "editor_note": "订阅源暂无未读更新，今天不用看新闻，专心科研或休息吧！",
-            "stats": {
-                "raw_scanned": fetch_stats.get("raw_fetched", 0),
-                "ai_filtered_noise": fetch_stats.get("pre_filtered_ads", 0),
-                "merged_duplicates": 0,
-                "final_curated": 0,
-                "estimated_saved_minutes": 5,
-            },
-            "sections": {
-                "competitions_and_baoyan": [],
-                "tools_and_ai": [],
-                "tactile_research": [],
-                "tech_news": [],
-            },
-            "watch_alerts": [],
-        }
-        state.save_daily_report(date_str, report, site_cfg, append_watch=False)
+
+        empty_rep = build_empty_report(date_str, fetch_stats, watch_mode=False)
+        pushed = send_wechat_notification(
+            empty_rep, preview_dir=data_dir, watch_mode=False, dry_run=args.dry_run
+        )
+        empty_rep["daily_pushed"] = pushed
+        state.save_daily_report(date_str, empty_rep, site_cfg, merge_existing=True)
         return 0
 
-    print("[AI] 正在调用 DeepSeek 进行去软广、同事件合并与分板块精读...")
-    report = curate_with_llm(
+    report, processed_ids = curate_with_llm(
         items=items,
         config=config,
         date_str=date_str,
@@ -308,30 +256,42 @@ def main() -> int:
     )
 
     curated_count = report.get("stats", {}).get("final_curated", 0)
-    print(f"[AI] 精读完成：提炼出 {curated_count} 条精华内容。")
+    print(f"[AI] 本次精读完成：提炼出 {curated_count} 条新增精华（实际标记已读 {len(processed_ids)}/{len(items)} 条）。")
 
-    # 标记本次已扫描过的所有条目为已读（含被判定为广告的条目，防止下次重复耗费 Token）
-    state.mark_seen([it.id for it in items], now=now_local)
+    # 严格只把实际送进模型精读过的 processed_ids 标为已读！
+    state.mark_seen(processed_ids, now=now_local)
     state.save_seen(now=now_local)
 
     if watch_only and curated_count == 0:
-        print("[QUIET] 新增内容经 AI 鉴别均为低优/广告噪音，不发送单推打扰。")
+        print("[QUIET] 新增内容经 AI 鉴别无高优竞赛/科研通知，不发送单推打扰。")
         return 0
 
-    out_path = state.save_daily_report(
+    # 先与当日已有归档进行无损合并，再生成包含完整统计的微信卡片并保存
+    _, merged_report = state.save_daily_report(
         date_str=date_str,
         report=report,
         site_cfg=site_cfg,
-        append_watch=watch_only,
+        merge_existing=True,
     )
-    print(f"[OK] 简报归档已保存: {out_path}")
 
-    send_wechat_notification(
-        report=report,
+    pushed = send_wechat_notification(
+        report=merged_report,
         preview_dir=data_dir,
         watch_mode=watch_only,
         dry_run=args.dry_run,
     )
+    if pushed and not watch_only:
+        merged_report["daily_pushed"] = True
+        out_path, _ = state.save_daily_report(
+            date_str=date_str,
+            report=merged_report,
+            site_cfg=site_cfg,
+            merge_existing=False,
+        )
+        print(f"[OK] 简报归档与推送状态已更新: {out_path}")
+    else:
+        print(f"[OK] 简报归档已保存: {data_dir / 'archive' / f'{date_str}.json'}")
+
     return 0
 
 

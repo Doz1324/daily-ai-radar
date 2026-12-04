@@ -1,12 +1,9 @@
 """
 AI 主编大脑模块 (Processor)
-支持双引擎自动降级策略（优先白嫖免费额度，零中断兜底）：
-  1. 优先使用免费 Gemini API（同时兼容 AI Studio Key 与 AQ. 开头的 Vertex Express Key）
-  2. 若 Gemini 免费额度耗尽或不可用，自动无缝切换至 DeepSeek API（若填错模型名如 deepseek-flash 自动修正为官方 deepseek-chat）
-功能：
-  - 严厉剔除保研卖课软广、公众号尾部商业推广、X 政治/恶搞水帖
-  - 跨平台同事件合并去重（用数字编号 ref_ids 映射原始链接，零幻觉、省输出 Token）
-  - 分四大板块（竞赛与保研 / 好工具与AI / 触觉传感与反馈 / 科技大事）定制提炼
+支持双引擎自动降级策略（优先免费 Gemini，自动兜底 DeepSeek）：
+1. 仅返回本次实际送入模型精读的候选 ID 列表 (processed_ids)，未排进批次的溢出文章绝不误标已读
+2. 严禁编造“省下X小时”等不可测数字，附带真实信源核对状态 (source_status)
+3. 同时产出【微信端 Top 3 一句话速览 (top_picks)】与【网页端四大板块深度卡片 (sections)】
 """
 
 from __future__ import annotations
@@ -45,7 +42,7 @@ def _extract_json_object(raw_text: str) -> dict[str, Any]:
 
 
 def _select_balanced_batch(items: list[RawItem], max_total: int = 60) -> list[RawItem]:
-    """当单次抓取条数较多时，按四大板块均衡采样，确保触觉传感与竞赛条目绝不被泛科技新闻挤掉。"""
+    """按四大板块均衡采样，确保触觉传感与竞赛条目绝不被泛科技新闻挤掉；未选中的留待下次处理。"""
     if len(items) <= max_total:
         return items
 
@@ -83,10 +80,6 @@ def _call_gemini(
     user_prompt: str,
     temperature: float,
 ) -> tuple[dict[str, Any], dict[str, Any], str]:
-    """
-    调用 Google Gemini REST 接口（兼容 AIza... 标准 Key 与 AQ... Vertex Express Key）。
-    返回: (parsed_json, usage_dict, provider_label)
-    """
     body = {
         "systemInstruction": {"parts": [{"text": system_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
@@ -102,7 +95,6 @@ def _call_gemini(
         if fallback_m not in models_to_try:
             models_to_try.append(fallback_m)
 
-    # AQ. 开头通常是 Google Cloud Vertex AI Express Key，优先尝试 aiplatform 端点再试 generativelanguage
     if api_key.startswith("AQ."):
         base_templates = [
             "https://aiplatform.googleapis.com/v1/publishers/google/models/{model}:generateContent",
@@ -157,10 +149,6 @@ def _call_deepseek(
     user_prompt: str,
     temperature: float,
 ) -> tuple[dict[str, Any], dict[str, Any], str]:
-    """
-    调用 DeepSeek (或兼容 OpenAI 接口)。
-    注意：DeepSeek 官方模型名为 deepseek-chat (V3)，若用户填了 deepseek-flash 会先尝试并在报不存在时自动纠正为 deepseek-chat。
-    """
     endpoint = f"{base_url.rstrip('/')}/chat/completions"
     models_to_try = [preferred_model]
     if "deepseek-chat" not in models_to_try:
@@ -211,10 +199,15 @@ def curate_with_llm(
     date_str: str,
     fetch_stats: dict,
     watch_mode: bool = False,
-) -> dict[str, Any]:
-    """按「Gemini 免费优先 → DeepSeek 自动兜底」策略完成去噪、合并与分板块精读。"""
+) -> tuple[dict[str, Any], list[str]]:
+    """
+    按「Gemini 免费优先 → DeepSeek 自动兜底」策略完成去噪、合并与精读。
+    返回: (report_dict, processed_item_ids) —— 仅返回实际交给模型处理过的条目 ID！
+    """
     gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
-    gemini_model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip() or "gemini-2.5-flash"
+    gemini_model = (
+        os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+    )
 
     deepseek_key = (
         os.getenv("DEEPSEEK_API_KEY", "").strip()
@@ -238,13 +231,14 @@ def curate_with_llm(
             "未检测到 GEMINI_API_KEY 或 DEEPSEEK_API_KEY！请在 .env 或 GitHub Secrets 中配置。"
         )
 
+    batch = _select_balanced_batch(items, max_total=60)
+    processed_ids = [it.id for it in batch]
+    if not batch:
+        return build_empty_report(date_str, fetch_stats, watch_mode), []
+
     profile_cfg = config.get("profile", {})
     reader_bio = profile_cfg.get("reader_bio", "").strip()
     noise_rules = profile_cfg.get("noise_filter_rules", "").strip()
-
-    batch = _select_balanced_batch(items, max_total=60)
-    if not batch:
-        return _empty_report(date_str, fetch_stats, watch_mode)
 
     indexed_lines: list[str] = []
     id_map: dict[int, RawItem] = {}
@@ -257,12 +251,12 @@ def curate_with_llm(
         )
 
     mode_instruction = (
-        "当前为【白天重点竞赛/通知巡检模式 (watch_mode=true)】：只保留真正具有时效性或高价值的学科竞赛报名/赛题通知、核心科研干货；如果全都是普通水文或卖课广告，允许返回空数组！"
+        "当前为【白天重点竞赛/通知巡检模式】：只保留真正具有时效性或高价值的学科竞赛报名/赛题通知、核心科研干货；如果全都是普通水文或卖课广告，允许返回空数组！"
         if watch_mode
-        else "当前为【每日全景早报模式】：请将筛选合并后的精华内容分配到对应的 4 个板块中（某板块今日若确实无匹配高质量内容，可返回空数组 `[]`，宁缺毋滥）。"
+        else "当前为【每日全景早报模式】：请将筛选合并后的精华内容分配到对应的 4 个板块中（某板块今日若无匹配高质量内容，直接返回 `[]`，宁缺毋滥）。"
     )
 
-    system_prompt = f"""你是一位顶级的个人 AI 科技与科研情报主编。你的任务是帮读者精读今日多渠道抓取的资讯，彻底解决信息焦虑与无效刷屏。
+    system_prompt = f"""你是一位严谨、克制的个人 AI 科技与科研情报主编。
 
 【读者画像与核心关注】
 {reader_bio}
@@ -271,35 +265,35 @@ def curate_with_llm(
 
 【编排与合并准则】
 1. {mode_instruction}
-2. 跨源同事件合并：若多条输入讲的是同一件事/同一个新工具/同一个新模型，必须合并为 1 个条目，并在 `ref_ids` 中填入所有相关输入的编号（例如 `[2, 7]`）。
-3. 英文内容本地化：对于 arXiv 英文论文或 Hacker News 英文工具贴，标题和总结一律翻译提炼为自然、准确、易懂的中文（保留专有名词如 GelSight, Claude, MEMS 等）。
-4. 价值星级 `importance`（整数 1~5）：
-   - 5星：强烈建议点开实操的好工具 / 高度契合触觉传感与反馈的核心突破 / 重要竞赛报名与赛题通知
-   - 4星：质量很高的技术干货、方法论或重要行业拐点
-   - 3星：了解核心结论即可，无需花时间点开原文
-5. 每个条目的 `highlights` 给出 2~3 条结构化短要点：
+2. 跨源同事件合并：若多条输入讲的是同一件事/同一个新工具/同一个新模型，必须合并为 1 个条目，并在 `ref_ids` 中填入所有相关输入的编号（如 `[2, 7]`）。
+3. 英文内容本地化：arXiv 英文论文或 Hacker News 英文工具贴一律翻译提炼为自然、准确的中文（保留专有名词如 GelSight, Claude, MEMS 等）。
+4. 实事求是，拒绝虚构数字：**严禁**在 `headline` 或 `editor_note` 中编造“帮你省下X小时/X分钟”等无法实测的时间估算数字！`editor_note` 只客观说明今日重点看哪两项、过滤了哪类噪音即可。
+5. 微信端 Top 3 精选 (`top_picks`)：从今日所有入围内容中挑出**最值得读者优先看的最多 3 条**（优先考虑重要竞赛新通知、契合触觉传感与反馈的重磅突破、能直接上手提效的好工具），每条严格给出：
+   - `what`：一句话（35字内）讲清发生了什么 / 这是什么研究或工具；
+   - `why`：一句话（35字内）讲清为什么值得读者点开（对触觉课题组、大二备赛或日常科研效率的具体价值）。
+6. 网页端完整卡片 (`sections`) 中每个条目的 `highlights` 给出 2~3 条结构化要点：
    - `tools_and_ai`：写明「解决痛点」「核心用法/亮点」
    - `tactile_research`：写明「传感/反馈方案」「核心创新点/指标」「课题组启发」
-   - `competitions_and_baoyan`：写明「比赛/经验类型」「关键时间或核心建议」
+   - `competitions_and_baoyan`：写明「发布日期与适用对象」「截止时间或核心建议」
    - `tech_news`：写明「核心事实」「行业影响」
 
 请严格输出合法的 JSON 对象（不要包含任何额外解释），格式如下：
 {{
-  "headline": "25字以内概括今日最值得关注的1~2个焦点",
-  "editor_note": "2句话温和清晰的今日导读（告诉读者今天重点看哪条、帮他省下了多少无效阅读时间）",
+  "headline": "25字以内客观概括今日最核心的1~2个看点",
+  "editor_note": "1~2句话客观导读（点出今日最值得看的方向与过滤掉的主要噪音类型，不要写省了多少分钟）",
   "ai_filtered_noise_count": 0,
   "merged_duplicates_count": 0,
+  "top_picks": [
+    {{
+      "title": "精炼中文标题",
+      "tag": "4~6字标签",
+      "what": "一句话发生了什么",
+      "why": "一句话为什么值得你点开",
+      "ref_ids": [1]
+    }}
+  ],
   "sections": {{
-    "competitions_and_baoyan": [
-      {{
-        "title": "中文精炼标题",
-        "tag": "数模竞赛 | 科研规划 | 备赛干货 等4~6字标签",
-        "importance": 5,
-        "summary": "2~3句话直接讲透核心结论，让读者不点原文也能吸收90%价值。",
-        "highlights": ["要点1", "要点2"],
-        "ref_ids": [1]
-      }}
-    ],
+    "competitions_and_baoyan": [],
     "tools_and_ai": [],
     "tactile_research": [],
     "tech_news": []
@@ -308,7 +302,7 @@ def curate_with_llm(
 
     user_prompt = (
         f"日期：{date_str}\n"
-        f"以下是今日新采集到的 {len(batch)} 条原始候选内容，请完成去广告降噪、同事件合并与分板块精读：\n\n"
+        f"以下是今日新采集到的 {len(batch)} 条原始候选内容（共采集未读 {len(items)} 条，本次处理前 {len(batch)} 条），请完成去广告降噪、同事件合并与精读：\n\n"
         + "\n---\n".join(indexed_lines)
     )
 
@@ -335,9 +329,25 @@ def curate_with_llm(
         )
         print(f"[OK] 已使用 {used_provider} 完成精读！")
 
-    return _hydrate_report(
+    report = _hydrate_report(
         parsed, id_map, len(batch), date_str, fetch_stats, usage, used_provider
     )
+    return report, processed_ids
+
+
+def _resolve_sources(ref_ids: Any, id_map: dict[int, RawItem]) -> list[dict[str, str]]:
+    sources: list[dict[str, str]] = []
+    seen_sources: set[str] = set()
+    if isinstance(ref_ids, list):
+        for rid in ref_ids:
+            try:
+                raw_item = id_map.get(int(rid))
+            except Exception:
+                raw_item = None
+            if raw_item and raw_item.source_name not in seen_sources:
+                seen_sources.add(raw_item.source_name)
+                sources.append({"name": raw_item.source_name, "url": raw_item.url})
+    return sources
 
 
 def _hydrate_report(
@@ -349,9 +359,9 @@ def _hydrate_report(
     token_usage: dict,
     provider_label: str = "",
 ) -> dict[str, Any]:
-    """将 ref_ids 还原为真实准确的原文 URL 与来源名称，生成标准日报 JSON。"""
     raw_sections = ai_json.get("sections", {}) or {}
     hydrated_sections: dict[str, list[dict]] = {k: [] for k in SECTION_KEYS}
+    all_cards_flat: list[dict] = []
     total_curated = 0
 
     for sec_key in SECTION_KEYS:
@@ -361,19 +371,7 @@ def _hydrate_report(
         for card in cards:
             if not isinstance(card, dict) or not card.get("title"):
                 continue
-            ref_ids = card.get("ref_ids", [])
-            sources: list[dict[str, str]] = []
-            seen_sources: set[str] = set()
-            if isinstance(ref_ids, list):
-                for rid in ref_ids:
-                    try:
-                        raw_item = id_map.get(int(rid))
-                    except Exception:
-                        raw_item = None
-                    if raw_item and raw_item.source_name not in seen_sources:
-                        seen_sources.add(raw_item.source_name)
-                        sources.append({"name": raw_item.source_name, "url": raw_item.url})
-
+            sources = _resolve_sources(card.get("ref_ids", []), id_map)
             if not sources:
                 continue
 
@@ -384,61 +382,123 @@ def _hydrate_report(
                 if str(h).strip()
             ][:4]
 
-            hydrated_sections[sec_key].append(
+            hydrated_card = {
+                "title": str(card["title"]).strip(),
+                "tag": str(card.get("tag") or "精选动态").strip(),
+                "importance": importance,
+                "summary": str(card.get("summary") or "").strip(),
+                "highlights": highlights,
+                "sources": sources,
+            }
+            hydrated_sections[sec_key].append(hydrated_card)
+            all_cards_flat.append(hydrated_card)
+            total_curated += 1
+
+    # 解析微信端专属 Top 3 速览
+    hydrated_picks: list[dict] = []
+    for pick in (ai_json.get("top_picks") or []):
+        if not isinstance(pick, dict) or not pick.get("title"):
+            continue
+        sources = _resolve_sources(pick.get("ref_ids", []), id_map)
+        if not sources:
+            continue
+        hydrated_picks.append(
+            {
+                "title": str(pick["title"]).strip(),
+                "tag": str(pick.get("tag") or "重点推荐").strip(),
+                "what": str(pick.get("what") or "").strip(),
+                "why": str(pick.get("why") or "").strip(),
+                "url": sources[0]["url"],
+                "source_name": sources[0]["name"],
+            }
+        )
+        if len(hydrated_picks) >= 3:
+            break
+
+    # 兜底：若模型未返回满 top_picks，按重要度自动补齐前 3 条
+    if len(hydrated_picks) < min(3, len(all_cards_flat)):
+        existing_urls = {p["url"] for p in hydrated_picks}
+        for c in sorted(all_cards_flat, key=lambda x: x.get("importance", 3), reverse=True):
+            u = c["sources"][0]["url"]
+            if u in existing_urls:
+                continue
+            first_sentence = re.split(r"[。！？]", c.get("summary", ""))[0].strip()
+            first_hl = (c.get("highlights") or ["值得进一步阅读详情"])[0]
+            hydrated_picks.append(
                 {
-                    "title": str(card["title"]).strip(),
-                    "tag": str(card.get("tag") or "精选动态").strip(),
-                    "importance": importance,
-                    "summary": str(card.get("summary") or "").strip(),
-                    "highlights": highlights,
-                    "sources": sources,
+                    "title": c["title"],
+                    "tag": c["tag"],
+                    "what": first_sentence or c["title"],
+                    "why": first_hl,
+                    "url": u,
+                    "source_name": c["sources"][0]["name"],
                 }
             )
-            total_curated += 1
+            existing_urls.add(u)
+            if len(hydrated_picks) >= 3:
+                break
 
     ai_filtered = int(ai_json.get("ai_filtered_noise_count", 0)) + int(
         fetch_stats.get("pre_filtered_ads", 0)
     )
     merged_dups = int(ai_json.get("merged_duplicates_count", 0))
     total_scanned = batch_count + int(fetch_stats.get("pre_filtered_ads", 0))
-    saved_minutes = max(5, round(total_scanned * 1.2))
 
     return {
         "date": date_str,
         "generated_at": datetime.now().astimezone().isoformat(),
+        "daily_pushed": False,
         "provider": provider_label,
         "headline": str(ai_json.get("headline") or f"{date_str} 科技与科研精选简报").strip(),
         "editor_note": str(
             ai_json.get("editor_note")
-            or f"今日共扫描 {total_scanned} 条资讯，已为你过滤软广与重复报道，提炼出 {total_curated} 条高价值动态。"
+            or f"今日共核对处理 {total_scanned} 条未读资讯，过滤 {ai_filtered} 条广告与低相关内容，精选出 {total_curated} 条动态。"
         ).strip(),
+        "source_status": fetch_stats.get("source_status", {}),
         "stats": {
             "raw_scanned": total_scanned,
             "ai_filtered_noise": ai_filtered,
             "merged_duplicates": merged_dups,
             "final_curated": total_curated,
-            "estimated_saved_minutes": saved_minutes,
             "prompt_tokens": token_usage.get("prompt_tokens", 0),
             "completion_tokens": token_usage.get("completion_tokens", 0),
         },
+        "top_picks": hydrated_picks,
         "sections": hydrated_sections,
-        "watch_alerts": [],
     }
 
 
-def _empty_report(date_str: str, fetch_stats: dict, watch_mode: bool) -> dict[str, Any]:
+def build_empty_report(date_str: str, fetch_stats: dict, watch_mode: bool = False) -> dict[str, Any]:
+    """当没有任何未读候选时，如实反映信源核对状态（若部分信源抓取失败则明确告警，绝不假报平安）。"""
+    src_status = fetch_stats.get("source_status", {})
+    failed_names = src_status.get("failed_names") or []
+
+    if failed_names:
+        headline = f"今日暂无新增未读内容（注意：{len(failed_names)} 个信源未能成功核对）"
+        editor_note = (
+            f"⚠️ 今日以下信源读取失败，未能完成核对：{', '.join(failed_names)}。"
+            "其余正常连接的信源在监控窗口内没有新增未读文章。"
+        )
+    else:
+        headline = "暂无新增未读动态" if not watch_mode else "暂无新增重点通知"
+        editor_note = (
+            f"已成功核对全部 {src_status.get('total_ok', 0)} 个信源，过去时间窗口内没有新的未读内容。"
+        )
+
     return {
         "date": date_str,
         "generated_at": datetime.now().astimezone().isoformat(),
-        "headline": "暂无新增未读动态" if not watch_mode else "暂无新增重点通知",
-        "editor_note": "过去时间窗口内各订阅源没有新的未读内容，去安心推进科研或休息吧！",
+        "daily_pushed": False,
+        "provider": "rule-only",
+        "headline": headline,
+        "editor_note": editor_note,
+        "source_status": src_status,
         "stats": {
             "raw_scanned": int(fetch_stats.get("raw_fetched", 0)),
             "ai_filtered_noise": int(fetch_stats.get("pre_filtered_ads", 0)),
             "merged_duplicates": 0,
             "final_curated": 0,
-            "estimated_saved_minutes": 5,
         },
+        "top_picks": [],
         "sections": {k: [] for k in SECTION_KEYS},
-        "watch_alerts": [],
     }

@@ -19,8 +19,8 @@
       --amber-soft: #fffbeb;
       --emerald: #059669;
       --emerald-soft: #ecfdf5;
-      --purple: #7c3aed;
-      --purple-soft: #f5f3ff;
+      --red: #dc2626;
+      --red-soft: #fef2f2;
       --shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
       --radius: 14px;
     }
@@ -39,16 +39,12 @@
       --amber-soft: rgba(245, 158, 11, 0.14);
       --emerald: #34d399;
       --emerald-soft: rgba(52, 211, 153, 0.14);
-      --purple: #a78bfa;
-      --purple-soft: rgba(167, 139, 250, 0.14);
+      --red: #f87171;
+      --red-soft: rgba(248, 113, 113, 0.14);
       --shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -59,13 +55,8 @@
       padding-bottom: 64px;
     }
 
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 16px; }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -85,22 +76,10 @@
       flex-wrap: wrap;
     }
 
-    .brand h1 {
-      font-size: 1.18rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
+    .brand h1 { font-size: 1.18rem; font-weight: 700; letter-spacing: -0.01em; }
+    .brand p { font-size: 0.78rem; color: var(--text-muted); }
 
-    .brand p {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
-
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .controls { display: flex; align-items: center; gap: 8px; }
 
     select, .icon-btn, .search-input {
       background: var(--surface-soft);
@@ -113,9 +92,7 @@
       transition: border-color 0.15s;
     }
 
-    select:focus, .search-input:focus {
-      border-color: var(--accent);
-    }
+    select:focus, .search-input:focus { border-color: var(--accent); }
 
     .icon-btn {
       cursor: pointer;
@@ -125,7 +102,6 @@
       padding: 7px 10px;
     }
 
-    /* Hero Digest Box */
     .digest-banner {
       margin-top: 18px;
       background: var(--surface);
@@ -135,18 +111,18 @@
       box-shadow: var(--shadow);
     }
 
-    .headline {
-      font-size: 1.12rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
+    .headline { font-size: 1.12rem; font-weight: 700; margin-bottom: 8px; color: var(--text); }
+    .editor-note { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 12px; }
 
-    .editor-note {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
+    .verify-bar {
+      font-size: 0.84rem;
+      padding: 8px 12px;
+      border-radius: 9px;
       margin-bottom: 14px;
+      font-weight: 500;
     }
+    .verify-ok { background: var(--emerald-soft); color: var(--emerald); }
+    .verify-warn { background: var(--red-soft); color: var(--red); }
 
     .stats-row {
       display: grid;
@@ -163,25 +139,11 @@
       text-align: center;
     }
 
-    .stat-val {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--accent);
-      display: block;
-    }
+    .stat-val { font-size: 1.05rem; font-weight: 700; color: var(--accent); display: block; }
+    .stat-val.warn { color: var(--amber); }
+    .stat-label { font-size: 0.73rem; color: var(--text-muted); }
 
-    .stat-label {
-      font-size: 0.73rem;
-      color: var(--text-muted);
-    }
-
-    /* Filter Bar */
-    .toolbar {
-      margin-top: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .toolbar { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
 
     .tabs {
       display: flex;
@@ -190,9 +152,7 @@
       padding-bottom: 4px;
       scrollbar-width: none;
     }
-    .tabs::-webkit-scrollbar {
-      display: none;
-    }
+    .tabs::-webkit-scrollbar { display: none; }
 
     .tab-btn {
       flex-shrink: 0;
@@ -207,23 +167,10 @@
       transition: all 0.15s;
     }
 
-    .tab-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .search-input { width: 100%; background: var(--surface); padding: 9px 13px; }
 
-    .search-input {
-      width: 100%;
-      background: var(--surface);
-      padding: 9px 13px;
-    }
-
-    /* Section & Cards */
-    .section-block {
-      margin-top: 24px;
-    }
-
+    .section-block { margin-top: 24px; }
     .section-header {
       display: flex;
       align-items: center;
@@ -231,15 +178,7 @@
       margin-bottom: 11px;
       padding: 0 2px;
     }
-
-    .section-title {
-      font-size: 1rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
+    .section-title { font-size: 1rem; font-weight: 700; display: flex; align-items: center; gap: 6px; }
     .section-count {
       font-size: 0.78rem;
       color: var(--text-muted);
@@ -248,11 +187,7 @@
       border-radius: 999px;
     }
 
-    .card-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    .card-list { display: flex; flex-direction: column; gap: 12px; }
 
     .card {
       background: var(--surface);
@@ -260,12 +195,9 @@
       border-radius: var(--radius);
       padding: 16px 18px;
       box-shadow: var(--shadow);
-      transition: transform 0.12s ease, border-color 0.15s ease;
+      transition: border-color 0.15s ease;
     }
-
-    .card:hover {
-      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-    }
+    .card:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); }
 
     .card-top {
       display: flex;
@@ -274,40 +206,12 @@
       gap: 8px;
       margin-bottom: 8px;
     }
-
-    .badges {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .badge {
-      font-size: 0.74rem;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-
-    .badge-tag {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .badge-hot {
-      background: var(--amber-soft);
-      color: var(--amber);
-    }
-
-    .badge-good {
-      background: var(--emerald-soft);
-      color: var(--emerald);
-    }
-
-    .badge-brief {
-      background: var(--surface-soft);
-      color: var(--text-muted);
-    }
+    .badges { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .badge { font-size: 0.74rem; font-weight: 600; padding: 2px 8px; border-radius: 6px; }
+    .badge-tag { background: var(--accent-soft); color: var(--accent); }
+    .badge-hot { background: var(--amber-soft); color: var(--amber); }
+    .badge-good { background: var(--emerald-soft); color: var(--emerald); }
+    .badge-brief { background: var(--surface-soft); color: var(--text-muted); }
 
     .fav-btn {
       background: transparent;
@@ -318,7 +222,6 @@
       font-size: 0.78rem;
       cursor: pointer;
     }
-
     .fav-btn.saved {
       background: var(--amber-soft);
       border-color: var(--amber);
@@ -326,18 +229,8 @@
       font-weight: 600;
     }
 
-    .card-title {
-      font-size: 1.02rem;
-      font-weight: 700;
-      line-height: 1.45;
-      margin-bottom: 8px;
-    }
-
-    .card-summary {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin-bottom: 10px;
-    }
+    .card-title { font-size: 1.02rem; font-weight: 700; line-height: 1.45; margin-bottom: 8px; }
+    .card-summary { font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 10px; }
 
     .highlights {
       background: var(--surface-soft);
@@ -346,7 +239,6 @@
       margin-bottom: 12px;
       list-style: none;
     }
-
     .highlights li {
       font-size: 0.85rem;
       color: var(--text);
@@ -354,7 +246,6 @@
       position: relative;
       padding-left: 14px;
     }
-
     .highlights li::before {
       content: "•";
       color: var(--accent);
@@ -363,13 +254,7 @@
       left: 2px;
     }
 
-    .sources-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-
+    .sources-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .source-link {
       display: inline-flex;
       align-items: center;
@@ -382,10 +267,7 @@
       border-radius: 999px;
       font-weight: 500;
     }
-
-    .source-link:hover {
-      opacity: 0.85;
-    }
+    .source-link:hover { opacity: 0.85; }
 
     .empty-state {
       margin-top: 28px;
@@ -398,20 +280,11 @@
       font-size: 0.92rem;
     }
 
-    footer {
-      margin-top: 40px;
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    footer { margin-top: 40px; text-align: center; font-size: 0.78rem; color: var(--text-muted); }
 
     @media (max-width: 600px) {
-      .stats-row {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .card {
-        padding: 14px 15px;
-      }
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .card { padding: 14px 15px; }
     }
   </style>
 </head>
@@ -433,22 +306,23 @@
     <section class="digest-banner" id="digestBanner">
       <div class="headline" id="headlineText">正在加载今日简报...</div>
       <div class="editor-note" id="editorNote"></div>
+      <div id="compVerifyBox" style="display:none;"></div>
       <div class="stats-row">
         <div class="stat-item">
+          <span class="stat-val" id="statSources">-</span>
+          <span class="stat-label">核对信源状态</span>
+        </div>
+        <div class="stat-item">
           <span class="stat-val" id="statScanned">-</span>
-          <span class="stat-label">扫读原始篇数</span>
+          <span class="stat-label">扫读未读篇数</span>
         </div>
         <div class="stat-item">
           <span class="stat-val" id="statFiltered">-</span>
-          <span class="stat-label">拦截软广与噪音</span>
+          <span class="stat-label">过滤软广与噪音</span>
         </div>
         <div class="stat-item">
           <span class="stat-val" id="statCurated">-</span>
-          <span class="stat-label">提炼高价值条目</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-val" id="statSaved">-</span>
-          <span class="stat-label">预计节省时间</span>
+          <span class="stat-label">今日精选条目</span>
         </div>
       </div>
     </section>
@@ -473,7 +347,7 @@
     <div id="contentArea"></div>
 
     <footer>
-      由 Gemini / DeepSeek 自动去重精读生成 · 只看结论，告别无效刷屏
+      由 Gemini / DeepSeek 自动去重精读生成 · 微信一分钟看重点，网页分类深读
     </footer>
   </main>
 
@@ -495,11 +369,8 @@
     let savedItemsMap = loadSavedMap();
 
     function loadSavedMap() {
-      try {
-        return JSON.parse(localStorage.getItem(SAVED_STORAGE_KEY) || "{}") || {};
-      } catch {
-        return {};
-      }
+      try { return JSON.parse(localStorage.getItem(SAVED_STORAGE_KEY) || "{}") || {}; }
+      catch { return {}; }
     }
 
     function persistSavedMap() {
@@ -547,9 +418,7 @@
     function matchesSearch(item, q) {
       if (!q) return true;
       const hay = [
-        item.title,
-        item.tag,
-        item.summary,
+        item.title, item.tag, item.summary,
         ...(item.highlights || []),
         ...((item.sources || []).map(s => s.name)),
       ].join(" ").toLowerCase();
@@ -595,6 +464,47 @@
       `;
     }
 
+    function updateBannerStats(report) {
+      document.getElementById("headlineText").textContent = report.headline || `${report.date} 每日精选`;
+      document.getElementById("editorNote").textContent = report.editor_note || "";
+
+      const st = report.stats || {};
+      const srcSt = report.source_status || {};
+      const srcEl = document.getElementById("statSources");
+
+      if (srcSt.total_checked) {
+        const failedCount = (srcSt.failed_names || []).length;
+        srcEl.textContent = `${srcSt.total_ok ?? 0}/${srcSt.total_checked} 正常`;
+        srcEl.className = failedCount > 0 ? "stat-val warn" : "stat-val";
+      } else {
+        srcEl.textContent = "历史归档";
+        srcEl.className = "stat-val";
+      }
+
+      document.getElementById("statScanned").textContent = `${st.raw_scanned ?? 0}`;
+      document.getElementById("statFiltered").textContent = `${st.ai_filtered_noise ?? 0}`;
+      document.getElementById("statCurated").textContent = `${st.final_curated ?? 0}`;
+
+      // 显式展示竞赛官网与异常信源核对状态，让人放心少刷
+      const verifyBox = document.getElementById("compVerifyBox");
+      const compFailed = srcSt.competition_failed || [];
+      const allFailed = srcSt.failed_names || [];
+      const compOk = srcSt.competition_checked_ok || [];
+      const compItems = ((report.sections || {}).competitions_and_baoyan) || [];
+
+      if (compFailed.length > 0 || allFailed.length > 0) {
+        verifyBox.style.display = "block";
+        verifyBox.className = "verify-bar verify-warn";
+        verifyBox.textContent = `⚠️ 今日未能成功核对：${allFailed.join("、")}（读取失败，请留意手动检查）`;
+      } else if (compOk.length > 0 && compItems.length === 0) {
+        verifyBox.style.display = "block";
+        verifyBox.className = "verify-bar verify-ok";
+        verifyBox.textContent = `✅ 竞赛源核验：已读取「${compOk.join("、")}」最新公告列表，今日无新发布通知`;
+      } else {
+        verifyBox.style.display = "none";
+      }
+    }
+
     function renderContent() {
       const container = document.getElementById("contentArea");
       const banner = document.getElementById("digestBanner");
@@ -623,7 +533,7 @@
 
       banner.style.display = "block";
       if (!currentReport) {
-        container.innerHTML = `<div class="empty-state">暂无简报数据，请先运行 <code>python3 src/main.py --mode demo</code> 或等待首次定时任务生成。</div>`;
+        container.innerHTML = `<div class="empty-state">暂无简报数据，请先运行 <code>python3 src/main.py --mode demo</code> 或等待定时任务生成。</div>`;
         return;
       }
 
@@ -653,7 +563,14 @@
       }
 
       if (!blocksHtml.length) {
-        container.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的条目。</div>`;
+        const srcSt = currentReport.source_status || {};
+        if (activeCategory === "competitions_and_baoyan" && (srcSt.competition_failed || []).length > 0) {
+          container.innerHTML = `<div class="empty-state">⚠️ 今日未能成功读取：${escapeHtml(srcSt.competition_failed.join("、"))}，无法确认是否有新竞赛通知，建议手动打开官网查看。</div>`;
+        } else if (activeCategory === "competitions_and_baoyan" && (srcSt.competition_checked_ok || []).length > 0 && !searchQuery) {
+          container.innerHTML = `<div class="empty-state">✅ 已核对「${escapeHtml(srcSt.competition_checked_ok.join("、"))}」最新文章列表，今日确实没有新发布的竞赛通知。</div>`;
+        } else {
+          container.innerHTML = `<div class="empty-state">当前筛选条件下没有匹配的条目。</div>`;
+        }
         return;
       }
 
@@ -668,11 +585,8 @@
       document.querySelectorAll("[data-save-key]").forEach(btn => {
         btn.addEventListener("click", () => {
           const k = btn.getAttribute("data-save-key");
-          if (savedItemsMap[k]) {
-            delete savedItemsMap[k];
-          } else if (lookup[k]) {
-            savedItemsMap[k] = lookup[k];
-          }
+          if (savedItemsMap[k]) delete savedItemsMap[k];
+          else if (lookup[k]) savedItemsMap[k] = lookup[k];
           persistSavedMap();
           renderContent();
         });
@@ -684,31 +598,17 @@
         const resp = await fetch(`./data/archive/${encodeURIComponent(dateStr)}.json?t=${Date.now()}`);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         currentReport = await resp.json();
-
-        document.getElementById("headlineText").textContent = currentReport.headline || `${dateStr} 每日精选`;
-        document.getElementById("editorNote").textContent = currentReport.editor_note || "";
-
-        const st = currentReport.stats || {};
-        document.getElementById("statScanned").textContent = `${st.raw_scanned ?? 0}`;
-        document.getElementById("statFiltered").textContent = `${st.ai_filtered_noise ?? 0}`;
-        document.getElementById("statCurated").textContent = `${st.final_curated ?? 0}`;
-        document.getElementById("statSaved").textContent = `~${st.estimated_saved_minutes ?? 15} min`;
+        updateBannerStats(currentReport);
 
         const url = new URL(window.location.href);
         url.searchParams.set("date", dateStr);
         window.history.replaceState({}, "", url);
 
         renderContent();
-      } catch (err) {
+      } catch {
         if (window.__LATEST_RADAR_BUNDLE__ && window.__LATEST_RADAR_BUNDLE__.report && window.__LATEST_RADAR_BUNDLE__.report.date === dateStr) {
           currentReport = window.__LATEST_RADAR_BUNDLE__.report;
-          document.getElementById("headlineText").textContent = currentReport.headline || `${dateStr} 每日精选`;
-          document.getElementById("editorNote").textContent = currentReport.editor_note || "";
-          const st = currentReport.stats || {};
-          document.getElementById("statScanned").textContent = `${st.raw_scanned ?? 0}`;
-          document.getElementById("statFiltered").textContent = `${st.ai_filtered_noise ?? 0}`;
-          document.getElementById("statCurated").textContent = `${st.final_curated ?? 0}`;
-          document.getElementById("statSaved").textContent = `~${st.estimated_saved_minutes ?? 15} min`;
+          updateBannerStats(currentReport);
           renderContent();
           return;
         }
@@ -784,7 +684,6 @@
           }
         }
         document.getElementById("headlineText").textContent = "等待生成首份简报数据";
-        document.getElementById("editorNote").textContent = "请运行 python3 src/main.py --mode demo 体验演示效果，或运行 --mode daily 拉取实时数据。";
         renderContent();
       }
     }

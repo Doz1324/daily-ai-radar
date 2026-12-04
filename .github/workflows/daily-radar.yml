@@ -1,22 +1,21 @@
 name: Daily AI Radar
 
 on:
-  # 0. 代码推送到 main 时自动发布静态网页（不重复触发 AI 采集）
+  # 代码推送到 main 时仅重新发布静态网页（数据自动从独立 radar-data 分支叠加）
   push:
     branches:
       - main
 
-  # 1. 每天早上自动运行：UTC 23:45 = 北京时间 07:45 启动（约 08:00 准点推送到微信）
+  # 双保险错峰定时（避开整点/整刻拥堵，防单次排队丢单）：
+  # 首轮 UTC 23:23 = 北京时间 07:23；备用轮 UTC 00:17 = 北京时间 08:17（若首轮已成功推过微信会自动0.1秒幂等退出）
   schedule:
-    - cron: "37 23 * * *"
-    # 如到大赛报名季需开启白天重点巡检（北京时间 12:30 与 18:30），取消下一行注释即可：
-    # - cron: "30 4,10 * * *"
+    - cron: "23 23 * * *"
+    - cron: "17 0 * * *"
 
-  # 2. 支持在 GitHub Actions 页面手动一键触发测试
   workflow_dispatch:
     inputs:
       mode:
-        description: "运行模式 (daily=每日全量早报, watch=重点竞赛巡检, demo=演示数据)"
+        description: "运行模式 (daily=每日早报, watch=重点竞赛巡检, demo=演示数据)"
         required: true
         default: "daily"
         type: choice
@@ -41,8 +40,21 @@ jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore persisted state from radar-data branch
+        run: |
+          if git ls-remote --exit-code --heads origin radar-data >/dev/null 2>&1; then
+            git fetch origin radar-data:radar-data
+            git checkout radar-data -- web/data/
+            git reset HEAD web/data/
+            echo "Restored web/data from radar-data branch."
+          else
+            echo "radar-data branch not initialized yet; using seed data from main."
+          fi
 
       - name: Set up Python 3.12
         if: github.event_name != 'push'
@@ -54,18 +66,6 @@ jobs:
       - name: Install lightweight dependencies
         if: github.event_name != 'push'
         run: pip install -r requirements.txt
-
-      - name: Determine execution mode
-        id: calc_mode
-        if: github.event_name != 'push'
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "30 4,10 * * *" ]; then
-            echo "mode=watch" >> "$GITHUB_OUTPUT"
-          else
-            echo "mode=daily" >> "$GITHUB_OUTPUT"
-          fi
 
       - name: Run AI Radar pipeline
         if: github.event_name != 'push'
@@ -80,23 +80,15 @@ jobs:
           WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
           SITE_BASE_URL: ${{ secrets.SITE_BASE_URL }}
           TWITTER_API_IO_KEY: ${{ secrets.TWITTER_API_IO_KEY }}
-        run: python src/main.py --mode "${{ steps.calc_mode.outputs.mode }}"
-
-      - name: Commit updated archive & seen_ids state
-        if: github.event_name != 'push'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data/
-          if git diff --cached --quiet; then
-            echo "No new data changes to commit."
-          else
-            git commit -m "chore(data): update radar archive $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+          MODE="daily"
+          EXTRA_FLAGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ inputs.mode }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            EXTRA_FLAGS="--scheduled"
           fi
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
+          python src/main.py --mode "$MODE" $EXTRA_FLAGS
 
       - name: Upload static site artifact
         uses: actions/upload-pages-artifact@v5
@@ -106,3 +98,27 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Persist updated web/data to radar-data branch (keep main HEAD untouched)
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          DATA_TMP=$(mktemp -d)
+          cp -R web/data/. "$DATA_TMP/"
+          if git show-ref --verify --quiet refs/heads/radar-data; then
+            git checkout -f radar-data
+          else
+            git checkout --orphan radar-data
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+          mkdir -p web/data
+          rm -rf web/data/*
+          cp -R "$DATA_TMP/." web/data/
+          git add web/data/
+          if git diff --cached --quiet; then
+            echo "No data changes to persist on radar-data."
+          else
+            git commit -m "chore(data): update radar state $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push origin radar-data
+          fi

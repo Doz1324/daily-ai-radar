@@ -1,11 +1,12 @@
 """
 多源异构信源采集层 (Collectors)
 支持：
-1. 标准 RSS / Atom (36氪、WeWe-RSS 微信公众号、RSSHub 等)
-2. arXiv 学术论文接口 (针对【触觉传感与触觉反馈】课题组方向免登录直连)
-3. Hacker News Algolia 高赞接口 (全球高信噪比 AI 工具与工程实践)
-4. Jina Reader 网页提取 (AIhot 热门榜、数模/学科竞赛官网通知等)
-5. X / Twitter 精选博主白名单接口 (Phase 3 接入 TwitterAPI.io)
+1. 标准 RSS / Atom (卡兹克 AIHOT 精选、差评 RSS、公众号 RSS 等)
+2. 全国数模官网公告专用采集器 (mcm_notice：直接读官方公告列表并点进内页核对发布时间、正文与附件)
+3. arXiv 学术论文接口 (针对【触觉传感与触觉反馈】课题组方向免登录直连)
+4. Hacker News Algolia 高赞接口 (全球高信噪比 AI 工具与工程实践)
+5. Jina Reader 网页提取 (自动剔除图片/静态资源，防误抓无关链接)
+6. X / Twitter 精选博主白名单接口
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ from dataclasses import asdict, dataclass
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import quote_plus, urljoin, urlparse
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -29,7 +31,24 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
 
-# 快速规则预筛：明显无价值的纯商业广告标题直接丢弃，省下大模型 Token
+STATIC_ASSET_EXTS = (
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".webp",
+    ".svg",
+    ".ico",
+    ".bmp",
+    ".css",
+    ".js",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".mp4",
+    ".mp3",
+)
+
 OBVIOUS_AD_PATTERNS = [
     re.compile(r"^(\[广告\]|【广告】|广告\s*\||推广\s*\||\[推广\])"),
     re.compile(r"(限时立减|扫码领课|保研岛.*训练营|夏令营.*报班|0元领.*资料包)"),
@@ -68,12 +87,13 @@ class _HTMLStripper(HTMLParser):
 def strip_html(raw_html: str, max_chars: int = 700) -> str:
     if not raw_html:
         return ""
+    cleaned_html = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw_html, flags=re.I | re.S)
     stripper = _HTMLStripper()
     try:
-        stripper.feed(raw_html)
+        stripper.feed(cleaned_html)
         text = stripper.get_text()
     except Exception:
-        text = re.sub(r"<[^>]+>", " ", raw_html)
+        text = re.sub(r"<[^>]+>", " ", cleaned_html)
         text = re.sub(r"\s+", " ", html.unescape(text)).strip()
     if len(text) > max_chars:
         return text[:max_chars].rstrip() + "..."
@@ -84,11 +104,15 @@ def is_obvious_ad(title: str) -> bool:
     return any(pat.search(title or "") for pat in OBVIOUS_AD_PATTERNS)
 
 
+def is_static_asset_url(url: str) -> bool:
+    path = urlparse(url).path.lower()
+    return path.endswith(STATIC_ASSET_EXTS)
+
+
 def parse_flexible_date(date_str: str) -> datetime | None:
     if not date_str:
         return None
     date_str = date_str.strip()
-    # RFC 2822 (RSS pubDate)
     try:
         dt = email.utils.parsedate_to_datetime(date_str)
         if dt.tzinfo is None:
@@ -96,7 +120,6 @@ def parse_flexible_date(date_str: str) -> datetime | None:
         return dt.astimezone(timezone.utc)
     except Exception:
         pass
-    # ISO 8601 (Atom updated/published)
     try:
         iso_clean = date_str.replace("Z", "+00:00")
         dt = datetime.fromisoformat(iso_clean)
@@ -105,6 +128,13 @@ def parse_flexible_date(date_str: str) -> datetime | None:
         return dt.astimezone(timezone.utc)
     except Exception:
         return None
+
+
+def _effective_cutoff(resp: requests.Response, hours: int) -> datetime:
+    """优先依据目标服务器 HTTP Date 响应头计算时间窗口，避免本机时钟偏差导致误过滤。"""
+    srv_date = parse_flexible_date(resp.headers.get("Date", ""))
+    ref_now = srv_date or datetime.now(timezone.utc)
+    return ref_now - timedelta(hours=hours)
 
 
 def _local_tag(tag: str) -> str:
@@ -118,37 +148,29 @@ def _child_text(elem: ET.Element, names: set[str]) -> str:
     return ""
 
 
-def _effective_cutoff(resp: requests.Response, hours: int) -> datetime:
-    """优先依据目标服务器 HTTP Date 响应头计算时间窗口，彻底避免本地系统时间偏差导致误过滤。"""
-    srv_date = parse_flexible_date(resp.headers.get("Date", ""))
-    ref_now = srv_date or datetime.now(timezone.utc)
-    return ref_now - timedelta(hours=hours)
-
-
 def collect_rss(
     src: dict,
     hours: int,
     max_items: int,
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
-    """解析标准 RSS 2.0 或 Atom 订阅源（支持 36氪、WeWe-RSS 公众号等）。"""
+    """解析标准 RSS 2.0 或 Atom 订阅源（支持 AIHOT 精选、差评 RSS、公众号 RSS 等）。"""
     url = src.get("url", "").strip()
-    if not url or "你的wewe-rss地址" in url:
+    if not url or "你的wewe-rss地址" in url or "你的订阅地址" in url:
         return [], 0
 
-    resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=20)
+    resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=25)
     resp.raise_for_status()
     cutoff = _effective_cutoff(resp, hours)
-    # 清理部分国内不规范 RSS 中未转义的裸 & 符号及非法控制字符
+
     xml_text = resp.content.decode(resp.apparent_encoding or "utf-8", errors="replace")
     xml_text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", xml_text)
     xml_text = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", xml_text)
     root = ET.fromstring(xml_text.encode("utf-8"))
 
-    entries: list[ET.Element] = []
-    for elem in root.iter():
-        if _local_tag(elem.tag) in {"item", "entry"}:
-            entries.append(elem)
+    entries: list[ET.Element] = [
+        elem for elem in root.iter() if _local_tag(elem.tag) in {"item", "entry"}
+    ]
 
     items: list[RawItem] = []
     pre_filtered = 0
@@ -161,7 +183,6 @@ def collect_rss(
             pre_filtered += 1
             continue
 
-        # 提取链接 (RSS <link>文本 或 Atom <link href="..."/>)
         link = _child_text(entry, {"link"})
         if not link:
             for child in entry:
@@ -172,7 +193,7 @@ def collect_rss(
                         link = href
                         break
         link = normalize_url(link)
-        if not link:
+        if not link or is_static_asset_url(link):
             continue
 
         pub_raw = _child_text(entry, {"pubDate", "published", "updated", "date"})
@@ -180,7 +201,10 @@ def collect_rss(
         if pub_dt and pub_dt < cutoff:
             continue
 
-        body_raw = _child_text(entry, {"encoded", "content", "description", "summary"})
+        # 优先取精简 description/summary，若为空再取全文 encoded/content，防止长文头部寒暄占满摘要
+        desc_raw = _child_text(entry, {"description", "summary"})
+        full_raw = _child_text(entry, {"encoded", "content"})
+        body_raw = desc_raw if len(strip_html(desc_raw, 120)) >= 30 else (full_raw or desc_raw)
         summary = strip_html(body_raw, max_chars=max_chars)
 
         items.append(
@@ -201,6 +225,101 @@ def collect_rss(
     return items, pre_filtered
 
 
+def collect_mcm_notice(
+    src: dict,
+    hours: int,
+    max_items: int,
+    max_chars: int,
+    state_is_seen_fn,
+) -> tuple[list[RawItem], int]:
+    """
+    全国大学生数学建模竞赛官网专用采集器：
+    1. 直接解析官网首页真实的公告节点链接 (/html_cn/node/*.html)，绝不混入图片或导航栏；
+    2. 若页面未解析出任何公告链接，主动抛错触发「今日未能核对」提醒，绝不假报“无新通知”；
+    3. 对未读公告点进详情页，核对真实发布时间（精确到分钟）、正文适用对象、截止日期与附件名。
+    """
+    base_url = src.get("url", "https://www.mcm.edu.cn/").strip()
+    resp = requests.get(base_url, headers={"User-Agent": USER_AGENT}, timeout=20)
+    resp.raise_for_status()
+    resp.encoding = resp.apparent_encoding or "utf-8"
+    cutoff = _effective_cutoff(resp, hours)
+
+    notice_candidates: list[tuple[str, str]] = []
+    seen_urls: set[str] = set()
+    for match in re.finditer(
+        r'href=["\']([^"\']*html_cn/node/[a-f0-9]+\.html)["\'][^>]*>(.*?)</a>',
+        resp.text,
+        flags=re.I | re.S,
+    ):
+        full_url = normalize_url(urljoin(base_url, match.group(1).strip()))
+        title = strip_html(match.group(2), max_chars=160)
+        if not title or full_url in seen_urls:
+            continue
+        seen_urls.add(full_url)
+        notice_candidates.append((title, full_url))
+
+    if not notice_candidates:
+        raise RuntimeError("数模官网未解析到 /html_cn/node/ 公告列表，页面结构异常")
+
+    shanghai_tz = ZoneInfo("Asia/Shanghai")
+    items: list[RawItem] = []
+
+    # 检查前 6 条最新公告，已读过的直接跳过不重复请求详情页
+    for list_title, detail_url in notice_candidates[:6]:
+        iid = make_item_id(detail_url, list_title)
+        if state_is_seen_fn(iid):
+            continue
+
+        detail_resp = requests.get(detail_url, headers={"User-Agent": USER_AGENT}, timeout=15)
+        detail_resp.raise_for_status()
+        detail_resp.encoding = detail_resp.apparent_encoding or "utf-8"
+        plain = strip_html(detail_resp.text, max_chars=4000)
+
+        # 提取内页精确发布时间（如 "2026-12-01 08:09"）
+        dt_match = re.search(r"(20\d{2}-\d{2}-\d{2})\s+(\d{2}:\d{2})", plain)
+        pub_dt: datetime | None = None
+        pub_label = "未知日期"
+        if dt_match:
+            pub_label = f"{dt_match.group(1)} {dt_match.group(2)}"
+            try:
+                local_dt = datetime.strptime(pub_label, "%Y-%m-%d %H:%M").replace(tzinfo=shanghai_tz)
+                pub_dt = local_dt.astimezone(timezone.utc)
+            except Exception:
+                pub_dt = None
+
+        # 严格核对发布时间是否在监控时间窗口内
+        if pub_dt and pub_dt < cutoff:
+            continue
+
+        # 截取正文核心区（从发布时间之后到“前一篇:”或“相关文章”之前）
+        body_slice = plain
+        if dt_match:
+            body_slice = plain[dt_match.end() :]
+        for stop_marker in ("前一篇:", "前一篇：", "相关文章"):
+            pos = body_slice.find(stop_marker)
+            if pos != -1:
+                body_slice = body_slice[:pos]
+        body_slice = body_slice.strip()
+
+        summary = f"官网公告发布时间: {pub_label} | 公告详情: {body_slice}"[:max_chars]
+        items.append(
+            RawItem(
+                id=iid,
+                title=list_title,
+                url=detail_url,
+                source_id=src["id"],
+                source_name=src["name"],
+                category=src["category"],
+                published_at=(pub_dt or datetime.now(timezone.utc)).isoformat(),
+                summary=summary,
+            )
+        )
+        if len(items) >= max_items:
+            break
+
+    return items, 0
+
+
 def collect_arxiv(
     src: dict,
     hours: int,
@@ -217,15 +336,11 @@ def collect_arxiv(
         "http://export.arxiv.org/api/query?"
         f"search_query={quote_plus(query)}&sortBy=submittedDate&sortOrder=descending&max_results={limit * 2}"
     )
-    # arXiv 官方 API 要求使用语义化科研脚本 User-Agent，伪装浏览器 UA 会被拦截返回 403
     arxiv_headers = {
         "User-Agent": "DailyAIRadar/1.0 (https://github.com/Doz1324/daily-ai-radar; tactile-robotics-reader)"
     }
     resp = requests.get(api_url, headers=arxiv_headers, timeout=25)
     if resp.status_code == 403:
-        # 备选走 arXiv 官方机器人学 RSS 源筛选触觉/力控相关论文
-        rss_resp = requests.get("https://rss.arxiv.org/rss/cs.RO", headers=arxiv_headers, timeout=25)
-        rss_resp.raise_for_status()
         kw_re = re.compile(r"(tactile|haptic|visuotactile|skin|touch|force|dexterous|grasp)", re.I)
         rss_items, _ = collect_rss(
             {**src, "url": "https://rss.arxiv.org/rss/cs.RO"},
@@ -235,10 +350,9 @@ def collect_arxiv(
         )
         matched = [it for it in rss_items if kw_re.search(it.title + " " + it.summary)]
         return (matched or rss_items)[:limit], 0
+
     resp.raise_for_status()
     root = ET.fromstring(resp.content)
-
-    # arXiv 周末不更新，放宽时间窗至96小时以保证周一/周末有新论文可读（靠 seen_ids 防重复）
     arxiv_cutoff = _effective_cutoff(resp, max(hours, 96))
 
     items: list[RawItem] = []
@@ -246,7 +360,7 @@ def collect_arxiv(
         if _local_tag(entry.tag) != "entry":
             continue
         title = re.sub(r"\s+", " ", _child_text(entry, {"title"})).strip()
-        link = _child_text(entry, {"id"}).strip()
+        link = normalize_url(_child_text(entry, {"id"}).strip())
         pub_dt = parse_flexible_date(_child_text(entry, {"published", "updated"}))
         if pub_dt and pub_dt < arxiv_cutoff:
             continue
@@ -288,10 +402,9 @@ def collect_hn_api(
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
     """通过 Hacker News Algolia 官方接口抓取高赞 AI 工具与技术热帖。"""
-    query = src.get("query", "AI OR LLM")
-    min_points = int(src.get("min_points", 80))
+    query = src.get("query", "AI")
+    min_points = int(src.get("min_points", 60))
 
-    # 先获取一次轻量响应校准服务器时间，避免本机时钟偏移
     probe = requests.get(
         "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=1",
         headers={"User-Agent": USER_AGENT},
@@ -316,6 +429,8 @@ def collect_hn_api(
         object_id = hit.get("objectID", "")
         hn_link = f"https://news.ycombinator.com/item?id={object_id}"
         target_url = normalize_url(hit.get("url") or hn_link)
+        if is_static_asset_url(target_url):
+            continue
         points = hit.get("points", 0)
         num_comments = hit.get("num_comments", 0)
         story_text = strip_html(hit.get("story_text") or "", max_chars=max_chars - 120)
@@ -344,9 +459,7 @@ def collect_jina_web(
     max_items: int,
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
-    """
-    通过 Jina Reader (r.jina.ai) 或原生网页链接提取榜单/通知页条目（如 AIhot、数模竞赛官网）。
-    """
+    """通过 Jina Reader 或原生网页提取资讯条目（严格剔除图片、样式表等静态资源链接）。"""
     page_url = src.get("url", "").strip()
     if not page_url:
         return [], 0
@@ -366,32 +479,35 @@ def collect_jina_web(
 
     extracted_links: list[tuple[str, str, str]] = []
     if markdown_text:
-        # 提取 Markdown 中的标题链接 [Title](https://...) 及其附近上下文
-        for match in re.finditer(r"\[([^\[\]\n]{8,140})\]\((https?://[^\s\)]+)\)", markdown_text):
+        # 负向先行断言 (?<!\!) 排除 Markdown 图片语法 ![alt](img_url)
+        for match in re.finditer(
+            r"(?<!\!)\[([^\[\]\n]{8,140})\]\((https?://[^\s\)]+)\)", markdown_text
+        ):
             title = re.sub(r"\s+", " ", match.group(1)).strip()
             link = normalize_url(match.group(2))
+            if is_static_asset_url(link) or title.lower().startswith("image "):
+                continue
             start = max(0, match.start() - 40)
             end = min(len(markdown_text), match.end() + 200)
             ctx = re.sub(r"\s+", " ", markdown_text[start:end]).strip()
             extracted_links.append((title, link, ctx[:max_chars]))
     else:
-        # 降级：直接抓取原始 HTML 提取 <a href="...">Title</a>
         resp = requests.get(page_url, headers={"User-Agent": USER_AGENT}, timeout=20)
+        resp.raise_for_status()
         resp.encoding = resp.apparent_encoding or "utf-8"
         for match in re.finditer(
             r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
             resp.text,
             flags=re.IGNORECASE | re.DOTALL,
         ):
-            href = urljoin(page_url, match.group(1).strip())
+            href = normalize_url(urljoin(page_url, match.group(1).strip()))
             title = strip_html(match.group(2), max_chars=140)
-            if len(title) >= 8 and href.startswith("http"):
-                extracted_links.append((title, normalize_url(href), title))
+            if len(title) >= 8 and href.startswith("http") and not is_static_asset_url(href):
+                extracted_links.append((title, href, title))
 
     seen_local: set[str] = set()
     items: list[RawItem] = []
     pre_filtered = 0
-
     ignore_words = {"登录", "注册", "关于我们", "隐私政策", "联系我们", "首页", "ICP备", "备案"}
 
     for title, link, ctx in extracted_links:
@@ -433,9 +549,7 @@ def collect_twitter_api(
     max_items: int,
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
-    """
-    Phase 3：通过 TwitterAPI.io 拉取白名单博主的原创干货推文（隔离 For You 推荐算法与主号风险）。
-    """
+    """通过 TwitterAPI.io 拉取白名单博主的原创干货推文。"""
     api_key = os.getenv("TWITTER_API_IO_KEY", "").strip()
     accounts = src.get("accounts", [])
     if not api_key or not accounts:
@@ -491,7 +605,10 @@ def fetch_all_sources(
     watch_only: bool = False,
     override_hours: int | None = None,
 ) -> tuple[list[RawItem], dict]:
-    """遍历启用的信源抓取未读内容，单源失败自动隔离不影响整体。"""
+    """
+    遍历启用的信源抓取未读内容，并输出精确的信源健康核对状态 (source_status)，
+    确保竞赛官网等关键源若抓取失败时，明确告知用户“今日未能核对”，绝不误报“无新通知”。
+    """
     site_cfg = config.get("site", {})
     llm_cfg = config.get("llm", {})
 
@@ -506,8 +623,11 @@ def fetch_all_sources(
 
     collected: list[RawItem] = []
     seen_in_batch: set[str] = set()
+    source_details: list[dict] = []
+
     stats = {
         "sources_checked": 0,
+        "sources_succeeded": 0,
         "sources_failed": [],
         "raw_fetched": 0,
         "skipped_seen": 0,
@@ -527,6 +647,8 @@ def fetch_all_sources(
         try:
             if stype == "rss":
                 batch, ads = collect_rss(src, hours, max_items, max_chars)
+            elif stype == "mcm_notice":
+                batch, ads = collect_mcm_notice(src, hours, max_items, max_chars, state_is_seen_fn)
             elif stype == "arxiv":
                 batch, ads = collect_arxiv(src, hours, max_items, max_chars)
             elif stype == "hn_api":
@@ -539,6 +661,7 @@ def fetch_all_sources(
                 print(f"[WARN] 未知信源类型 {stype}: {src.get('name')}")
                 continue
 
+            stats["sources_succeeded"] += 1
             stats["pre_filtered_ads"] += ads
             stats["raw_fetched"] += len(batch)
 
@@ -551,9 +674,43 @@ def fetch_all_sources(
                 collected.append(item)
                 new_from_src += 1
 
+            source_details.append(
+                {
+                    "id": src["id"],
+                    "name": src["name"],
+                    "category": src["category"],
+                    "ok": True,
+                    "fetched": len(batch),
+                    "new": new_from_src,
+                }
+            )
             print(f"[OK] {src['name']}: 抓到 {len(batch)} 条 (新增未读 {new_from_src} 条)")
         except Exception as exc:
-            print(f"[WARN] 信源抓取失败 [{src.get('name')}]: {exc}")
-            stats["sources_failed"].append({"name": src.get("name", ""), "error": str(exc)})
+            err_msg = str(exc)
+            print(f"[WARN] 信源抓取失败 [{src.get('name')}]: {err_msg}")
+            stats["sources_failed"].append({"name": src.get("name", ""), "error": err_msg})
+            source_details.append(
+                {
+                    "id": src.get("id", ""),
+                    "name": src.get("name", ""),
+                    "category": src.get("category", ""),
+                    "ok": False,
+                    "fetched": 0,
+                    "new": 0,
+                    "error": err_msg[:160],
+                }
+            )
 
+    comp_sources = [s for s in source_details if s["category"] == "competitions_and_baoyan"]
+    comp_ok_names = [s["name"] for s in comp_sources if s["ok"]]
+    comp_fail_names = [s["name"] for s in comp_sources if not s["ok"]]
+
+    stats["source_status"] = {
+        "total_checked": stats["sources_checked"],
+        "total_ok": stats["sources_succeeded"],
+        "failed_names": [s["name"] for s in source_details if not s["ok"]],
+        "competition_checked_ok": comp_ok_names,
+        "competition_failed": comp_fail_names,
+        "details": source_details,
+    }
     return collected, stats
