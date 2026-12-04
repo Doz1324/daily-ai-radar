@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T02:05:59.203698+00:00",
+  "daily_pushed": true,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "触觉与具身智能迎突破：TachinPose-VET与Contact-WAM亮相",
+  "editor_note": "今日重点关注具身智能中视触觉融合与多模态World Action Models的前沿论文，同时已过滤掉保研卖课引流与商业推广等噪声。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 7,
+        "new": 3
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 41,
+    "ai_filtered_noise": 6,
+    "merged_duplicates": 4,
+    "final_curated": 5,
+    "prompt_tokens": 9914,
+    "completion_tokens": 1294
+  },
+  "top_picks": [
+    {
+      "title": "TachinPose-VET：融合视觉、电磁与全手触觉的3D手部追踪",
+      "tag": "触觉感知前沿",
+      "what": "提出一种多模态融合的具身3D手部追踪框架，解决了传统传感器套套影响视觉外观的痛点。",
+      "why": "对从事灵巧手触觉感知与具身数据采集的大二课题组同学极具参考价值。",
+      "url": "http://arxiv.org/abs/2612.04906v1",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "Contact-WAM：将3D几何与触觉感知统一的10.5B世界动作模型",
+      "tag": "具身世界模型",
+      "what": "首个联合预测未来外观、3D几何与触觉反馈的10.5B规模世界动作模型（WAM）。",
+      "why": "展现了触觉专家模块在多模态大模型中的架构设计范式，启发视触觉融合算法研究。",
+      "url": "http://arxiv.org/abs/2612.01086v2",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "TALDE：基于物理导向专家后训练的触觉表征解耦框架",
+      "tag": "触觉表征解耦",
+      "what": "通过自监督后训练解耦静态与动态触觉特征，解决统一嵌入表征能力受限问题。",
+      "why": "针对光学触觉传感器（如GelSight）的物理交互解析提供了新的表征学习思路。",
+      "url": "http://arxiv.org/abs/2612.04871v1",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "MiniMax M4 与 OpenRouter 多模态代理生态",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：大模型在长程任务、代码智能体及视频多模态输入中的算力与上下文瓶颈。",
+          "核心用法/亮点：MiniMax 发布 2.74T 总参数、激活 66B 的开源 MoE 模型 M4，支持 1M Token 上下文与视频输入，在昇腾 950DT 上实现高吞吐。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：融合立体视觉、腕部电磁感应（EMF）与 TachinGlove_Pro-E 全手触觉信号。",
+          "核心创新点/指标：避免了传统感知手套改变手部视觉外观从而导致手部追踪器性能下降的痛点。",
+          "课题组启发：为灵巧手操作中的高精度具身触觉数据采集与手姿接触估计提供了可靠的多模态硬件/算法集成方案。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.04906v1"
+          }
+        ]
+      },
+      {
+        "title": "Is One Unified Embedding Good Enough? Decoupling Tactile Representations via Physics-Oriented Expert Post-Training",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：针对光学触觉传感器捕捉的局部形变与力变化视觉图案进行表征解耦。",
+          "核心创新点/指标：提出 TALDE 自监督后训练框架，利用低秩专家（Low-rank Experts）解耦静态与动态接触信息，克服了单一统一嵌入的局限性。",
+          "课题组启发：有利于深入理解视触觉传感器中的物理交互属性，提升触觉表征在多样化下游任务中的泛化能力。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.04871v1"
+          }
+        ]
+      },
+      {
+        "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：引入可作为可选输入的触觉专家模块（Tactile Expert），通过 Mixture of Transformers 接入共享主干网络。",
+          "核心创新点/指标：构建了包含 10.5B 参数的统一世界动作模型，在预测未来动作时同时输出场景外观、3D几何与触觉反馈。",
+          "课题组启发：展示了大规模世界模型中融合触觉模态的架构设计，对未来触觉反馈与具身智能结合具有重大指导意义。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.01086v2"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "美国八家科技巨头联合呼吁加快 PQC 迁移",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 等八家科技巨头发表联合声明，呼吁全面转向 NIST PQC 标准算法，以抵御量子计算攻击。",
+          "行业影响：标志着后量子密码学（PQC）正从实验室传闻加速向国家级系统与商业互联网基础设施全面落地。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"
+          },
+          {
+            "name": "差评君",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654712365&sn=d568dfcff4f82a1c85c677dc6c3bf802"
+          }
+        ]
+      }
+    ]
+  }
+}
