@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:02:28.208868+00:00",
+  "daily_pushed": true,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "Anthropic 推出 Artifacts 调用 Claude 动态交互，后量子密码学迁移引发关注",
+  "editor_note": "今日重点关注 Anthropic 的 Artifacts 新交互方式与 Mistral Vibe 编码智能体等实用 AI 工具；同时已严格过滤微信公众号的娱乐琐碎、商业快讯及与科研竞赛无关的杂音。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 3,
+        "new": 2
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 6,
+        "new": 0
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 23,
+    "ai_filtered_noise": 13,
+    "merged_duplicates": 0,
+    "final_curated": 4,
+    "prompt_tokens": 6485,
+    "completion_tokens": 866
+  },
+  "top_picks": [
+    {
+      "title": "Anthropic 演示 Advent of Claude：Artifacts 可直接调用 Claude 自身",
+      "tag": "效率工具",
+      "what": "Artifacts 模块现支持直接调用 Claude 本身，无需 API key 即可动态响应用户输入并调整页面。",
+      "why": "极大简化了前端动态原型与小工具的构建流程，免去繁琐的 API 托管配置，适合快速验证日常点子。",
+      "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "source_name": "卡兹克 AIHOT 精选"
+    },
+    {
+      "title": "Mistral Vibe：专为超大型代码库设计的新型 Coding Agent",
+      "tag": "开发利器",
+      "what": "Mistral 推出的全新编码智能体，专门针对大型复杂代码库（chonky codebases）进行优化和重构。",
+      "why": "能显著提升处理庞大工程项目和科研代码时的重构与调试效率，减轻日常编程的负担。",
+      "url": "https://mistral.ai/products/vibe/",
+      "source_name": "Hacker News 高赞 AI 与工具"
+    },
+    {
+      "title": "Make Me a Million-Bench：真实世界 AI 创业基准",
+      "tag": "AI 评估",
+      "what": "Make Me a Million-Bench：真实世界 AI 创业基准",
+      "why": "解决痛点：现有基准测试脱离真实商业与工程落地的复杂约束。",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source_name": "Hacker News 高赞 AI 与工具"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "Anthropic 演示 Artifacts 直接调用 Claude",
+        "tag": "AI 工具",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：告别繁琐的 API Key 配置与外部服务器托管，实现前端页面的即时动态交互。",
+          "核心用法/亮点：在 Artifacts 中直接调用 Claude，生成的应用（如游戏或导师页面）可根据用户输入动态实时响应。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+          }
+        ]
+      },
+      {
+        "title": "Mistral Vibe: 面向超大型代码库的 Coding Agent",
+        "tag": "开发利器",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：传统大模型在面对庞大、复杂的工程代码库时容易上下文迷失和效率低下。",
+          "核心用法/亮点：专为大型代码库打造，能够深度理解全局架构并进行高效的代码重构与补全。"
+        ],
+        "sources": [
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://mistral.ai/products/vibe/"
+          }
+        ]
+      },
+      {
+        "title": "Make Me a Million-Bench：真实世界 AI 创业基准",
+        "tag": "AI 评估",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：现有基准测试脱离真实商业与工程落地的复杂约束。",
+          "核心用法/亮点：测试 AI 在真实世界中自主构建和运营公司的能力，为评估高级智能体的综合决策力提供新标杆。"
+        ],
+        "sources": [
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://andonlabs.com/evals/mmm-bench"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [],
+    "tech_news": [
+      {
+        "title": "八大科技巨头联合响应：加速迁移至后量子密码学体系",
+        "tag": "行业动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：面对前沿 AI 可能带来的密码学破解风险，美国国安局及 Anthropic、OpenAI、谷歌等巨头呼吁加速向后量子密码学过渡。",
+          "行业影响：标志着全球互联网底层安全加密体系正迎来历史性的重构节点。"
+        ],
+        "sources": [
+          {
+            "name": "差评君",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654712881&sn=f7395aac5db8f2e23e38f18793585439"
+          }
+        ]
+      }
+    ]
+  }
+}
