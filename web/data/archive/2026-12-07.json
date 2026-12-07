@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:21:33.901181+00:00",
+  "daily_pushed": true,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "触觉VLA模型AM-TEC与仿生纤毛磁性传感器突破质感识别",
+  "editor_note": "今日重点关注触觉传感前沿的两项硬核突破（视触觉VLA多模态Token动态路由与仿生纤毛磁性传感器），并过滤了大量商业财经播报、驾考水帖与软文引流噪音。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 8,
+        "new": 8
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 7,
+        "new": 7
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 5,
+        "new": 2
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 33,
+    "ai_filtered_noise": 21,
+    "merged_duplicates": 2,
+    "final_curated": 7,
+    "prompt_tokens": 8007,
+    "completion_tokens": 1546
+  },
+  "top_picks": [
+    {
+      "title": "AM-TEC：基于专家选择的视触觉VLA模型动作相关多模态Token动态路由",
+      "tag": "触觉感知算法",
+      "what": "针对VLA模型引入触觉等稀疏模态易导致性能下降的问题，提出AM-TEC通过专家选择实现动作相关多模态Token动态路由。",
+      "why": "对从事灵巧手触觉感知与多模态融合的课题组极具启发，解决了盲目融合全量感官数据导致效率低下的痛点。",
+      "url": "http://arxiv.org/abs/2612.07450v1",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "基于仿生纤毛磁性传感器的机器人主动滑动质感识别",
+      "tag": "触觉传感设计",
+      "what": "开发了一种仿生纤毛磁性触觉传感器，通过主动滑动和基底霍尔传感器捕捉三轴磁场变化，配合CERA-Net实现织物纹理识别。",
+      "why": "为柔性电子皮肤与表面质感精细辨识提供了优秀的新型硬件设计方案，适合硬件设计方向参考。",
+      "url": "http://arxiv.org/abs/2612.07406v1",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "OpenRouter 对比 DeepSeek V4.1 Flash 与 Claude 5.5 编码成本与质量",
+      "tag": "AI提效工具",
+      "what": "OpenRouter 依托 Claude Code 真实会话对 DeepSeek V4.1 Flash 与 Claude 5.5 系列进行了编码成本与质量实测。",
+      "why": "能帮程序员和科研党在日常写代码、跑实验脚本时选择性价比最高的大模型API，显著降低算力开销。",
+      "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "source_name": "卡兹克 AIHOT 精选"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "OpenRouter 实测 DeepSeek V4.1 Flash 与 Claude 5.5 编码成本与质量",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：高频调用大模型编写科研代码和调试脚本的经济成本过高问题。",
+          "核心用法/亮点：在 10 到 49 轮真实会话中，DeepSeek V4.1 Flash 展现了极致性价比（中位成本仅 $0.027），且全数通过隐藏测试。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
+          }
+        ]
+      },
+      {
+        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化用法",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：科研汇报和数据分析时图表制作繁琐、交互性差的问题。",
+          "核心用法/亮点：由 Claude 根据提问从零生成非模板套用的交互式 HTML 图表，支持点击元素触发或直接通过自然语言调整滑块、样式。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+          }
+        ]
+      },
+      {
+        "title": "数学家与AI助手：开源数学模型研究辅助工具热议",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：数学定理推导和形式化验证过程中缺乏可靠智能助手的问题。",
+          "核心用法/亮点：Hacker News 热议如何让开源模型成为数学家可靠的科研助手，结合形式化验证加速前沿猜想推进。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "title": "AM-TEC：视触觉VLA模型中的动作相关多模态Token动态路由",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：针对视觉-语言-动作（VLA）模型引入触觉等非预训练稀疏模态时性能反而下降的痛点，设计了混合专家路由机制。",
+          "核心创新点/指标：提出 AM-TEC（Action-Relevant Multimodal Token Routing via Expert Choice），根据任务不同阶段动态选择与动作高度相关的感官Token，避免全量处理的次优性。",
+          "课题组启发：为灵巧手视触觉融合中的多模态对齐与冗余信息过滤提供了高效的算法架构设计思路。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.07450v1"
+          }
+        ]
+      },
+      {
+        "title": "基于仿生纤毛磁性传感器的机器人主动滑动质感识别",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：利用柔性顺应性纤毛的侧壁在织物表面主动滑动，纤毛弯曲位移嵌入式永磁体，底部霍尔传感器记录三轴磁场变化。",
+          "核心创新点/指标：搭配专门设计的分类器 CERA-Net，通过学习门控机制组合因果时间卷积的局部波形特征，实现对织物精细编织结构的精准识别。",
+          "课题组启发：为电子皮肤和触觉传感器在微细结构、表面粗糙度及质感辨识方面的硬件结构设计提供了一条新颖的仿生路线。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.07406v1"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "美国家安全局（NSA）拟对AI密码学研究推出大范围限制",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：据报道，美国国家安全局拟对AI企业的密码学研究实施限制，要求从业者持安全许可并对重大发现先行审阅，引发行业广泛关注。",
+          "行业影响：科技巨头与开源社区在AI赋能密码学与安全漏洞挖掘方面的研发步伐可能面临合规性放缓。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+          }
+        ]
+      },
+      {
+        "title": "YouTube 宣布停止为纯AI生成曲目支付音乐订阅分成",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：YouTube 官方宣布将不再为 100% AI 生成的曲目支付音乐订阅分成，并将优化推荐算法减少低质AI音乐。",
+          "行业影响：平台对纯AI生成内容版权及商业变现的打击力度升级，保护真人创作者权益成为趋势。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+          }
+        ]
+      }
+    ]
+  }
+}
