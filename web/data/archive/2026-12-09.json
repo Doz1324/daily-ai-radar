@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:45:48.021518+00:00",
+  "daily_pushed": true,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "ViTacDex视触觉灵巧操作新框架发布，Nano Banana 3与MiniMax Code重塑多模态与工程流",
+  "editor_note": "今日重点关注ViTacDex视触觉灵巧手研究与Nano Banana 3、MiniMax Code等高频提效工具；过滤了保研引流文、尾部商业推广及纯宏观大盘播报。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 7,
+        "new": 7
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 8,
+        "new": 1
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 39,
+    "ai_filtered_noise": 0,
+    "merged_duplicates": 6,
+    "final_curated": 6,
+    "prompt_tokens": 9218,
+    "completion_tokens": 1304
+  },
+  "top_picks": [
+    {
+      "title": "ViTacDex：融合视触觉的灵巧手抓取重定向策略",
+      "tag": "触觉前沿",
+      "what": "提出基于教师-学生训练范式的视触觉策略学习框架，实现灵巧手在不确定性下的鲁棒物体在手旋转重定向。",
+      "why": "契合灵巧手触觉感知与视触觉融合课题方向，提供了一套可落地的多模态融合与Sim-to-Real方案。",
+      "url": "http://arxiv.org/abs/2612.12760v1",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "Google Nano Banana 3：多平台上线带来强大图层与SVG直出",
+      "tag": "效率工具",
+      "what": "Google发布具备图层拆分、透明通道PNG及SVG直出的新一代生图与编辑模型，已在多平台推出。",
+      "why": "图层拆分与精准编辑能力可大幅提升科研汇报插图与PPT制作效率。",
+      "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws",
+      "source_name": "卡兹克 AIHOT 精选"
+    },
+    {
+      "title": "MiniMax Code：大幅降低Token消耗的开源编程Agent",
+      "tag": "开发提效",
+      "what": "MiniMax发布同等质量下Token消耗降低57.1%的开源代码Agent产品，综合任务盲测表现亮眼。",
+      "why": "能显著降低日常写科研代码、调用大模型API的成本与Token消耗。",
+      "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
+      "source_name": "卡兹克 AIHOT 精选"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "Google Nano Banana 3 图像生成模型全平台上线",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：传统生图模型难以进行局部无损精细编辑与图层结构分离。",
+          "核心用法/亮点：支持图层拆分、透明通道PNG直出、SVG可编辑图层、精确HEX色号控制及多轮一致编辑。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+          }
+        ]
+      },
+      {
+        "title": "MiniMax Code：高性价比的开源代码智能助手",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：日常软件工程与多任务Agent开发中Token消耗过高、成本昂贵的问题。",
+          "核心用法/亮点：在综合任务盲测中性能对标顶尖模型，单任务Token消耗与加权成本降低超过55%并完全开源。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m"
+          }
+        ]
+      },
+      {
+        "title": "OpenRouter 评测 Claude Skills 按需加载机制",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：长Prompt中塞入大量技能库导致输入Token严重浪费的问题。",
+          "核心用法/亮点：实测表明按需加载机制相比全量放入System Prompt可减少91%~94%的输入Token。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "传感/反馈方案：结合视觉、触觉传感器与本体感觉的多模态感知系统。",
+          "核心创新点/指标：将物体在手重定向建模为目标条件轴角旋转任务，采用两阶段教师-学生训练范式实现真实世界复杂环境下的鲁棒控制。",
+          "课题组启发：为灵巧手视触觉融合控制与Sim-to-Real策略蒸馏提供了极具参考价值的架构范例。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.12760v1"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "字节即梦首发接入阿里新模型 HappyWan",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：字节跳动打破二选一传闻，在HappyWan发布首日即将其纳入即梦平台矩阵。",
+          "行业影响：体现了大模型平台从封闭走向开放的多方生态合作趋势。"
+        ],
+        "sources": [
+          {
+            "name": "差评君",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654713276&sn=cabe2c442ad70d02a9a561b71979e6b8"
+          }
+        ]
+      },
+      {
+        "title": "Steam 因 AI 生成游戏泛滥取消明年 2 月新品节",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：由于低质量AI生成游戏激增导致审核爆缸，Steam取消原定新品节并延长审核周期。",
+          "行业影响：AI工具的爆发式普及正在对传统数字分发平台的审核机制和独立游戏生态造成巨大冲击。"
+        ],
+        "sources": [
+          {
+            "name": "差评君",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654713276&sn=dcd8fce91bd507e8d145fb01cab74f0f"
+          }
+        ]
+      }
+    ]
+  }
+}
