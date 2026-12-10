@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:22:07.698284+00:00",
+  "daily_pushed": true,
+  "provider": "DeepSeek (deepseek-chat)",
+  "headline": "触觉表征新范式与Claude表格编辑上线",
+  "editor_note": "今日重点看两篇触觉arXiv：ToaSt将触觉图像压缩为物理状态供VLM调用，ECF用接触几何场实现跨传感器表征；工具侧Claude电子表格Beta可核查公式来源。已过滤券商快讯、宏观政策播报、电商软文与玩梗水帖。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 10,
+        "new": 10
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 7,
+        "new": 2
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 44,
+    "ai_filtered_noise": 18,
+    "merged_duplicates": 5,
+    "final_curated": 13,
+    "prompt_tokens": 9257,
+    "completion_tokens": 2596
+  },
+  "top_picks": [
+    {
+      "title": "ToaSt：把触觉变成智能体可读的状态",
+      "tag": "触觉前沿",
+      "what": "训练触觉解释器将触觉图像映射为紧凑物理状态，供VLM代码智能体直接判断与分支。",
+      "why": "直击原始触觉图像无法被程序评估的痛点，对灵巧手触觉感知与VLA结合有直接启发。",
+      "url": "http://arxiv.org/abs/2612.10533v2",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "ECF：无需共享潜空间的跨传感器触觉表征",
+      "tag": "触觉前沿",
+      "what": "用所有传感器共享的2D接触几何场作为中间表征，各传感器自学估计器与渲染器。",
+      "why": "解决不同触觉传感器输出格式不通用的问题，对课题组多传感器数据复用与迁移很有参考价值。",
+      "url": "http://arxiv.org/abs/2612.09141v2",
+      "source_name": "arXiv 触觉传感与反馈前沿"
+    },
+    {
+      "title": "Claude电子表格编辑Beta：公式可核查可撤销",
+      "tag": "AI工具",
+      "what": "Anthropic推出Claude表格编辑Beta，保留单元格公式、改动高亮可单独撤销，支持250+函数。",
+      "why": "做实验数据整理与竞赛建模表格时，可追溯每个数字来源，比纯生成式表格更可控。",
+      "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
+      "source_name": "卡兹克 AIHOT 精选"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "Claude推出电子表格编辑Beta，支持250+函数与逐格撤销",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "Anthropic上线Claude电子表格编辑Beta，公式保留在单元格中可核查来源，每次改动轮廓高亮并支持单独撤销，右键可看修改历史，支持Excel、CSV、Google Sheets导入，不含宏与VBA，面向Pro及以上付费用户。",
+        "highlights": [
+          "解决痛点：AI改表格常黑箱覆盖公式，此功能保留公式并高亮改动，便于核查每个数字来源",
+          "核心用法：导入现有表格后让Claude改公式或补数据，逐格撤销与修改历史降低误改风险"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+          }
+        ]
+      },
+      {
+        "title": "Google AI Ultra订阅可在Amp、OpenCode等第三方编码Agent中用Gemini 4",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "Google推出试点，AI Ultra订阅者获独立月度额度，可在Amp、OpenClaw、OpenCode、Pi等第三方编码Agent中直接使用Gemini 4，无需API key，试点持续到2027年1月9日。",
+        "highlights": [
+          "解决痛点：免去单独申请API key与计费配置，订阅额度直接打通多个编码Agent",
+          "核心亮点：覆盖Amp、OpenCode、OpenClaw等主流终端Agent，适合对比不同Agent在同一模型下的表现"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          }
+        ]
+      },
+      {
+        "title": "Cloudflare开源security-audit-skill：代码harness编排审计",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "Cloudflare开源新版security-audit-skill，把审计编排从提示词改为代码harness，无需专用安全模型；盲测10个已修复漏洞找到7个，全量审计成本约15至100美元，同代码两次运行一致率约90%。",
+        "highlights": [
+          "解决痛点：纯提示词审计结果不稳定，改用代码harness后一致率显著高于所测开源工具",
+          "核心用法：可作为代码仓库安全自查的自动化流程参考，成本与稳定性有明确量化"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+          }
+        ]
+      },
+      {
+        "title": "CMU发布Safety Nudges浏览器扩展，实时提示LLM对话风险",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "CMU团队发布Chrome扩展Safety Nudges，用另一提供商的外部LLM审查ChatGPT与Claude对话，按14类风险（过度自信、幻觉、谄媚、拟人化、隐私等）给出上下文警告、风险等级与证据片段。",
+        "highlights": [
+          "解决痛点：日常用LLM写代码或查资料时难以及时发现幻觉与过度自信表述",
+          "核心亮点：跨提供商审查，按14类风险分级并附证据片段，适合科研写作时自查"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx"
+          }
+        ]
+      },
+      {
+        "title": "卡兹克开源Agent Cast Skill：原客户端内互相派活",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "作者开源Agent Cast Skill（MIT协议），让用户在Claude Code、Codex、Antigravity等原有Agent客户端中用一句话调用其他Agent协同，无需切换窗口复制粘贴。",
+        "highlights": [
+          "解决痛点：多Agent协作需反复切窗口复制上下文，效率低且易丢信息",
+          "核心用法：在现有客户端内一句话派活给其他Agent，适合多模型交叉验证代码或方案"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp"
+          }
+        ]
+      },
+      {
+        "title": "Midjourney发布V9模型，向往期订阅用户发25张免费额度",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "Midjourney发布V9图像模型，新增输入时实时预览、4K放大器、新编辑模型、更好排版与面向长复杂提示词的thinking mode；曾订阅未付费用户可登录领25张免费图片额度试用。",
+        "highlights": [
+          "核心亮点：实时预览与thinking mode降低长提示词调试成本，4K放大器利于出图后处理",
+          "适用场景：做海报、示意图或论文配图草稿时可先免费额度试效果"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "title": "ToaSt：把触觉作为状态供代码智能体操作",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "针对前沿VLM机器人智能体如何接入触觉的问题，作者指出直接喂原始触觉图像会抬高每次决策成本，且程序无法直接对图像求值或分支；ToaSt训练触觉解释器将每张触觉图像映射为紧凑物理状态，供VLM代码智能体调用。",
+        "highlights": [
+          "传感/反馈方案：触觉图像经解释器压缩为紧凑物理状态，而非直接输入原始图像",
+          "核心创新点：让代码生成型智能体能对触觉状态做程序化判断与分支，降低每步决策成本",
+          "课题组启发：视触觉传感器输出可考虑先转成结构化状态再接入VLA，兼顾可解释与效率"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.10533v2"
+          }
+        ]
+      },
+      {
+        "title": "ECF：用显式接触场实现跨传感器触觉表征",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "不同触觉传感器转导机制与输出格式各异，导致感知模型难以跨传感器复用；作者提出Explicit Contact Fields，用所有传感器共享的2D接触几何场作为中间表征，每个传感器自学场估计器与渲染器，无需配对按压或大规模预训练。",
+        "highlights": [
+          "传感/反馈方案：以接触几何场为共享2D域，各传感器学自己的估计器（信号到场）与渲染器（场到信号）",
+          "核心创新点：绕开共享潜空间与信号翻译，利用异构传感器本就共享的物理量——接触几何",
+          "课题组启发：多传感器数据融合或跨平台迁移时，可优先寻找物理上共享的中间量而非强行对齐特征"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈前沿",
+            "url": "http://arxiv.org/abs/2612.09141v2"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "title": "英伟达补交10-Q：风险因素增至11项，披露多方调查与出口违规可能",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "英伟达在SEC期限前补交延迟的10-Q，风险因素从上季3项增至11项，披露SEC、DOJ、商务部及多州调查，承认与未具名客户相关的出口违规合理可能、罚款可能重大；同时披露1180亿美元担保、H200对华业务4亿美元亏损及收购Hugging Face交易可能受反开源游说影响。",
+        "highlights": [
+          "核心事实：风险因素由3项增至11项，措辞从潜在问题转为承认现存问题，财务内控不可再依赖",
+          "行业影响：出口管制与反开源游说同时施压，AI芯片供应链与开源模型并购不确定性上升"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/x9hp09nc4byxuytjglttq6in8"
+          }
+        ]
+      },
+      {
+        "title": "美国首次起诉英伟达芯片走私案，涉约25亿美元服务器",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "美国司法部首次起诉三名男子，指控通过空壳公司与假服务器将约25亿美元含Nvidia B200与H200的Supermicro服务器未经许可走私至中国，供Megaspeed等买家使用；解封短信显示Alice Huang疑似中间人但未被列为被告。",
+        "highlights": [
+          "核心事实：涉案金额约25亿美元，涉及B200与H200高端GPU，为首次此类刑事起诉",
+          "行业影响：芯片出口合规执法升级，与英伟达10-Q披露的出口违规风险相互印证"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+          }
+        ]
+      },
+      {
+        "title": "黄仁勋基本薪资降至1美元，四高管各获1500万美元限制性股票",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "英伟达12月9日申报披露，黄仁勋复任CEO后年度基本薪资降至1美元，至2028财年末不参加现金激励计划，也不会在2028财年高管薪酬流程中获新股权奖励；四位高管各获目标价值1500万美元限制性股票单位。",
+        "highlights": [
+          "核心事实：CEO基本薪资1美元且放弃现金激励与新股权，薪酬与公司长期股价深度绑定",
+          "行业影响：创始人式薪酬结构在AI芯片巨头中强化长期激励信号"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/wccql804om0qway3ngd09pfw7"
+          }
+        ]
+      },
+      {
+        "title": "MIT用卫星首次量化数据中心NOx排放，对象为SpaceX Colossus 2",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "MIT航空航天团队利用NASA TEMPO卫星数据，首次从太空量化数据中心可探测的空气污染排放，研究对象为孟菲斯SpaceX Colossus 2，该设施2026年1月投运后主要由临时拖车式燃气轮机供电。",
+        "highlights": [
+          "核心事实：首次用卫星遥感量化单个数据中心的NOx排放，供电方式为拖车式燃气轮机",
+          "行业影响：AI算力扩张的能源与环境外部性开始被独立遥感手段监测"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab"
+          }
+        ]
+      },
+      {
+        "title": "阿里成立企业AI事业部，特斯拉传解散4680电池团队",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "阿里巴巴宣布在ATH成立企业AI事业部；同期传特斯拉负责电池生产的副总裁离职后无继任者，独立4680电池团队被撤销，相关人员划归制造与车辆工程高管管理；美团辟谣骑手超时扣收入0.25%的说法。",
+        "highlights": [
+          "核心事实：阿里加码企业级AI组织架构，特斯拉收缩4680电池独立团队",
+          "行业影响：AI企业服务竞争加剧，电池自研路线在特斯拉内部权重下降"
+        ],
+        "sources": [
+          {
+            "name": "差评君",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654713535&sn=4660d101b809bd7cc5030ee265f3990a"
+          }
+        ]
+      }
+    ]
+  }
+}
