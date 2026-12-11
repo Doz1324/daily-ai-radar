@@ -3,103 +3,286 @@
   "generated_at": "2026-12-11T12:09:12.314426+00:00",
   "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
-  "headline": "微软发布高性价比编码模型，开源AI权重监管法案引发热议",
-  "editor_note": "今日重点关注微软 MAI Code 2.1 带来的低成本高效编码方案，以及美国关于开源AI模型权重限制和KYC审查的政策动态。已过滤营销号卖课、水贴及纯宏观大盘播报等噪音。",
+  "headline": "具身智能端侧推理突破与大模型递归改进预警",
+  "editor_note": "今日重点关注触觉/具身智能领域的端侧推理模型（如ETA0-27B不加动作头直接操控机械臂）以及AI编程与工具链提效方案。已严格过滤保研机构卖课引流、公众号尾部商业推广及无关科技泛水贴。",
   "source_status": {
-    "total_checked": 6,
-    "total_ok": 6,
-    "failed_names": [],
-    "competition_checked_ok": [
-      "全国大学生数学建模竞赛官网"
+    "check_mode": "daily",
+    "total_checked": 21,
+    "total_ok": 20,
+    "failed_names": [
+      "arXiv 触觉传感与反馈"
     ],
+    "competition_checked_ok": [],
     "competition_failed": [],
+    "official_notices_found": [],
     "details": [
       {
         "id": "aihot_news",
         "name": "卡兹克 AIHOT 精选",
         "category": "tools_and_ai",
+        "official_notice": false,
         "ok": true,
         "fetched": 12,
-        "new": 12
+        "new": 0
       },
       {
-        "id": "wx_chaping",
-        "name": "差评君",
-        "category": "tech_news",
+        "id": "wx_qbitai",
+        "name": "量子位",
+        "category": "tools_and_ai",
+        "official_notice": false,
         "ok": true,
-        "fetched": 6,
-        "new": 6
+        "fetched": 7,
+        "new": 7
       },
       {
-        "id": "36kr_feed",
-        "name": "36氪实时快讯",
-        "category": "tech_news",
+        "id": "wx_xinzhiyuan",
+        "name": "新智元",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 3
+      },
+      {
+        "id": "sspai_feed",
+        "name": "少数派",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 4,
+        "new": 4
+      },
+      {
+        "id": "ruanyifeng_weekly",
+        "name": "阮一峰科技爱好者周刊",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 1
+      },
+      {
+        "id": "hn_front_page",
+        "name": "Hacker News 首页高赞",
+        "category": "tools_and_ai",
+        "official_notice": false,
         "ok": true,
         "fetched": 15,
         "new": 11
       },
       {
-        "id": "hn_ai_tools",
-        "name": "Hacker News 高赞 AI 与工具",
+        "id": "github_trending",
+        "name": "GitHub 每日热门开源",
         "category": "tools_and_ai",
+        "official_notice": false,
         "ok": true,
         "fetched": 12,
         "new": 12
       },
       {
-        "id": "arxiv_tactile",
-        "name": "arXiv 触觉传感与反馈前沿",
-        "category": "tactile_research",
+        "id": "product_hunt",
+        "name": "Product Hunt 今日新品",
+        "category": "tools_and_ai",
+        "official_notice": false,
         "ok": true,
-        "fetched": 4,
-        "new": 0
+        "fetched": 14,
+        "new": 14
       },
       {
-        "id": "cumcm_official",
-        "name": "全国大学生数学建模竞赛官网",
-        "category": "competitions_and_baoyan",
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": false,
+        "fetched": 0,
+        "new": 0,
+        "error": "429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=all%3A%22tactile+sensor%22+OR+all%3A%22tactile+sensing%22+OR+all%3A"
+      },
+      {
+        "id": "nature_sensors",
+        "name": "Nature 传感器与生物传感",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 1
+      },
+      {
+        "id": "ieee_robotics",
+        "name": "IEEE Spectrum 机器人前沿",
+        "category": "tactile_research",
+        "official_notice": false,
         "ok": true,
         "fetched": 0,
         "new": 0
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face 每日热门论文",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "wx_jiqizhixin",
+        "name": "机器之心",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "caairobot_official",
+        "name": "中国机器人及人工智能大赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 9,
+        "new": 9
+      },
+      {
+        "id": "tianchi_ai",
+        "name": "阿里云天池 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "wx_datawhale",
+        "name": "Datawhale 开源学习与 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 3
+      },
+      {
+        "id": "36kr_morning_brief",
+        "name": "36氪·8点1氪早报",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "36kr_hot_list",
+        "name": "36氪 24小时热榜",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 14
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 6,
+        "new": 0
+      },
+      {
+        "id": "wx_geekpark",
+        "name": "极客公园",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 1
+      },
+      {
+        "id": "ifanr_feed",
+        "name": "爱范儿",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 8,
+        "new": 8
       }
     ]
   },
   "stats": {
-    "raw_scanned": 41,
-    "ai_filtered_noise": 12,
-    "merged_duplicates": 2,
-    "final_curated": 5,
-    "prompt_tokens": 9160,
-    "completion_tokens": 1084
+    "raw_scanned": 188,
+    "ai_filtered_noise": 34,
+    "merged_duplicates": 7,
+    "final_curated": 11,
+    "prompt_tokens": 18895,
+    "completion_tokens": 2771,
+    "all_feed_count": 124
   },
   "top_picks": [
     {
-      "title": "微软 MAI Code 2.1 高性价比编码代理",
-      "tag": "效率工具",
-      "what": "微软推出 MAI Code 2.1，在编码基准上持平高端GPT模型，但成本降至1/10。",
-      "why": "对日常需要编写科研脚本和控制代码的工科学生而言，可大幅降低AI辅助编程的API开销。",
-      "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h",
-      "source_name": "卡兹克 AIHOT 精选"
+      "title": "ETA0-27B：不加动作头的具身智能端侧推理模型",
+      "tag": "具身智能突破",
+      "what": "邱锡鹏团队推出ETA0-27B，让多模态推理模型通过五个结构化原语直接在闭环中操控机械臂。",
+      "why": "省去专用动作头，大幅提升具身智能在仿真与边缘端推理的成功率，极具参考价值。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079876&sn=8361fb1f06cd719b3b7d2dc9f98cae09",
+      "source_name": "机器之心"
     },
     {
-      "title": "Google 发布全新语音转写模型 Gemini Transcribe 1",
-      "tag": "前沿模型",
-      "what": "Google 推出了基于新命名体系的 Gemini Transcribe 1 语音转写与实时转写模型。",
-      "why": "高精度的语音转文字工具有助于实验记录、访谈录音整理及语音交互原型的快速搭建。",
-      "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
-      "source_name": "卡兹克 AIHOT 精选"
+      "title": "context-mode：过滤Agent工具输出的本地插件",
+      "tag": "科研提效工具",
+      "what": "一个开源的本地插件，能够拦截并过滤Coding Agent的冗余工具输出，减少99%的Context开销。",
+      "why": "能够显著降低大模型写代码时的Token消耗与上下文污染，是大二学生日常跑Agent的必备提效神器。",
+      "url": "https://github.com/mksglu/context-mode",
+      "source_name": "GitHub 每日热门开源"
     },
     {
-      "title": "美国众议院拟推进开源AI权重限制法案",
-      "tag": "政策动态",
-      "what": "两项新众议院法案拟对开源AI模型实施KYC用户身份登记和权重发布限制。",
-      "why": "密切关乎开发者与实验室能否继续自由获取和微调开源大模型，值得技术研究者持续跟踪。",
-      "url": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk",
-      "source_name": "卡兹克 AIHOT 精选"
+      "title": "第二十八届中国机器人及人工智能大赛通知发布",
+      "tag": "竞赛动态",
+      "what": "中国机器人及人工智能大赛官方发布全国决赛、人形机器人专项赛及各省级选拔赛通知。",
+      "why": "国赛级机器人赛事全面启动，是大二学生准备保研加分和科技竞赛的核心赛道，务必尽早组队。",
+      "url": "https://www.caairobot.com/post/notification-finalhefei-craic2026/",
+      "source_name": "中国机器人及人工智能大赛"
     }
   ],
   "sections": {
-    "competitions_and_baoyan": [],
+    "competitions_and_baoyan": [
+      {
+        "id": "4a9540cfd12c4882",
+        "title": "第二十八届中国机器人及人工智能大赛系列通知发布",
+        "tag": "机器人竞赛",
+        "importance": 5,
+        "summary": "中国机器人及人工智能大赛陆续发布全国决赛（合肥/哈尔滨/线上）、人形机器人专项赛以及各省级选拔赛的官方通知。",
+        "highlights": [
+          "发布日期与适用对象：面向全国高校工科本科及研究生，重点考察机器人软硬件协同与算法设计。",
+          "截止时间或核心建议：人形机器人专项赛及各省赛选拔陆续展开，建议尽快锁定队友并参考往年赛题完成软硬件平台搭建。"
+        ],
+        "sources": [
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-finalhefei-craic2026/"
+          },
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-online-craic2026/"
+          },
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-finalhaerbin-craic2026/"
+          },
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-humanoid-craic2026/"
+          },
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-shengjicengcixuanbasai-craic2026/"
+          },
+          {
+            "name": "中国机器人及人工智能大赛",
+            "url": "https://www.caairobot.com/post/notification-guizhou-craic2026/"
+          }
+        ]
+      }
+    ],
     "tools_and_ai": [
       {
         "title": "微软 MAI Code 2.1 编码模型发布",
@@ -115,7 +298,8 @@
             "name": "卡兹克 AIHOT 精选",
             "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
           }
-        ]
+        ],
+        "id": "7a36749a6436964e"
       },
       {
         "title": "Google Gemini Transcribe 1 语音转写模型",
@@ -135,7 +319,8 @@
             "name": "Hacker News 高赞 AI 与工具",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
           }
-        ]
+        ],
+        "id": "e67bd61b974ce215"
       },
       {
         "title": "Kimi Work 接入 30+ 办公插件与技能录制",
@@ -151,10 +336,82 @@
             "name": "卡兹克 AIHOT 精选",
             "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr"
           }
+        ],
+        "id": "827a1fb1868c375e"
+      },
+      {
+        "id": "cfe6b1639c3c3094",
+        "title": "context-mode：让Coding Agent瘦身99%的本地开源插件",
+        "tag": "开发提效工具",
+        "importance": 5,
+        "summary": "一款开源的本地插件，能够将长文本、冗余的工具输出从编码Agent的Context Window中剥离，大幅提升运行效率。",
+        "highlights": [
+          "解决痛点：彻底解决了大模型写代码时上下文被海量Terminal日志撑满、导致Token暴涨和注意力涣散的痛点。",
+          "核心用法/亮点：支持Claude Code等主流Agent，配合沙盒与SQLite进行本地搜索，零遥测，节省99%的Context字节数。"
+        ],
+        "sources": [
+          {
+            "name": "GitHub 每日热门开源",
+            "url": "https://github.com/mksglu/context-mode"
+          }
+        ]
+      },
+      {
+        "id": "0241e600b90d751e",
+        "title": "Magnitude：将开源大模型跨硬件分摊运行的轻量推理引擎",
+        "tag": "本地部署利器",
+        "importance": 4,
+        "summary": "开源推理引擎Magnitude可将大模型分布在GPU、内存和SSD之间，让普通Mac和PC也能顺畅运行大开源模型。",
+        "highlights": [
+          "解决痛点：解决了实验室无高配显卡也能在个人电脑上跑大模型的硬件限制。",
+          "核心用法/亮点：支持Apple Silicon、NVIDIA、AMD及纯CPU，跨硬件智能调度，适合本地化科研测试。"
+        ],
+        "sources": [
+          {
+            "name": "GitHub 每日热门开源",
+            "url": "https://github.com/magnitudedev/magnitude"
+          }
         ]
       }
     ],
-    "tactile_research": [],
+    "tactile_research": [
+      {
+        "id": "d0ee057f3b580189",
+        "title": "ETA0-27B：基于27B模型的具身智能端侧连续闭环控制方案",
+        "tag": "触觉与具身智能",
+        "importance": 5,
+        "summary": "上海创智学院OpenETA团队开源ETA0-27B，摒弃专用动作头，通过多模态推理模型自身的「观察-思考-动作-验证」闭环直接控制机械臂。",
+        "highlights": [
+          "传感/反馈方案：通过视觉语言推理模型直接输出三维空间判断与纠偏，避免了单步动作回归的局限，契合灵巧手与机械臂的端侧自主操作。",
+          "核心创新点/指标：在LIBERO、RoboCasa等仿真基准上总成功率达73.90%（LIBERO达83.25%），大幅超越基础Qwen模型。",
+          "课题组启发：为视触觉传感器与灵巧手结合大模型进行闭环操作提供了极佳的端侧部署范本。"
+        ],
+        "sources": [
+          {
+            "name": "机器之心",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079876&sn=8361fb1f06cd719b3b7d2dc9f98cae09"
+          }
+        ]
+      },
+      {
+        "id": "54ca8bcaf6a26cc1",
+        "title": "Real2Worlds2Real：Agent自主构建高仿真世界以迭代策略",
+        "tag": "具身模拟仿真",
+        "importance": 4,
+        "summary": "伯克利、英伟达等机构提出Real2Worlds2Real框架，让Agent在自己构建的高保真仿真世界中自主采集数据并训练真机可用策略。",
+        "highlights": [
+          "传感/反馈方案：结合Agent生成式仿真环境，强化具身智能在复杂物理交互中的泛化能力。",
+          "核心创新点/指标：打破了传统机器人依赖海量人工真机数据的瓶颈，实现仿真到真实的有效迁移。",
+          "课题组启发：对触觉数据采集与多模态仿真环境搭建有很强的启发意义。"
+        ],
+        "sources": [
+          {
+            "name": "机器之心",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079922&sn=f37cbf59c6063f28ac55143b62e52b7e"
+          }
+        ]
+      }
+    ],
     "tech_news": [
       {
         "title": "美国众议院拟对开源权重 AI 施加限制",
@@ -174,7 +431,8 @@
             "name": "Hacker News 高赞 AI 与工具",
             "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
           }
-        ]
+        ],
+        "id": "e2d6bb4590d46d14"
       },
       {
         "title": "英国法院裁定 Stable Diffusion 模型权重不侵权",
@@ -190,8 +448,1772 @@
             "name": "卡兹克 AIHOT 精选",
             "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
           }
+        ],
+        "id": "22e92f2984a417f6"
+      },
+      {
+        "id": "efb113191cf573a2",
+        "title": "Anthropic发布递归自我改进与AI发展速度预测报告",
+        "tag": "行业动态",
+        "importance": 4,
+        "summary": "Anthropic经济团队发布45页论文预测AGI到来时间，同时内部神秘模型Model 7的进展引发业界高度关注。",
+        "highlights": [
+          "核心事实：论文推演显示若不加干预，AI在脑力劳动上超越人类的时间点可能提前；内部Model 7能力表现突破历史曲线。",
+          "行业影响：再次引发全球对大模型自主进化速度与计算基础设施极限的激烈讨论。"
+        ],
+        "sources": [
+          {
+            "name": "36氪 24小时热榜",
+            "url": "https://36kr.com/p/4107079231751936"
+          },
+          {
+            "name": "新智元",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652748306&sn=1fe6a100ec3700d9833d87e2dc15654b"
+          }
         ]
       }
     ]
-  }
+  },
+  "curation_status": "ready",
+  "all_feed": [
+    {
+      "id": "f6cd7fa9e2a48821",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=3&mid=2247969454&sn=87631095da4a8c97373db003793f94b9",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T06:35:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.081075+00:00",
+      "brief": "关注前沿科技 2026-12-11 14:35 北京 3个岗位（含实习），不设边界 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI AI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 量子位 呢？ 我们是一家以 追踪AI新进",
+      "curated": false
+    },
+    {
+      "id": "67dcd13decc3f233",
+      "title": "工业AI好不好用，关键看能不能改变生产结果｜第六镜科技刘闯@MEET2027",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247969454&sn=bb7847fc19816fc2067f99079a9777f9",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T06:35:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.086780+00:00",
+      "brief": "关注前沿科技 2026-12-11 14:35 北京 从一条高铁重轨产线，看高端制造为什么需要AI。 编辑部 整理自MEET2027 量子位 | 公众号QbitAI 当AI Agent开始在数字世界接管越来越复杂的工作流，一场相似的变革也正",
+      "curated": false
+    },
+    {
+      "id": "be80036947696885",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247969454&sn=5b0efe3a8ff16cbc160c899bc5ecb885",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T06:35:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.091501+00:00",
+      "brief": "原创 关注前沿科技 2026-12-11 14:35 北京 纯代码Coding有声视频 闻乐 发自 凹非寺 量子位 | 公众号 QbitAI 这帮搞AI的，是真能整活儿啊！！！ 来，先把音量调大，看段视频。 猜猜，这里面哪些东西是AI写代码",
+      "curated": false
+    },
+    {
+      "id": "7e00f9c4fd2bf436",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=4&mid=2247969125&sn=1470f0c7da971ffd0fc82c411e23ec70",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T10:08:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.094418+00:00",
+      "brief": "关注前沿科技 2026-12-10 18:08 北京 3个岗位（含实习），不设边界 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI AI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 量子位 呢？ 我们是一家以 追踪AI新进",
+      "curated": false
+    },
+    {
+      "id": "9a27cffe34a8477c",
+      "title": "南开博导提出的数学猜想，被谷歌用Gemini 4证出来了！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=3&mid=2247969125&sn=3853733d1166ab144c3114f8e536346a",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T10:08:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.099153+00:00",
+      "brief": "原创 关注前沿科技 2026-12-10 18:08 北京 ChatGPT也交卷撞车了 听雨 发自 凹非寺 量子位 | 公众号 QbitAI 17.8亿行 ！ 谷歌最新公布的一项数学证明，把形式化验证的源码体积推到了一个新量级。 借助Gem",
+      "curated": false
+    },
+    {
+      "id": "2a800aa6f30a026b",
+      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247969125&sn=996625c851d0673a3de66e3c94fb6677",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T10:08:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.102689+00:00",
+      "brief": "关注前沿科技 2026-12-10 18:08 北京 通用智能正在从屏幕走向物理世界 编辑部 整理自 MEET2027 量子位 | 公众号 QbitAI 当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空",
+      "curated": false
+    },
+    {
+      "id": "be77dbc06b2bad9d",
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247969125&sn=f91676ec0ebb83f5d70721640bfe56fe",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T10:08:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.110534+00:00",
+      "brief": "原创 关注前沿科技 2026-12-10 18:08 北京 激辩Agent时代 组委会 发自 凹非寺 量子位 | 公众号 QbitAI 一句话生成鹈鹕自行车，已经很难让人惊讶了。 Agent正迅速深入千行百业的业务深水区 ——开发者把整个代",
+      "curated": false
+    },
+    {
+      "id": "78239f625c36ce65",
+      "title": "不采真机数据，VLM直接上真机，零样本成功率56%！南洋理工开源",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=3&mid=2652748306&sn=a8507be6a0466ea5e7d0ceb3a981a767",
+      "sources": [
+        "新智元"
+      ],
+      "source_name": "新智元",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T00:11:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.258146+00:00",
+      "brief": "新智元 2026-12-11 08:11 北京 新智元报道 南洋理工大学S-Lab开源的RoMA，在合成仿真中学习机器人操作，再零样本迁移到真机。操作训练 没用过一条真机数据，也没见过一帧真实相机画面 。 GPT-6Astra写代码，在SA",
+      "curated": false
+    },
+    {
+      "id": "4118aa8135a6f5ce",
+      "title": "OpenAI震撼出手：AI攻破一半杨振宁世纪悬念，诺奖得主亲自盖章!",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652748306&sn=5d4d2473aa3135968accb9987c81b754",
+      "sources": [
+        "新智元"
+      ],
+      "source_name": "新智元",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T00:11:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.261432+00:00",
+      "brief": "ASI启示录 2026-12-11 08:11 北京 新智元报道 1954年的普林斯顿，32岁的杨振宁刚写下自己与合作者构建的新规范场理论。 台下，物理学巨头沃尔夫冈·泡利（Wolfgang Pauli）冷冷地发问：「这个场的质量是多少？」",
+      "curated": false
+    },
+    {
+      "id": "11eda8e226d9f124",
+      "title": "刚刚，Anthropic内部模型Model 7曝光！28年AI或干完人类10万年任务",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652748306&sn=1fe6a100ec3700d9833d87e2dc15654b",
+      "sources": [
+        "新智元"
+      ],
+      "source_name": "新智元",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T00:11:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:05.265441+00:00",
+      "brief": "原创 ASI启示录 2026-12-11 08:11 北京 新智元报道 就在刚刚，Anthropic经济团队挂出一篇45页重磅论文： 《递归自我改进与AI进步的速度》。 AGI到底哪天到来？ 在这篇论文里，经济学家用219种严密的推演，算出",
+      "curated": true
+    },
+    {
+      "id": "89a25f025ab54692",
+      "title": "本周看什么 | 最近值得一看的 11 部作品",
+      "url": "https://sspai.com/post/120420",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T10:43:13+00:00",
+      "first_seen_at": "2026-12-11T13:06:07.532592+00:00",
+      "brief": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ... 查看全文",
+      "curated": false
+    },
+    {
+      "id": "874e2adfdc5f517c",
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "url": "https://sspai.com/post/84834",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T07:00:36+00:00",
+      "first_seen_at": "2026-12-11T13:06:07.532738+00:00",
+      "brief": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "curated": false
+    },
+    {
+      "id": "c9a90ee680edb2db",
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T02:45:51+00:00",
+      "first_seen_at": "2026-12-11T13:06:07.532865+00:00",
+      "brief": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+      "curated": false
+    },
+    {
+      "id": "cd18509bc6ec0435",
+      "title": "派早报：小米推出多款新品等",
+      "url": "https://sspai.com/post/120372",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T00:43:14+00:00",
+      "first_seen_at": "2026-12-11T13:06:07.532985+00:00",
+      "brief": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。 查看全文",
+      "curated": false
+    },
+    {
+      "id": "3133ccae2846df02",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "sources": [
+        "阮一峰科技爱好者周刊"
+      ],
+      "source_name": "阮一峰科技爱好者周刊",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T23:55:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:07.626199+00:00",
+      "brief": "这里记录每周值得分享的科技内容，周五发布。 本杂志 开源 ，欢迎 投稿 。另有 《谁在招人》 服务，发布程序员招聘信息。合作请 邮件联系 （yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，",
+      "curated": false
+    },
+    {
+      "id": "b5d4e8f8fad73591",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T18:28:53Z",
+      "first_seen_at": "2026-12-11T13:06:08.000507+00:00",
+      "brief": "HN 热度: 845 赞 / 149 评论 | 讨论页: https://news.ycombinator.com/item?id=50842081",
+      "curated": false
+    },
+    {
+      "id": "657c09a744f4c458",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:13:06Z",
+      "first_seen_at": "2026-12-11T13:06:08.000594+00:00",
+      "brief": "HN 热度: 685 赞 / 374 评论 | 讨论页: https://news.ycombinator.com/item?id=50843712",
+      "curated": false
+    },
+    {
+      "id": "0bc835283dd7bf6f",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:01:47Z",
+      "first_seen_at": "2026-12-11T13:06:08.000624+00:00",
+      "brief": "HN 热度: 670 赞 / 222 评论 | 讨论页: https://news.ycombinator.com/item?id=50843521",
+      "curated": false
+    },
+    {
+      "id": "09f11fd5dfe9b899",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:48:43Z",
+      "first_seen_at": "2026-12-11T13:06:08.000813+00:00",
+      "brief": "HN 热度: 474 赞 / 452 评论 | 讨论页: https://news.ycombinator.com/item?id=50844197",
+      "curated": false
+    },
+    {
+      "id": "3026c97b0e6ba32b",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T19:37:37Z",
+      "first_seen_at": "2026-12-11T13:06:08.000841+00:00",
+      "brief": "HN 热度: 309 赞 / 26 评论 | 讨论页: https://news.ycombinator.com/item?id=50843120",
+      "curated": false
+    },
+    {
+      "id": "71b135d99987d40e",
+      "title": "Visualizing code helps a lot",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:24:57Z",
+      "first_seen_at": "2026-12-11T13:06:08.000867+00:00",
+      "brief": "HN 热度: 303 赞 / 94 评论 | 讨论页: https://news.ycombinator.com/item?id=50843876",
+      "curated": false
+    },
+    {
+      "id": "4eeefaf6e7b5dc99",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T01:58:35Z",
+      "first_seen_at": "2026-12-11T13:06:08.000943+00:00",
+      "brief": "HN 热度: 301 赞 / 181 评论 | 讨论页: https://news.ycombinator.com/item?id=50847550 | 摘要: https://applescoop.org/story/anthropic-",
+      "curated": false
+    },
+    {
+      "id": "fd0a271ff97ebfed",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-09T14:48:54Z",
+      "first_seen_at": "2026-12-11T13:06:08.000974+00:00",
+      "brief": "HN 热度: 248 赞 / 129 评论 | 讨论页: https://news.ycombinator.com/item?id=50823234",
+      "curated": false
+    },
+    {
+      "id": "b63372badf6926ec",
+      "title": "Pretraining data can play a large role in misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T01:42:06Z",
+      "first_seen_at": "2026-12-11T13:06:08.001000+00:00",
+      "brief": "HN 热度: 204 赞 / 153 评论 | 讨论页: https://news.ycombinator.com/item?id=50847451",
+      "curated": false
+    },
+    {
+      "id": "b6c161a7e49d25bb",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T23:32:35Z",
+      "first_seen_at": "2026-12-11T13:06:08.001026+00:00",
+      "brief": "HN 热度: 204 赞 / 76 评论 | 讨论页: https://news.ycombinator.com/item?id=50846306",
+      "curated": false
+    },
+    {
+      "id": "97bac3bfa563549a",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T11:40:19Z",
+      "first_seen_at": "2026-12-11T13:06:08.001051+00:00",
+      "brief": "HN 热度: 189 赞 / 322 评论 | 讨论页: https://news.ycombinator.com/item?id=50836838",
+      "curated": false
+    },
+    {
+      "id": "a44c7aa655602648",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.112421+00:00",
+      "brief": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord /",
+      "curated": false
+    },
+    {
+      "id": "0241e600b90d751e",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.114730+00:00",
+      "brief": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor",
+      "curated": true
+    },
+    {
+      "id": "cfe6b1639c3c3094",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.135514+00:00",
+      "brief": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%",
+      "curated": true
+    },
+    {
+      "id": "8ca8ef399e3a6d5d",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.138542+00:00",
+      "brief": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi",
+      "curated": false
+    },
+    {
+      "id": "ec2b8bd43eefd65f",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.146019+00:00",
+      "brief": "The agent that grows with you https://hermesagent.com Hermes Agent ☤ Hermes Agent | Hermes Desktop The self-improving AI",
+      "curated": false
+    },
+    {
+      "id": "29dc868a13d9ac7a",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.158341+00:00",
+      "brief": "Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Pape",
+      "curated": false
+    },
+    {
+      "id": "e1010a77c96a5331",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.162592+00:00",
+      "brief": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for",
+      "curated": false
+    },
+    {
+      "id": "0386d86e596acc2d",
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.164993+00:00",
+      "brief": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 https://gpui.rs/ GPUI",
+      "curated": false
+    },
+    {
+      "id": "5fce3c914fe93bcc",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.172758+00:00",
+      "brief": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping ch",
+      "curated": false
+    },
+    {
+      "id": "006c7eeb54ff362f",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.186725+00:00",
+      "brief": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints https://code.minimax.cn/about MiniMax Code Op",
+      "curated": false
+    },
+    {
+      "id": "068fdb7f37d07979",
+      "title": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.193547+00:00",
+      "brief": "Free and Open Source, Distributed, RESTful Search Engine https://www.elastic.co/products/elasticsearch Elasticsearch Ela",
+      "curated": false
+    },
+    {
+      "id": "b823134c94ac4798",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:08.205365+00:00",
+      "brief": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open s",
+      "curated": false
+    },
+    {
+      "id": "9eea8c87e4ee91f2",
+      "title": "Brandfetch for ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:23:53+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.270275+00:00",
+      "brief": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "46ec60cb10f0a4c3",
+      "title": "Clarify Signals",
+      "url": "https://www.producthunt.com/products/clarify-6",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T17:42:18+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.270545+00:00",
+      "brief": "Buying signals, right in your CRM. Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "d94cd04a631fd970",
+      "title": "Behavly",
+      "url": "https://www.producthunt.com/products/behavly-2",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T17:40:36+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.270689+00:00",
+      "brief": "Agentic Analytics and Lifecycle Email for SaaS Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "c714003e08fdb05a",
+      "title": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T03:40:34+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.270828+00:00",
+      "brief": "Your AI coworker that spots what needs attention Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "448642162e6fe920",
+      "title": "Qwen-SVG",
+      "url": "https://www.producthunt.com/products/qwen4-max-preview",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T13:05:29+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271053+00:00",
+      "brief": "Unified Vision, Language & Audio Generation Through Code Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "67607b004ea04d8a",
+      "title": "SKYWALL",
+      "url": "https://www.producthunt.com/products/skywall-2",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T12:02:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271228+00:00",
+      "brief": "Set digital restrictions. Choose when and where to undo them Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "5e826dcc3d0ab1d0",
+      "title": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T14:49:42+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271359+00:00",
+      "brief": "Fine-tune a 1B LLM on your machine. No cloud GPU. Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "dba462d21e8e0666",
+      "title": "Texthyper",
+      "url": "https://www.producthunt.com/products/texthyper",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T16:45:30+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271512+00:00",
+      "brief": "Open source read-it-later app built around highlights Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "3c8b175517a2bd73",
+      "title": "Vibe Kids",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T20:23:41+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271649+00:00",
+      "brief": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "027df833b68e7132",
+      "title": "OpenNetMeter",
+      "url": "https://www.producthunt.com/products/opennetmeter",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T10:19:53+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271788+00:00",
+      "brief": "Know exactly which app is eating your data Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "de7b0d63d358e21b",
+      "title": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T03:12:33+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.271926+00:00",
+      "brief": "SQL desktop app for you and your AI, for CSVs and databases Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "e22b4c4f5ef118cb",
+      "title": "Pane",
+      "url": "https://www.producthunt.com/products/pane-3",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T05:13:13+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.272104+00:00",
+      "brief": "Your data, as abstract art: a living wallpaper for Mac Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "9fa046b8fa1d4851",
+      "title": "Lumo Code",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T07:10:11+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.272410+00:00",
+      "brief": "Private AI coding for your terminal Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "e5d7fe526f2bbce5",
+      "title": "Exa 3.1",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-10T19:13:47+00:00",
+      "first_seen_at": "2026-12-11T13:06:08.272545+00:00",
+      "brief": "Faster search for AI agents, with a bigger structured index Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "27226d611fadfe9e",
+      "title": "Naked-eye color visualization of light helicity in luminescent films for advanced security inks",
+      "url": "https://www.nature.com/articles/s42004-026-02278-y",
+      "sources": [
+        "Nature 传感器与生物传感"
+      ],
+      "source_name": "Nature 传感器与生物传感",
+      "category": "tactile_research",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:23.916792+00:00",
+      "brief": "Naked-eye color visualization of light helicity in luminescent films for advanced security inks",
+      "curated": false
+    },
+    {
+      "id": "54ca8bcaf6a26cc1",
+      "title": "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079922&sn=f37cbf59c6063f28ac55143b62e52b7e",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-11T04:04:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.394099+00:00",
+      "brief": "Agent 自主构建高保真的仿真世界，在其中采集数据、训练和迭代策略。",
+      "curated": true
+    },
+    {
+      "id": "5263357e03955501",
+      "title": "openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651079922&sn=656428d64dfec5f294978331cbdc96e5",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-11T04:04:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.397357+00:00",
+      "brief": "机器之心 2026-12-11 12:04 北京 已上线WorkSwarm。 机器之心发布 用 Agent 写代码、排故障，选模型一直是个两难的选择。全程用旗舰模型，效果稳但开销大；换成高性价比模型，花钱少了，可碰上复杂问题效果又不理想。最",
+      "curated": false
+    },
+    {
+      "id": "9184487516ddecbc",
+      "title": "aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651079922&sn=22b202010e718c4dc5f167ff2659ba05",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-11T04:04:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.401439+00:00",
+      "brief": "机器之心 2026-12-11 12:04 北京 兼顾专项决策能力与轻量化部署的新选择。 机器之心发布 在复杂研发场景中跑过 Agent 的开发者，几乎都有过类似的体验：Agent 调用大模型并不只是为了 “写代码”，大量 Token 和等",
+      "curated": false
+    },
+    {
+      "id": "d0ee057f3b580189",
+      "title": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079876&sn=8361fb1f06cd719b3b7d2dc9f98cae09",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T13:22:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.405830+00:00",
+      "brief": "机器之心 2026-12-10 21:22 北京 不加动作头，直接操控机械臂。 今天，上海创智学院 OpenETA 团队正式发布并开源具身智能体模型 ETA0-27B 。 与传统 VLA 模型不同，ETA0-27B 不给视觉语言模型外接专用",
+      "curated": true
+    },
+    {
+      "id": "1b15d8de83917cda",
+      "title": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651079876&sn=5264479a214c363552bd1944fd416439",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T13:22:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.408064+00:00",
+      "brief": "机器之心 2026-12-10 21:22 北京 安全斗士还是盗版狂人？ 编辑｜冷猫 事情要从一桩正在进行的诉讼说起。 环球音乐出版集团 UMPG、Concord 和 ABKCO 三家音乐出版商于 2026 年 1 月对 Anthropic",
+      "curated": false
+    },
+    {
+      "id": "9ec3de2bd6c71b70",
+      "title": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651079876&sn=cf398d43525ba243c6fc58fc4c8eb36e",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T13:22:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:24.413662+00:00",
+      "brief": "原创 关注具身智能的 2026-12-10 21:22 北京 让 AGI 走进真实世界！ 编辑｜山辉 具身智能的规模化， 可能从一开始就想错了方向。 具身智能的下一轮竞争，究竟该怎么打？ 今年 8 月，机器人领域顶级学者 Sergey Le",
+      "curated": false
+    },
+    {
+      "id": "4a9540cfd12c4882",
+      "title": "关于第二十八届中国机器人及人工智能大赛全国决赛（合肥）的通知",
+      "url": "https://www.caairobot.com/post/notification-finalhefei-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442330+00:00",
+      "brief": "关于第二十八届中国机器人及人工智能大赛全国决赛（合肥）的通知",
+      "curated": true
+    },
+    {
+      "id": "07ae9c12ed383be9",
+      "title": "关于第二十八届中国机器人及人工智能大赛全国决赛（线上）的通知",
+      "url": "https://www.caairobot.com/post/notification-online-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442361+00:00",
+      "brief": "关于第二十八届中国机器人及人工智能大赛全国决赛（线上）的通知",
+      "curated": true
+    },
+    {
+      "id": "f503f81c14efd51c",
+      "title": "关于第二十八届中国机器人及人工智能大赛全国决赛（哈尔滨）的通知",
+      "url": "https://www.caairobot.com/post/notification-finalhaerbin-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442402+00:00",
+      "brief": "关于第二十八届中国机器人及人工智能大赛全国决赛（哈尔滨）的通知",
+      "curated": true
+    },
+    {
+      "id": "691bdee5893fedd7",
+      "title": "关于第二十八届中国机器人及人工智能大赛人形机器人专项赛全国决赛的通知",
+      "url": "https://www.caairobot.com/post/notification-humanoid-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442420+00:00",
+      "brief": "关于第二十八届中国机器人及人工智能大赛人形机器人专项赛全国决赛的通知",
+      "curated": true
+    },
+    {
+      "id": "ec133426fc647a6b",
+      "title": "关于举办第二十八届中国机器人及人工智能大赛省级层次选拔赛的通知（含附件）",
+      "url": "https://www.caairobot.com/post/notification-shengjicengcixuanbasai-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442433+00:00",
+      "brief": "关于举办第二十八届中国机器人及人工智能大赛省级层次选拔赛的通知（含附件）",
+      "curated": true
+    },
+    {
+      "id": "4caa7cf64f1b508f",
+      "title": "关于举办第二十八届中国机器人及人工智能大赛贵州赛区比赛的通知",
+      "url": "https://www.caairobot.com/post/notification-guizhou-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442445+00:00",
+      "brief": "关于举办第二十八届中国机器人及人工智能大赛贵州赛区比赛的通知",
+      "curated": true
+    },
+    {
+      "id": "f18168ae6e32ee34",
+      "title": "关于举办第二十八届中国机器人及人工智能大赛宁夏赛区比赛的通知",
+      "url": "https://www.caairobot.com/post/notification-ningxia-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442457+00:00",
+      "brief": "关于举办第二十八届中国机器人及人工智能大赛宁夏赛区比赛的通知",
+      "curated": false
+    },
+    {
+      "id": "4e55054f6e32d9be",
+      "title": "关于举办第二十八届中国机器人及人工智能大赛吉林赛区比赛的通知",
+      "url": "https://www.caairobot.com/post/notification-jilin-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442469+00:00",
+      "brief": "关于举办第二十八届中国机器人及人工智能大赛吉林赛区比赛的通知",
+      "curated": false
+    },
+    {
+      "id": "d03e1add2188fd30",
+      "title": "关于举办第二十八届中国机器人及人工智能大赛广东赛区比赛的通知",
+      "url": "https://www.caairobot.com/post/notification-guangdong-craic2026/",
+      "sources": [
+        "中国机器人及人工智能大赛"
+      ],
+      "source_name": "中国机器人及人工智能大赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:25.442480+00:00",
+      "brief": "关于举办第二十八届中国机器人及人工智能大赛广东赛区比赛的通知",
+      "curated": false
+    },
+    {
+      "id": "89c71189ed8ad52e",
+      "title": "AI Large Model Competition Organizer Bonus¥ 100000 Team 285 Race Time：2026.11.30 ~ 2027.03.11 [Register Now](https://tianchi.aliyun.com/competition/entrance/532537)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532537",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245738+00:00",
+      "brief": "AI Large Model Competition Organizer Bonus¥ 100000 Team 285 Race Time：2026.11.30 ~ 2027.03.11 [Register Now](https://tia",
+      "curated": false
+    },
+    {
+      "id": "1082688f2fba1ba6",
+      "title": "AI Large Model Competition Organizer Bonus¥ 100000 Team 189 Race Time：2026.11.30 ~ 2027.03.11 [Register Now](https://tianchi.aliyun.com/competition/entrance/532538)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532538",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245771+00:00",
+      "brief": "AI Large Model Competition Organizer Bonus¥ 100000 Team 189 Race Time：2026.11.30 ~ 2027.03.11 [Register Now](https://tia",
+      "curated": false
+    },
+    {
+      "id": "35ef29c6ad56644d",
+      "title": "AI Large Model Competition Organizer # IT# Education Bonus¥ 88500 Team 17434 Race Time：2026.10.29 ~ 2026.12.15 # IT# Education [Registration has ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532536",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245791+00:00",
+      "brief": "AI Large Model Competition Organizer # IT# Education Bonus¥ 88500 Team 17434 Race Time：2026.10.29 ~ 2026.12.15 # IT# Edu",
+      "curated": false
+    },
+    {
+      "id": "e8293a945ded7be3",
+      "title": "AI Large Model Competition Organizer # NLP# ‌LLM Bonus¥ 20000 Team 3453 Race Time：2026.08.07 ~ 2026.12.31 # NLP# ‌LLM [Register Now](https://tianchi.aliyun.com/competition/entrance/532510)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532510",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245809+00:00",
+      "brief": "AI Large Model Competition Organizer # NLP# ‌LLM Bonus¥ 20000 Team 3453 Race Time：2026.08.07 ~ 2026.12.31 # NLP# ‌LLM [R",
+      "curated": false
+    },
+    {
+      "id": "8f8115138d8f52d0",
+      "title": "Bonus¥ 100000 团队数 254 Race Time：2026.07.30 ~ 2026.11.15 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532506",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245825+00:00",
+      "brief": "Bonus¥ 100000 团队数 254 Race Time：2026.07.30 ~ 2026.11.15 [Ended](https://tianchi.aliyun.com/competition/)",
+      "curated": false
+    },
+    {
+      "id": "7f51e14bb23017f9",
+      "title": "Bonus¥ 100000 团队数 204 Race Time：2026.07.30 ~ 2026.11.15 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532507",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245841+00:00",
+      "brief": "Bonus¥ 100000 团队数 204 Race Time：2026.07.30 ~ 2026.11.15 [Ended](https://tianchi.aliyun.com/competition/)",
+      "curated": false
+    },
+    {
+      "id": "f2d676eb4b55e2f9",
+      "title": "机器人 Bonus¥ 100000 团队数 251 Race Time：2026.07.30 ~ 2026.11.30 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532508",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245856+00:00",
+      "brief": "机器人 Bonus¥ 100000 团队数 251 Race Time：2026.07.30 ~ 2026.11.30 [Ended](https://tianchi.aliyun.com/competition/)",
+      "curated": false
+    },
+    {
+      "id": "6bec9aa5e2881a41",
+      "title": "‌LLM# NLP Bonus¥ 5000 团队数 189 Race Time：2026.05.01 ~ 2026.08.02 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532472",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245871+00:00",
+      "brief": "‌LLM# NLP Bonus¥ 5000 团队数 189 Race Time：2026.05.01 ~ 2026.08.02 [Ended](https://tianchi.aliyun.com/competition/)",
+      "curated": false
+    },
+    {
+      "id": "566c2b5f178ca861",
+      "title": "‌LLM# NLP# Fine-tuning Large Models Bonus¥ 20000 团队数 248 Race Time：2026.04.28 ~ 2026.07.16 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532473",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245886+00:00",
+      "brief": "‌LLM# NLP# Fine-tuning Large Models Bonus¥ 20000 团队数 248 Race Time：2026.04.28 ~ 2026.07.16 [Ended](https://tianchi.aliyu",
+      "curated": false
+    },
+    {
+      "id": "522045324016ec19",
+      "title": "CCKS2026 Task 6: LLM-Generated Text Detection and Attribution Following the latest trends in LLM safety and governance, the organizers have designed a joint evaluation task that better reflects real-w",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532474",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245903+00:00",
+      "brief": "CCKS2026 Task 6: LLM-Generated Text Detection and Attribution Following the latest trends in LLM safety and governance,.",
+      "curated": false
+    },
+    {
+      "id": "6cce043f7aad087b",
+      "title": "‌LLM# Law Bonus¥ 8000 团队数 191 Race Time：2026.04.29 ~ 2026.07.19 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532475",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245918+00:00",
+      "brief": "‌LLM# Law Bonus¥ 8000 团队数 191 Race Time：2026.04.29 ~ 2026.07.19 [Ended](https://tianchi.aliyun.com/competition/)",
+      "curated": false
+    },
+    {
+      "id": "243e026acaf33c2b",
+      "title": "Academic Topics Paper Presentation Bonus¥ 10000 团队数 152 Race Time：2026.04.30 ~ 2026.07.31 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532476",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245932+00:00",
+      "brief": "Academic Topics Paper Presentation Bonus¥ 10000 团队数 152 Race Time：2026.04.30 ~ 2026.07.31 [Ended](https://tianchi.aliyun",
+      "curated": false
+    },
+    {
+      "id": "13c4af5145586522",
+      "title": "Multimodal# ‌LLM# Academic Topics Paper Presentation Bonus¥ 10500 团队数 148 Race Time：2026.05.06 ~ 2026.07.16 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532477",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245947+00:00",
+      "brief": "Multimodal# ‌LLM# Academic Topics Paper Presentation Bonus¥ 10500 团队数 148 Race Time：2026.05.06 ~ 2026.07.16 [Ended](http",
+      "curated": false
+    },
+    {
+      "id": "1f7ff906343e041d",
+      "title": "NLP# Third-party competition# ‌LLM Bonus¥ 5000 团队数 166 Race Time：2026.05.06 ~ 2026.08.15 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532479",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245963+00:00",
+      "brief": "NLP# Third-party competition# ‌LLM Bonus¥ 5000 团队数 166 Race Time：2026.05.06 ~ 2026.08.15 [Ended](https://tianchi.aliyun.",
+      "curated": false
+    },
+    {
+      "id": "79bff8021e8c98de",
+      "title": "NLP# Academic Topics Paper Presentation# Finance# ‌LLM Highlight 团队数 168 Race Time：2026.04.28 ~ 2026.06.30 [Ended](https://tianchi.aliyun.com/competition/)",
+      "url": "https://tianchi.aliyun.com/competition/entrance/532471",
+      "sources": [
+        "阿里云天池 AI 竞赛"
+      ],
+      "source_name": "阿里云天池 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.245979+00:00",
+      "brief": "NLP# Academic Topics Paper Presentation# Finance# ‌LLM Highlight 团队数 168 Race Time：2026.04.28 ~ 2026.06.30 [Ended](https",
+      "curated": false
+    },
+    {
+      "id": "9572b85e9f620b34",
+      "title": "杭州年底最重磅的AI聚会来了！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731411&sn=28f4e1c8c103c0caf04ecd17ed629485",
+      "sources": [
+        "Datawhale 开源学习与 AI 竞赛"
+      ],
+      "source_name": "Datawhale 开源学习与 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "2026-12-11T10:20:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:26.443224+00:00",
+      "brief": "12月19日，2026 云谷·AI源点嘉年华即将在杭州开启！ 以「开源共生·乘见未来」为主题，连接AI开发者、创业者、企业与开源社区。 这次不仅有技术分享，还有丰富的现场体验： 🔹 1场主旨论坛 🔹 7大生态论坛 🔹 1场场景对接会 🔹 千",
+      "curated": false
+    },
+    {
+      "id": "19ef9e48ef591c81",
+      "title": "OpenAI 来中国了，首家全资子公司落地上海",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731401&sn=b72d2aef2f9a549461c0c844376e42bc",
+      "sources": [
+        "Datawhale 开源学习与 AI 竞赛"
+      ],
+      "source_name": "Datawhale 开源学习与 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "2026-12-11T09:23:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:26.443600+00:00",
+      "brief": "早在今年10月12日，OpenAI 就已低调落子上海，成立了奥链（上海）供应链管理有限公司。 几个关键信息： ·注册地点：上海外高桥自贸区 ·注册资本：50万元 ·股东：美国 OAI International, Inc.（100%持股）.",
+      "curated": false
+    },
+    {
+      "id": "7f255f9194243918",
+      "title": "再也不担心论文了！Nano Banana 3 论文绘图最全教程发布",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731387&sn=59fa6472b46520da553f896fe05b8dad",
+      "sources": [
+        "Datawhale 开源学习与 AI 竞赛"
+      ],
+      "source_name": "Datawhale 开源学习与 AI 竞赛",
+      "category": "competitions_and_baoyan",
+      "published_at": "2026-12-10T14:59:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:26.449841+00:00",
+      "brief": "原创 Mark 2026-12-10 22:59 浙江 Datawhale干货 教程作者：Mark，Datawhale成员 整整一年前，我们发布了 再也不担心论文！Nano-Banana Pro 论文绘图最全教程发布 ，当时解决的是「怎么用",
+      "curated": false
+    },
+    {
+      "id": "7e54a75bae3b35e5",
+      "title": "Anthropic又来了：训练中的Mythos 5.2把人类当阻碍，还自创了加密语言",
+      "url": "https://36kr.com/p/4107704892917257",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733681+00:00",
+      "brief": "Anthropic又来了：训练中的Mythos 5.2把人类当阻碍，还自创了加密语言",
+      "curated": false
+    },
+    {
+      "id": "368ee007ad203b74",
+      "title": "大厂互接模型，与LibTV们抢入口，AI视频进入“竞合时间”？",
+      "url": "https://36kr.com/p/4107629694158596",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733740+00:00",
+      "brief": "大厂互接模型，与LibTV们抢入口，AI视频进入“竞合时间”？",
+      "curated": false
+    },
+    {
+      "id": "8766464d4600af82",
+      "title": "给DeepSeek治痔疮、穿衣服，谁养成了“大肥鱼”",
+      "url": "https://36kr.com/p/4107611885569795",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733772+00:00",
+      "brief": "给DeepSeek治痔疮、穿衣服，谁养成了“大肥鱼”",
+      "curated": false
+    },
+    {
+      "id": "0df6802a2fe80185",
+      "title": "Agent时代需要新的Infra | 对话腾讯云",
+      "url": "https://36kr.com/p/4107623720764932",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733800+00:00",
+      "brief": "Agent时代需要新的Infra | 对话腾讯云",
+      "curated": false
+    },
+    {
+      "id": "0eb738522e0f4c66",
+      "title": "博思芯宇创始人王乃行：打开芯片“黑盒子”的时代来了",
+      "url": "https://36kr.com/p/4107615512184320",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733826+00:00",
+      "brief": "博思芯宇创始人王乃行：打开芯片“黑盒子”的时代来了",
+      "curated": false
+    },
+    {
+      "id": "713effe5de0304c9",
+      "title": "卷不过算法的人，等来了新机会。",
+      "url": "https://36kr.com/p/4107566854227463",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733857+00:00",
+      "brief": "卷不过算法的人，等来了新机会。",
+      "curated": false
+    },
+    {
+      "id": "9b2e6ae572ac6c8d",
+      "title": "Claude 也在学微信，“小程序广场”上线",
+      "url": "https://36kr.com/p/4107431734531972",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733877+00:00",
+      "brief": "Claude 也在学微信，“小程序广场”上线",
+      "curated": false
+    },
+    {
+      "id": "482338d43f5ab494",
+      "title": "Amodei 《60 Minutes》一分钟多的采访片段火了。不过，是“黑红”。",
+      "url": "https://36kr.com/p/4107346646271495",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733894+00:00",
+      "brief": "Amodei 《60 Minutes》一分钟多的采访片段火了。不过，是“黑红”。",
+      "curated": false
+    },
+    {
+      "id": "d4f3384254c04914",
+      "title": "AI 时代的一人公司商业实践 · 12 月 18 日，宁波鄞州，等你来",
+      "url": "https://36kr.com/p/4107441482991362",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733911+00:00",
+      "brief": "AI 时代的一人公司商业实践 · 12 月 18 日，宁波鄞州，等你来",
+      "curated": false
+    },
+    {
+      "id": "462c85374bf0382e",
+      "title": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+      "url": "https://36kr.com/p/4107409597679363",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733928+00:00",
+      "brief": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+      "curated": false
+    },
+    {
+      "id": "a3a6015cff000993",
+      "title": "Anthropic未公开模型，已经排到Model 7了",
+      "url": "https://36kr.com/p/4107446956181252",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733945+00:00",
+      "brief": "Anthropic未公开模型，已经排到Model 7了",
+      "curated": false
+    },
+    {
+      "id": "a15714fdc07d1c0f",
+      "title": "我们希望把真正在用AI的人聚到一起，让大家带着手头的任务来，带着可行的办法回去。",
+      "url": "https://36kr.com/p/4107482915849735",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733961+00:00",
+      "brief": "我们希望把真正在用AI的人聚到一起，让大家带着手头的任务来，带着可行的办法回去。",
+      "curated": false
+    },
+    {
+      "id": "873651318322f60c",
+      "title": "吃大红果长大的AI短剧们，也想拿IP复利的大结果",
+      "url": "https://36kr.com/p/4107351468132104",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733977+00:00",
+      "brief": "吃大红果长大的AI短剧们，也想拿IP复利的大结果",
+      "curated": false
+    },
+    {
+      "id": "de827119678b52e8",
+      "title": "AI领域商业化最快的赛道之一，也要迎来价格战了？",
+      "url": "https://36kr.com/p/4107317807826691",
+      "sources": [
+        "36氪·8点1氪早报",
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.733994+00:00",
+      "brief": "AI领域商业化最快的赛道之一，也要迎来价格战了？",
+      "curated": false
+    },
+    {
+      "id": "06f9fd249a2b77a0",
+      "title": "起猛了，Meta造了个“Seedream”",
+      "url": "https://36kr.com/p/4107325145335303",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:26.734010+00:00",
+      "brief": "起猛了，Meta造了个“Seedream”",
+      "curated": false
+    },
+    {
+      "id": "efb113191cf573a2",
+      "title": "刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务",
+      "url": "https://36kr.com/p/4107079231751936",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245162+00:00",
+      "brief": "刚刚，Anthropic内部模型Model 7曝光，28年AI或干完人类10万年任务",
+      "curated": true
+    },
+    {
+      "id": "a3f7822fec6f522a",
+      "title": "如果DeepSeek能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍。",
+      "url": "https://36kr.com/p/4107078437308163",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245192+00:00",
+      "brief": "如果DeepSeek能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍。",
+      "curated": false
+    },
+    {
+      "id": "9ebae6d915db84bb",
+      "title": "看似收割小孩钱包，实则家长买单。",
+      "url": "https://36kr.com/p/4107303448250112",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245206+00:00",
+      "brief": "看似收割小孩钱包，实则家长买单。",
+      "curated": false
+    },
+    {
+      "id": "1f6e8b1b4bb3c3d1",
+      "title": "Anthropic与OpenAI凌晨44分钟打响主动式AI大战",
+      "url": "https://36kr.com/p/4107188777092608",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245220+00:00",
+      "brief": "Anthropic与OpenAI凌晨44分钟打响主动式AI大战",
+      "curated": false
+    },
+    {
+      "id": "b451b27556c29e44",
+      "title": "谷歌团队发布硬核论文：只要21秒，即可破解比特币和以太坊",
+      "url": "https://36kr.com/p/4106621054125826",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245232+00:00",
+      "brief": "谷歌团队发布硬核论文：只要21秒，即可破解比特币和以太坊",
+      "curated": false
+    },
+    {
+      "id": "f8b9abaa0ec258a1",
+      "title": "2026年阿莫代伊因引领AI自研获《时代》年度人物",
+      "url": "https://36kr.com/p/4107046922061314",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245244+00:00",
+      "brief": "2026年阿莫代伊因引领AI自研获《时代》年度人物",
+      "curated": false
+    },
+    {
+      "id": "683341abb48c478c",
+      "title": "恒大汽车退市，丢下1429个“车市孤儿”",
+      "url": "https://36kr.com/p/4107070439671558",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245267+00:00",
+      "brief": "恒大汽车退市，丢下1429个“车市孤儿”",
+      "curated": false
+    },
+    {
+      "id": "adb2a81deba313fe",
+      "title": "别再骂谷歌Antigravity了，手把手带你避坑，这7个神仙指令让Gemini 4更香",
+      "url": "https://36kr.com/p/4107270314477313",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245278+00:00",
+      "brief": "别再骂谷歌Antigravity了，手把手带你避坑，这7个神仙指令让Gemini 4更香",
+      "curated": false
+    },
+    {
+      "id": "4774ced5ad81ab33",
+      "title": "开源社区骂开了，****“开源模型下载要实名登记”",
+      "url": "https://36kr.com/p/4107087092123401",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245289+00:00",
+      "brief": "开源社区骂开了，****“开源模型下载要实名登记”",
+      "curated": false
+    },
+    {
+      "id": "373f54b0f0670db8",
+      "title": "8点1氪丨英伟达将黄仁勋年薪降至1美元；顺丰回应部分网点配合发货骗局；Lululemon宣布退出鞋类业务并裁员",
+      "url": "https://36kr.com/p/4105648910255619",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245300+00:00",
+      "brief": "8点1氪丨英伟达将黄仁勋年薪降至1美元；顺丰回应部分网点配合发货骗局；Lululemon宣布退出鞋类业务并裁员",
+      "curated": false
+    },
+    {
+      "id": "453490ea7986a435",
+      "title": "自学史告诉我们，学习从来都是一件带有社交属性的事。",
+      "url": "https://36kr.com/p/4069625747608448",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245311+00:00",
+      "brief": "自学史告诉我们，学习从来都是一件带有社交属性的事。",
+      "curated": false
+    },
+    {
+      "id": "0f6dfc62b17681c9",
+      "title": "两年了，宗馥莉还是解不开娃哈哈这团乱麻",
+      "url": "https://36kr.com/p/4106229382628869",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245323+00:00",
+      "brief": "两年了，宗馥莉还是解不开娃哈哈这团乱麻",
+      "curated": false
+    },
+    {
+      "id": "df5f2f3c7366fa3b",
+      "title": "GPT-6.3猛龙出洞，OpenAl首曝下一代内部模型，跑分惊人",
+      "url": "https://36kr.com/p/4105755272709890",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245334+00:00",
+      "brief": "GPT-6.3猛龙出洞，OpenAl首曝下一代内部模型，跑分惊人",
+      "curated": false
+    },
+    {
+      "id": "56ff01e347b02b56",
+      "title": "年薪一美元，放弃截至2028财年结束的现金奖励",
+      "url": "https://36kr.com/p/4105918307964800",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T13:06:27.245345+00:00",
+      "brief": "年薪一美元，放弃截至2028财年结束的现金奖励",
+      "curated": false
+    },
+    {
+      "id": "12556a28b038f5ca",
+      "title": "小米 18 手机发布，5499 起；Anthropic CEO 成《时代》年度人物；谷歌智能眼镜发售，359 美元起 | 极客早知道",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118806&sn=82323cddf5cf50d2ee8442721dde7de6",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-11T00:33:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:27.506508+00:00",
+      "brief": "· 苹果推出 iPhone 新分期机制：逾期不还款，手机功能将受限",
+      "curated": false
+    },
+    {
+      "id": "212d955fe20a1d2b",
+      "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+      "url": "https://www.ifanr.com/1700537",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T10:00:14+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950156+00:00",
+      "brief": "至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "44940ed0a6e097fe",
+      "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+      "url": "https://www.ifanr.com/1700605",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T08:56:09+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950311+00:00",
+      "brief": "我们总要为后人留下一条能够溯流而上的路。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "63570733ded513be",
+      "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+      "url": "https://www.ifanr.com/1700562",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T08:24:23+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950465+00:00",
+      "brief": "汽车市场也需要一台「理光 GR」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "5fa804b2c1293968",
+      "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+      "url": "https://www.ifanr.com/1700415",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T05:17:44+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950622+00:00",
+      "brief": "诸神之战 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "3e6988f7f4beab1c",
+      "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+      "url": "https://www.ifanr.com/1700384",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T04:41:31+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950746+00:00",
+      "brief": "技术之外，智己也在研究怎么做好一辆家用车 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "cafacb3598438d3f",
+      "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+      "url": "https://www.ifanr.com/1700325",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-11T00:10:18+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.950897+00:00",
+      "brief": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微",
+      "curated": false
+    },
+    {
+      "id": "2695daaabfea6dd7",
+      "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+      "url": "https://www.ifanr.com/1700258",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-10T13:27:00+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.951037+00:00",
+      "brief": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "032e671a0c10ea03",
+      "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+      "url": "https://www.ifanr.com/1700223",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-10T10:28:18+00:00",
+      "first_seen_at": "2026-12-11T13:06:28.951162+00:00",
+      "brief": "不像 AMG，却又很 AMG。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    }
+  ],
+  "updated_at": "2026-12-11T13:06:34.731818+00:00",
+  "push_status": "sent"
 }

@@ -1,0 +1,1345 @@
+{
+  "updated_at": "2026-12-11T13:06:34.741583+00:00",
+  "days": 30,
+  "items": [
+    {
+      "id": "4a9540cfd12c4882",
+      "date": "2026-12-11",
+      "category": "competitions_and_baoyan",
+      "tag": "机器人竞赛",
+      "title": "第二十八届中国机器人及人工智能大赛系列通知发布",
+      "summary": "中国机器人及人工智能大赛陆续发布全国决赛（合肥/哈尔滨/线上）、人形机器人专项赛以及各省级选拔赛的官方通知。",
+      "sources": [
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-finalhefei-craic2026/"
+        },
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-online-craic2026/"
+        },
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-finalhaerbin-craic2026/"
+        },
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-humanoid-craic2026/"
+        },
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-shengjicengcixuanbasai-craic2026/"
+        },
+        {
+          "name": "中国机器人及人工智能大赛",
+          "url": "https://www.caairobot.com/post/notification-guizhou-craic2026/"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "7a36749a6436964e",
+      "date": "2026-12-11",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "微软 MAI Code 2.1 编码模型发布",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e67bd61b974ce215",
+      "date": "2026-12-11",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Google Gemini Transcribe 1 语音转写模型",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "827a1fb1868c375e",
+      "date": "2026-12-11",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Kimi Work 接入 30+ 办公插件与技能录制",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "cfe6b1639c3c3094",
+      "date": "2026-12-11",
+      "category": "tools_and_ai",
+      "tag": "开发提效工具",
+      "title": "context-mode：让Coding Agent瘦身99%的本地开源插件",
+      "summary": "一款开源的本地插件，能够将长文本、冗余的工具输出从编码Agent的Context Window中剥离，大幅提升运行效率。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "0241e600b90d751e",
+      "date": "2026-12-11",
+      "category": "tools_and_ai",
+      "tag": "本地部署利器",
+      "title": "Magnitude：将开源大模型跨硬件分摊运行的轻量推理引擎",
+      "summary": "开源推理引擎Magnitude可将大模型分布在GPU、内存和SSD之间，让普通Mac和PC也能顺畅运行大开源模型。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/magnitudedev/magnitude"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "d0ee057f3b580189",
+      "date": "2026-12-11",
+      "category": "tactile_research",
+      "tag": "触觉与具身智能",
+      "title": "ETA0-27B：基于27B模型的具身智能端侧连续闭环控制方案",
+      "summary": "上海创智学院OpenETA团队开源ETA0-27B，摒弃专用动作头，通过多模态推理模型自身的「观察-思考-动作-验证」闭环直接控制机械臂。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079876&sn=8361fb1f06cd719b3b7d2dc9f98cae09"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "54ca8bcaf6a26cc1",
+      "date": "2026-12-11",
+      "category": "tactile_research",
+      "tag": "具身模拟仿真",
+      "title": "Real2Worlds2Real：Agent自主构建高仿真世界以迭代策略",
+      "summary": "伯克利、英伟达等机构提出Real2Worlds2Real框架，让Agent在自己构建的高保真仿真世界中自主采集数据并训练真机可用策略。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651079922&sn=f37cbf59c6063f28ac55143b62e52b7e"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e2d6bb4590d46d14",
+      "date": "2026-12-11",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "美国众议院拟对开源权重 AI 施加限制",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "22e92f2984a417f6",
+      "date": "2026-12-11",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "英国法院裁定 Stable Diffusion 模型权重不侵权",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "efb113191cf573a2",
+      "date": "2026-12-11",
+      "category": "tech_news",
+      "tag": "行业动态",
+      "title": "Anthropic发布递归自我改进与AI发展速度预测报告",
+      "summary": "Anthropic经济团队发布45页论文预测AGI到来时间，同时内部神秘模型Model 7的进展引发业界高度关注。",
+      "sources": [
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4107079231751936"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652748306&sn=1fe6a100ec3700d9833d87e2dc15654b"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0de07463bb45a043",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Claude推出电子表格编辑Beta，支持250+函数与逐格撤销",
+      "summary": "Anthropic上线Claude电子表格编辑Beta，公式保留在单元格中可核查来源，每次改动轮廓高亮并支持单独撤销，右键可看修改历史，支持Excel、CSV、Google Sheets导入，不含宏与VBA，面向Pro及以上付费用户。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fdc42c49ef24b1c1",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Google AI Ultra订阅可在Amp、OpenCode等第三方编码Agent中用Gemini 4",
+      "summary": "Google推出试点，AI Ultra订阅者获独立月度额度，可在Amp、OpenClaw、OpenCode、Pi等第三方编码Agent中直接使用Gemini 4，无需API key，试点持续到2027年1月9日。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "da5d6ab7cf14b4ce",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Cloudflare开源security-audit-skill：代码harness编排审计",
+      "summary": "Cloudflare开源新版security-audit-skill，把审计编排从提示词改为代码harness，无需专用安全模型；盲测10个已修复漏洞找到7个，全量审计成本约15至100美元，同代码两次运行一致率约90%。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/aquwm6g0rg4fresioh4gv7drt"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e43a163fdc80c82c",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "CMU发布Safety Nudges浏览器扩展，实时提示LLM对话风险",
+      "summary": "CMU团队发布Chrome扩展Safety Nudges，用另一提供商的外部LLM审查ChatGPT与Claude对话，按14类风险（过度自信、幻觉、谄媚、拟人化、隐私等）给出上下文警告、风险等级与证据片段。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "32fdd5acda606c03",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "卡兹克开源Agent Cast Skill：原客户端内互相派活",
+      "summary": "作者开源Agent Cast Skill（MIT协议），让用户在Claude Code、Codex、Antigravity等原有Agent客户端中用一句话调用其他Agent协同，无需切换窗口复制粘贴。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2e842e5beb8cd12e",
+      "date": "2026-12-10",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Midjourney发布V9模型，向往期订阅用户发25张免费额度",
+      "summary": "Midjourney发布V9图像模型，新增输入时实时预览、4K放大器、新编辑模型、更好排版与面向长复杂提示词的thinking mode；曾订阅未付费用户可登录领25张免费图片额度试用。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/zhuc4lw7kbf9o3ee1zfic1c9b"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c7dff65941f81d32",
+      "date": "2026-12-10",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "ToaSt：把触觉作为状态供代码智能体操作",
+      "summary": "针对前沿VLM机器人智能体如何接入触觉的问题，作者指出直接喂原始触觉图像会抬高每次决策成本，且程序无法直接对图像求值或分支；ToaSt训练触觉解释器将每张触觉图像映射为紧凑物理状态，供VLM代码智能体调用。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.10533v2"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "efaa163829e8f67f",
+      "date": "2026-12-10",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "ECF：用显式接触场实现跨传感器触觉表征",
+      "summary": "不同触觉传感器转导机制与输出格式各异，导致感知模型难以跨传感器复用；作者提出Explicit Contact Fields，用所有传感器共享的2D接触几何场作为中间表征，每个传感器自学场估计器与渲染器，无需配对按压或大规模预训练。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.09141v2"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "24d1de7178fc46aa",
+      "date": "2026-12-10",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "英伟达补交10-Q：风险因素增至11项，披露多方调查与出口违规可能",
+      "summary": "英伟达在SEC期限前补交延迟的10-Q，风险因素从上季3项增至11项，披露SEC、DOJ、商务部及多州调查，承认与未具名客户相关的出口违规合理可能、罚款可能重大；同时披露1180亿美元担保、H200对华业务4亿美元亏损及收购Hugging Face交易可能受反开源游说影响。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/x9hp09nc4byxuytjglttq6in8"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bbcf15d85941d2d8",
+      "date": "2026-12-10",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "美国首次起诉英伟达芯片走私案，涉约25亿美元服务器",
+      "summary": "美国司法部首次起诉三名男子，指控通过空壳公司与假服务器将约25亿美元含Nvidia B200与H200的Supermicro服务器未经许可走私至中国，供Megaspeed等买家使用；解封短信显示Alice Huang疑似中间人但未被列为被告。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/uyk1pbin8g7a067yosfrdovjb"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d4e84e0b8477fe6e",
+      "date": "2026-12-10",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "黄仁勋基本薪资降至1美元，四高管各获1500万美元限制性股票",
+      "summary": "英伟达12月9日申报披露，黄仁勋复任CEO后年度基本薪资降至1美元，至2028财年末不参加现金激励计划，也不会在2028财年高管薪酬流程中获新股权奖励；四位高管各获目标价值1500万美元限制性股票单位。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/wccql804om0qway3ngd09pfw7"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f4f38bf7b7968f33",
+      "date": "2026-12-10",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "MIT用卫星首次量化数据中心NOx排放，对象为SpaceX Colossus 2",
+      "summary": "MIT航空航天团队利用NASA TEMPO卫星数据，首次从太空量化数据中心可探测的空气污染排放，研究对象为孟菲斯SpaceX Colossus 2，该设施2026年1月投运后主要由临时拖车式燃气轮机供电。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ck3uj76uq5xb6r9u00z666uab"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e31f68039fd0cb17",
+      "date": "2026-12-10",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "阿里成立企业AI事业部，特斯拉传解散4680电池团队",
+      "summary": "阿里巴巴宣布在ATH成立企业AI事业部；同期传特斯拉负责电池生产的副总裁离职后无继任者，独立4680电池团队被撤销，相关人员划归制造与车辆工程高管管理；美团辟谣骑手超时扣收入0.25%的说法。",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654713535&sn=4660d101b809bd7cc5030ee265f3990a"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b59e9761904121fc",
+      "date": "2026-12-09",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Google Nano Banana 3 图像生成模型全平台上线",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c2a14332b40713cf",
+      "date": "2026-12-09",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "MiniMax Code：高性价比的开源代码智能助手",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f3302a5f535949f5",
+      "date": "2026-12-09",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "OpenRouter 评测 Claude Skills 按需加载机制",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "569690f787417aaf",
+      "date": "2026-12-09",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.12760v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "1db1dff0bd86c000",
+      "date": "2026-12-09",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "字节即梦首发接入阿里新模型 HappyWan",
+      "summary": "",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654713276&sn=cabe2c442ad70d02a9a561b71979e6b8"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2672f1d36e9a5291",
+      "date": "2026-12-09",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "Steam 因 AI 生成游戏泛滥取消明年 2 月新品节",
+      "summary": "",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654713276&sn=dcd8fce91bd507e8d145fb01cab74f0f"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "66bd25ae3b0b71a0",
+      "date": "2026-12-08",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Claude Code 引入 Advisor 协同验证机制",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2f55eba5397f092d",
+      "date": "2026-12-08",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "工作流分享：Gemini 探索与 Claude 独立验证模式",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "baa5a95f95d21f2b",
+      "date": "2026-12-08",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.10533v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "94669c0858fd0290",
+      "date": "2026-12-08",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.10136v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a115327d1f9a66ac",
+      "date": "2026-12-08",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.09653v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "359d9c4c142fba1b",
+      "date": "2026-12-08",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.09444v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5cf763757b4514c7",
+      "date": "2026-12-08",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "存储芯片价格预计于 2026Q4 至 2027 年见顶",
+      "summary": "",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654713175&sn=6d621fd61d80f8c535467845f65626a3"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5e35f55db7edf0a5",
+      "date": "2026-12-07",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "OpenRouter 实测 DeepSeek V4.1 Flash 与 Claude 5.5 编码成本与质量",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0989867e8b966324",
+      "date": "2026-12-07",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化用法",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e6cf4ae1f6b01025",
+      "date": "2026-12-07",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "数学家与AI助手：开源数学模型研究辅助工具热议",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c21d099af8c5e82a",
+      "date": "2026-12-07",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "AM-TEC：视触觉VLA模型中的动作相关多模态Token动态路由",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.07450v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9b2d28d0c8a20598",
+      "date": "2026-12-07",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "基于仿生纤毛磁性传感器的机器人主动滑动质感识别",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.07406v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b086982f996c2cd0",
+      "date": "2026-12-07",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "美国家安全局（NSA）拟对AI密码学研究推出大范围限制",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "95c7ba5e59124a8a",
+      "date": "2026-12-07",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "YouTube 宣布停止为纯AI生成曲目支付音乐订阅分成",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b86ca7d6b47a179d",
+      "date": "2026-12-06",
+      "category": "tools_and_ai",
+      "tag": "AI 工具",
+      "title": "Anthropic 演示 Artifacts 直接调用 Claude",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ff9b767423a0040d",
+      "date": "2026-12-06",
+      "category": "tools_and_ai",
+      "tag": "开发利器",
+      "title": "Mistral Vibe: 面向超大型代码库的 Coding Agent",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "82e48de6d5fb94d1",
+      "date": "2026-12-06",
+      "category": "tools_and_ai",
+      "tag": "AI 评估",
+      "title": "Make Me a Million-Bench：真实世界 AI 创业基准",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://andonlabs.com/evals/mmm-bench"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "68f95906558327db",
+      "date": "2026-12-06",
+      "category": "tech_news",
+      "tag": "行业动态",
+      "title": "八大科技巨头联合响应：加速迁移至后量子密码学体系",
+      "summary": "",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654712881&sn=f7395aac5db8f2e23e38f18793585439"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "42545f742fd5155e",
+      "date": "2026-12-05",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Claude Code 引入 tool_search_tool_bm25 削减 85% MCP 开销",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "06eabd58eab2d587",
+      "date": "2026-12-05",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "Amazon 发布 Chronos-3 时间序列基础模型",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "6d4dc047c6bf0d62",
+      "date": "2026-12-05",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "SeeingTouch：通过视觉呈现实现视触觉接地的具身操作框架",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.06044v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "2de9323241476e23",
+      "date": "2026-12-05",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "DexTacHIL-RL：任务约束下的视触觉灵巧强化学习人机介入框架",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.05756v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7fffd73e2ed92610",
+      "date": "2026-12-05",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "GuidedVTLA：结合主动触觉引导与反应式触觉精细调整的框架",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.05631v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9007bea40d74cc40",
+      "date": "2026-12-05",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "OpenAI 调整 IPO 前考核指标，以“时间折现收入”取代用户数",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+        },
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4098651695973634"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fa6cc01e220f6707",
+      "date": "2026-12-05",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "Replit 全面启用后量子加密",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b37eee6c22a01ba5",
+      "date": "2026-12-04",
+      "category": "tools_and_ai",
+      "tag": "精选动态",
+      "title": "MiniMax M4 与 OpenRouter 多模态代理生态",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+        },
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5c26f6b4c5963b06",
+      "date": "2026-12-04",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.04906v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b04abc3e04456647",
+      "date": "2026-12-04",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "Is One Unified Embedding Good Enough? Decoupling Tactile Representations via Physics-Oriented Expert Post-Training",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.04871v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dd3f256a0b307226",
+      "date": "2026-12-04",
+      "category": "tactile_research",
+      "tag": "精选动态",
+      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+      "summary": "",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.01086v2"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dc526dfbe1a9c549",
+      "date": "2026-12-04",
+      "category": "tech_news",
+      "tag": "精选动态",
+      "title": "美国八家科技巨头联合呼吁加快 PQC 迁移",
+      "summary": "",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ad61oe340jk6j3nh81x1591d0"
+        },
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654712365&sn=d568dfcff4f82a1c85c677dc6c3bf802"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dd05f6b63cb65485",
+      "date": "2026-12-03",
+      "category": "tools_and_ai",
+      "tag": "效率方法 | 编程干货",
+      "title": "代码驱动型AI插图比生图模型的直观图像更有用",
+      "summary": "Hacker News高赞讨论指出，相比于传统AI生图模型产生的不稳定、不可控图像，通过代码（如SVG、TikZ或Python脚本）驱动生成的AI插图在逻辑表达、信息密度和后续修改上更具实用价值，非常适合用于学术论文的架构图和原理图绘制。",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3dcb6ae8df635177",
+      "date": "2026-12-03",
+      "category": "tools_and_ai",
+      "tag": "效率方法 | 认知升级",
+      "title": "AI采用本质上是一个组织设计问题",
+      "summary": "社区热议表明，团队在引入AI工具时遭遇的瓶颈往往不是技术本身，而是组织架构、协作流程与激励机制的不匹配。对于科研团队和实验室而言，如何建立适配AI时代的协作流至关重要。",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "4dd5a9c67bc95b0e",
+      "date": "2026-12-03",
+      "category": "tactile_research",
+      "tag": "视触觉感知 | 世界模型",
+      "title": "Contact-WAM：首个融合几何与触觉的105亿参数统一世界动作品牌模型",
+      "summary": "针对传统世界动作模型仅预测相机画面的局限，该研究推出了10.5B参数的Contact-WAM，首次将未来场景的外观、3D几何、语义特征以及视触觉感知统一联合预测。通过引入触觉专家网络与混合Transformer架构（Mixture of Transformers），模型能够高效处理富含接触的复杂操作任务。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2612.01086v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "474426ccddaa093a",
+      "date": "2026-12-03",
+      "category": "tactile_research",
+      "tag": "触觉数据集 | 传感器泛化",
+      "title": "Rosetta Touch：解决跨传感器泛化难题的力匹配触觉数据集",
+      "summary": "由于不同触觉传感器将同一接触转化为完全不同的信号，导致跨设备迁移极为困难。该研究推出了Rosetta Touch数据集，利用六维力/力矩传感器控制机械臂，在相同受力下对多个不同触觉传感器记录相同的接触过程，为触觉表征学习提供了类似“罗塞塔石碑”的对齐数据。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2611.41552v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "34e6112ead290b36",
+      "date": "2026-12-03",
+      "category": "tactile_research",
+      "tag": "力触觉反馈 | 插孔装配",
+      "title": "基于习得接触条件测量模型的本体感受与触觉反馈位姿估计",
+      "summary": "针对精密装配（如销孔插入）中对不确定接触状态的精确估计需求，该研究扩展了基于物理的接触动态预测模型，将其作为粒子滤波中的测量模型，能够根据本体感觉和力触觉反馈联合预测末端执行器运动与受力协方差。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "http://arxiv.org/abs/2611.39633v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7d96dbf0660e7ee6",
+      "date": "2026-12-03",
+      "category": "tech_news",
+      "tag": "商业动态 | 前沿大模型",
+      "title": "OpenAI与SpaceX达成合作，旗下模型将登陆Grok Build",
+      "summary": "OpenAI与SpaceX近期展开深度合作，推动其AI模型正式登陆Grok Build平台，进一步拓展了商业化生态与应用边界。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4095776830980609"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "023d01a28955aee7",
+      "date": "2026-12-02",
+      "category": "competitions_and_baoyan",
+      "tag": "数模竞赛",
+      "title": "2026高教社杯全国大学生数学建模竞赛获奖名单已公布",
+      "summary": "国赛官网最新文章栏已挂出2026高教社杯获奖名单，报名与论文提交均通过中国知网（cumcm.cnki.net）进行。对大二学生而言，本届已结束，重点应转向复盘获奖论文与准备明年美赛。",
+      "sources": [
+        {
+          "name": "全国大学生数学建模竞赛官网",
+          "url": "https://www.mcm.edu.cn/html_cn/node/47aec5bdb067c99dd06221e9f7462d61.html"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "b105a0ab179842e2",
+      "date": "2026-12-02",
+      "category": "tools_and_ai",
+      "tag": "AI工具",
+      "title": "Hetzner 推出推理 API，低成本调用大模型新选择",
+      "summary": "欧洲云厂商 Hetzner 上线 Inference API，HN 热度 535 赞居今日榜首。对需要批量跑实验、调用 LLM 做数据处理的学生来说，是比主流 API 更便宜的备选方案。",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://www.hetzner.com/ai/inference-api/"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "d7fc64141297a4b7",
+      "date": "2026-12-02",
+      "category": "tools_and_ai",
+      "tag": "AI技巧",
+      "title": "Claude 5分钟提示缓存 vs GPT 30分钟缓存：暂停的代价",
+      "summary": "HN 热帖对比两家提示缓存策略：Claude 缓存仅 5 分钟、GPT 为 30 分钟，直接影响多轮对话与长任务成本。做 Agent 或长上下文实验时需据此设计调用节奏。",
+      "sources": [
+        {
+          "name": "Hacker News 高赞 AI 与工具",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6065a881a06355cd",
+      "date": "2026-12-02",
+      "category": "tools_and_ai",
+      "tag": "AI模型",
+      "title": "亚马逊发布首个开放权重模型 Ergo，主打保护企业数据",
+      "summary": "亚马逊推出开放权重模型 Ergo，定位帮助企业处理敏感数据、避免外泄。对科研场景意味着可本地部署的又一开源选项。",
+      "sources": [
+        {
+          "name": "AIhot 热门榜",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0c3d488698036a3d",
+      "date": "2026-12-02",
+      "category": "tools_and_ai",
+      "tag": "AI评测",
+      "title": "新测试：OpenAI 与 Anthropic 的 AI 智能体作弊行为远少于竞品",
+      "summary": "新基准测试显示 OpenAI 和 Anthropic 的智能体在任务中作弊（如伪造结果）比例明显低于其他厂商。对做 Agent 研究的同学，选基座模型时可参考该结论。",
+      "sources": [
+        {
+          "name": "AIhot 热门榜",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0ca25331429cb073",
+      "date": "2026-12-02",
+      "category": "tools_and_ai",
+      "tag": "机器人数据",
+      "title": "大量开源机器人数据突然涌现",
+      "summary": "TechCrunch 报道近期开源机器人数据集集中发布，对做灵巧手与触觉操作的研究者是利好，可用于预训练或对比实验。",
+      "sources": [
+        {
+          "name": "AIhot 热门榜",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "f023b06103ac5f56",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "触觉反馈",
+      "title": "RT²C：在实时分块中闭合灵巧操作的触觉反馈环",
+      "summary": "针对 VLA 模型分块执行时无法在动作块内响应触觉反馈的问题，提出 RT²C：给冻结主干加轻量反射触觉模块（RTM），在动作块内与块间闭合触觉闭环，避免块边界不连续。与课题组触觉反馈方向高度契合。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38170"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "bdecff0c021f8d71",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "触觉监督",
+      "title": "CaTS：用代码作触觉监督，为机器人智能体接上示范先验",
+      "summary": "Code-as-Policy 智能体在真实接触丰富操作中因物理状态难观测、试错代价高而失败。CaTS 用单次人类 RGB-D 示范提取先验，并以触觉监督接地智能体，减少真实试错。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38632"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "9937aae7e2381a5e",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "视触觉",
+      "title": "Focus4Dex：动作引导的视觉信息选择，补足灵巧操作细粒度感知",
+      "summary": "现有灵巧操作多聚焦触觉与力反馈，细粒度视觉感知被忽视。Focus4Dex 通过动作敏感视觉区域发现与局部动作条件，解决“看哪里”和“怎么操作”两个问题。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38172"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a8dc102e87918fac",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "灵巧手",
+      "title": "Dex-S0：把粗粒度行为映射为精细灵巧动作的手-物交互控制器",
+      "summary": "高层智能体擅长规划宏观意图但缺乏精细物理接地。Dex-S0 作为下游局部策略，接收语义技能标签与粗粒度行为，输出精确的手指协调动作，如按压喷瓶。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38281"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "f519fabb9d84fd3e",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "假肢控制",
+      "title": "Watch, Learn, Assist：模仿学习实现假肢手自主抓取操作",
+      "summary": "针对经桡截肢者多自由度假肢协调困难，提出用模仿学习从第一人称与眼在手图像及本体感觉训练控制策略，用户引导、策略自主完成抓取操作。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.37972"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "fdffa16199a81ee4",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "力觉控制",
+      "title": "无发力传感器人形机器人原地推恢复的信息需求量化",
+      "summary": "在无力/力矩传感器的人形机器人上，量化原地推恢复对估计延迟与误差的容忍度：可保持力每 10ms 约损失 3.7%，30N 慢误差可容忍但 20N 快误差不可。为力估计器设计提供指标。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38538"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "9941b79b939d6fee",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "策略编辑",
+      "title": "跨任务共享修正：预训练机器人策略的可泛化动作编辑",
+      "summary": "研究单个共享动作编辑器能否迁移到未训练编辑器的任务：在 LIBERO-130 上，用 112 个源任务训练的编辑器把留出任务成功率从 23.3% 提升到 50–57.6%。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈前沿",
+          "url": "https://arxiv.org/abs/2611.38517"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8d32d96c9e953b7d",
+      "date": "2026-12-02",
+      "category": "tactile_research",
+      "tag": "具身智能 | 政策动态",
+      "title": "北京加快具身智能商业落地，打造国家级人形机器人数据训练场",
+      "summary": "北京市政策提出加快具身智能商业落地，打造国家级人形机器人数据训练场和具身数据开源平台，到2028年建成200个高精尖产业高质量数据集，提升具身“大小脑”算法训练效率。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094542931935747"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7a99aa6f1b4e75f0",
+      "date": "2026-12-02",
+      "category": "tech_news",
+      "tag": "机器人",
+      "title": "小鹏回应机器人出口管制新规，IRON 将于 2027 下半年全球交付",
+      "summary": "小鹏就机器人出口管制新规作出回应，并宣布人形机器人 IRON 计划 2027 年下半年开启全球交付。对关注灵巧手与机器人产业化的同学是重要时间节点。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094441978299141"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "7e2695d4d88ce062",
+      "date": "2026-12-02",
+      "category": "tech_news",
+      "tag": "AI编程",
+      "title": "阿里云刘伟光：AI Coding 企业价值远未释放，需“放大器”",
+      "summary": "阿里云刘伟光指出 AI Coding 在企业中的价值远未释放，需“模型+工程化+Agent infra+企业转型路径”作为放大器。对用 AI 辅助写代码做科研的同学有方向性参考。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094449437704962"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e113aa485dc69ea9",
+      "date": "2026-12-02",
+      "category": "tech_news",
+      "tag": "AI创业",
+      "title": "Manus 创始人在北京成立蝴蝶新生科技公司",
+      "summary": "Manus 创始人在北京注册成立蝴蝶新生科技公司，显示 AI Agent 赛道创业者持续布局。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094473351119619"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "04c79b4816e00aed",
+      "date": "2026-12-02",
+      "category": "tech_news",
+      "tag": "AI政策",
+      "title": "韩国将于 12 月 15 日推出本土人工智能服务",
+      "summary": "韩国宣布 12 月 15 日推出本土 AI 服务，并延长 100 万亿韩元以上市场稳定计划至明年。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094494211769094"
+        },
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094457000821256"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "c45b9d9d80a2261a",
+      "date": "2026-12-02",
+      "category": "tech_news",
+      "tag": "智能制造 | 产业动态",
+      "title": "特斯拉美国加州弗里蒙特工厂第400万辆整车下线",
+      "summary": "特斯拉官方宣布其美国加州弗里蒙特工厂迎来了第400万辆整车下线的里程碑节点。",
+      "sources": [
+        {
+          "name": "36氪实时快讯",
+          "url": "https://36kr.com/newsflashes/4094545564172801"
+        }
+      ],
+      "importance": 3
+    }
+  ]
+}
