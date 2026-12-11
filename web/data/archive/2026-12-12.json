@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "generated_at": "2026-12-11T23:31:12.463027+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "OpenAI发布GPT-6.3 Astra旗舰大模型，Anthropic等引发开源生态热议",
   "editor_note": "今日重点关注OpenAI新发布的GPT-6.3 Astra及多模态长程任务表现，同时留意触觉与机器人领域的最新动作示范与策略优化研究；已过滤公众号尾部商业推广、保研卖课引流及纯宏观杂讯等共14条噪音。",
@@ -1175,6 +1175,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-11T23:31:21.258704+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-11T23:31:23.904047+00:00",
+  "push_status": "sent"
 }
