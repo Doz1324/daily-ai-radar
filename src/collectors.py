@@ -354,7 +354,7 @@ def collect_arxiv(
         "User-Agent": "DailyAIRadar/1.0 (https://github.com/Doz1324/daily-ai-radar; tactile-robotics-reader)"
     }
     resp = requests.get(api_url, headers=arxiv_headers, timeout=25)
-    if resp.status_code == 403:
+    if resp.status_code in {403, 429} or resp.status_code >= 500:
         kw_re = re.compile(r"(tactile|haptic|skin|touch|force|dexterous|grasp|piezoresistive|soft actuator|teleoperation)", re.I)
         rss_items, _ = collect_rss(
             {**src, "url": "https://rss.arxiv.org/rss/cs.RO"},
