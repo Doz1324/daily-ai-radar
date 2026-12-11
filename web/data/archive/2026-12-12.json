@@ -1,0 +1,1180 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T23:31:12.463027+00:00",
+  "daily_pushed": false,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "OpenAI发布GPT-6.3 Astra旗舰大模型，Anthropic等引发开源生态热议",
+  "editor_note": "今日重点关注OpenAI新发布的GPT-6.3 Astra及多模态长程任务表现，同时留意触觉与机器人领域的最新动作示范与策略优化研究；已过滤公众号尾部商业推广、保研卖课引流及纯宏观杂讯等共14条噪音。",
+  "source_status": {
+    "check_mode": "daily",
+    "total_checked": 21,
+    "total_ok": 21,
+    "failed_names": [],
+    "competition_checked_ok": [],
+    "competition_failed": [],
+    "official_notices_found": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 14
+      },
+      {
+        "id": "wx_qbitai",
+        "name": "量子位",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 0
+      },
+      {
+        "id": "wx_xinzhiyuan",
+        "name": "新智元",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 0
+      },
+      {
+        "id": "sspai_feed",
+        "name": "少数派",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 4,
+        "new": 0
+      },
+      {
+        "id": "ruanyifeng_weekly",
+        "name": "阮一峰科技爱好者周刊",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 0
+      },
+      {
+        "id": "hn_front_page",
+        "name": "Hacker News 首页高赞",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 14
+      },
+      {
+        "id": "github_trending",
+        "name": "GitHub 每日热门开源",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 7
+      },
+      {
+        "id": "product_hunt",
+        "name": "Product Hunt 今日新品",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 6,
+        "new": 1
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 8,
+        "new": 8
+      },
+      {
+        "id": "nature_sensors",
+        "name": "Nature 传感器与生物传感",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 0
+      },
+      {
+        "id": "ieee_robotics",
+        "name": "IEEE Spectrum 机器人前沿",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face 每日热门论文",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "wx_jiqizhixin",
+        "name": "机器之心",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 0
+      },
+      {
+        "id": "caairobot_official",
+        "name": "中国机器人及人工智能大赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 9,
+        "new": 0
+      },
+      {
+        "id": "tianchi_ai",
+        "name": "阿里云天池 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 0
+      },
+      {
+        "id": "wx_datawhale",
+        "name": "Datawhale 开源学习与 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 2,
+        "new": 0
+      },
+      {
+        "id": "36kr_morning_brief",
+        "name": "36氪·8点1氪早报",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 2
+      },
+      {
+        "id": "36kr_hot_list",
+        "name": "36氪 24小时热榜",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 0
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "wx_geekpark",
+        "name": "极客公园",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 4,
+        "new": 3
+      },
+      {
+        "id": "ifanr_feed",
+        "name": "爱范儿",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 6,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 146,
+    "ai_filtered_noise": 14,
+    "merged_duplicates": 8,
+    "final_curated": 6,
+    "prompt_tokens": 9021,
+    "completion_tokens": 1782,
+    "all_feed_count": 55
+  },
+  "top_picks": [
+    {
+      "title": "OpenAI 重磅发布旗舰大模型 GPT-6.3 Astra",
+      "tag": "AI重磅工具",
+      "what": "OpenAI 推出 GPT-6.3 Astra，原生支持视听动态多模态、持久模式及长程任务处理。",
+      "why": "作为迄今最快的前沿模型，其高性价比与长程代码/任务迁移能力对日常科研和编程提效极有帮助。",
+      "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+      "source_name": "卡兹克 AIHOT 精选"
+    },
+    {
+      "title": "MiDiVLA: 基于互联网视频的多尺度解耦潜空间动作预训练",
+      "tag": "视触觉与具身",
+      "what": "提出 MiDiVLA 框架，从未标注的互联网视频中学习潜空间动作，打破VLA模型对遥操作数据的依赖。",
+      "why": "契合课题组在具身智能、灵巧手与视触觉感知中面临的高质量操作数据稀缺痛点，极具参考价值。",
+      "url": "http://arxiv.org/abs/2612.16918v1",
+      "source_name": "arXiv 触觉传感与反馈"
+    },
+    {
+      "title": "Anthropic 演示 Claude 后台 Computer Use 能力",
+      "tag": "AI效率工具",
+      "what": "Anthropic 演示了 macOS 后台运行的 computer use 功能，可在不打扰前台操作的情况下让 AI 处理桌面应用。",
+      "why": "能在查阅文献、跑实验时在后台自动执行辅助任务，大幅提升大二工科生的科研与工程开发效率。",
+      "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+      "source_name": "卡兹克 AIHOT 精选"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "id": "b1828b2213d3c6a6",
+        "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+        "tag": "大模型升级",
+        "importance": 5,
+        "summary": "OpenAI 正式发布 GPT-6.3 Astra，在编码、视觉设计及专业工作上达到前沿水平，支持原生音视频输入，并在 Terminal-Bench 4.1 等测试中表现优异。",
+        "highlights": [
+          "解决痛点：长程复杂任务中模型推理速度慢、多模态视频帧处理成本高的问题。",
+          "核心用法/亮点：支持 Codex/API 中的持久模式（Persistent Mode），可连续不间断执行大型代码库迁移和模拟测试。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h"
+          },
+          {
+            "name": "Hacker News 首页高赞",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d"
+          },
+          {
+            "name": "Hacker News 首页高赞",
+            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+          }
+        ]
+      },
+      {
+        "id": "ed691a478a046f12",
+        "title": "Anthropic Claude 后台 Computer Use 与 MCP 开启指南",
+        "tag": "AI效率工具",
+        "importance": 4,
+        "summary": "Anthropic 演示并详解了 Claude 的后台 computer use 能力，配合内置 MCP 服务器可在 macOS 后台静默操作桌面应用，不干扰前台工作。",
+        "highlights": [
+          "解决痛点：日常科研和写代码时，AI 工具占用前台指针和键盘、频繁弹窗确认打断思路的痛点。",
+          "核心用法/亮点：在 Claude Code 中通过 /mcp 启用计算机使用服务器，设定调用顺序优先于 Bash 和浏览器。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "id": "eae9213f4f88b414",
+        "title": "MiDiVLA: 基于互联网视频的多尺度解耦潜空间动作预训练",
+        "tag": "具身智能与操作",
+        "importance": 5,
+        "summary": "针对通用机器人操作中受限于昂贵遥操作轨迹数据的问题，MiDiVLA 提出从海量无标签互联网视频中提取多尺度解耦潜空间动作进行模型预训练。",
+        "highlights": [
+          "传感/反馈方案：利用互联网海量第一/第三人称视频数据进行大规模视觉-语言-动作模型预训练。",
+          "核心创新点/指标：摆脱了对高成本机器人遥操作和运动捕捉数据的强依赖，显著提升泛化操作能力。",
+          "课题组启发：为灵巧手触觉/视觉操作策略的冷启动和免遥操作数据训练提供了优秀的技术路线参考。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.16918v1"
+          }
+        ]
+      },
+      {
+        "id": "bc4bce28b01b36a6",
+        "title": "Generative Action Synthesis: 从运动学示范推断机器人动作",
+        "tag": "灵巧手与动作生成",
+        "importance": 4,
+        "summary": "研究利用动捕手套或 DexUMI 风格的外骨骼进行轻量化运动学示范，并生成对应的机器人关节指令，解决传统遥操作数据采集慢的痛点。",
+        "highlights": [
+          "传感/反馈方案：基于动捕手套与外骨骼设备的运动学示范数据生成动作。",
+          "核心创新点/指标：绕过了直接采集机器人关节指令的繁琐流程，实现更高效的灵巧手动作合成。",
+          "课题组启发：适合用于大二学生开展灵巧手触觉抓取与遥操作实验时的数据快速采集。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.17334v1"
+          }
+        ]
+      },
+      {
+        "id": "90d38a9c24e6e833",
+        "title": "支持式灵巧手设计：单侧托盘支撑与双指精细操作",
+        "tag": "触觉手设计",
+        "importance": 4,
+        "summary": "探讨机器人灵巧手构型设计中执行器布局问题，提出“支持式灵巧手”概念——手掌一部分用于稳固持握，另一部分用于精细操作。",
+        "highlights": [
+          "传感/反馈方案：非对称机械手构型设计与多自由度执行器空间分配。",
+          "核心创新点/指标：通过分工明确的结构设计（持握稳定+局部操作）提升复杂装配任务的成功率。",
+          "课题组启发：对设计新型触觉电子皮肤包裹的灵巧手硬件结构有直接的结构创新启发。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.16065v1"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "id": "0e6525780b25591f",
+        "title": "端侧智能发展趋势与 TRACE Act 政策动态引发讨论",
+        "tag": "行业风向",
+        "importance": 3,
+        "summary": "行业热议端侧 AI 带来的低功耗变革，同时安全研究者和开源社区围绕 TRACE Act 提案对开源模型及微调生态的影响展开了辩论。",
+        "highlights": [
+          "核心事实：随着终端芯片算力提升，端侧大模型正成为减少云端推理成本的关键方向；美国相关法案引发开源 AI 社区对合规及监管的广泛担忧。",
+          "行业影响：开源模型生态未来可能面临更严格的合规审计要求，影响高校和小型课题组的本地化开源部署。"
+        ],
+        "sources": [
+          {
+            "name": "Hacker News 首页高赞",
+            "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+          },
+          {
+            "name": "极客公园",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118859&sn=7a360cc51ec3d21230bc2df88d8ee45f"
+          },
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8"
+          }
+        ]
+      }
+    ]
+  },
+  "curation_status": "ready",
+  "all_feed": [
+    {
+      "id": "b1828b2213d3c6a6",
+      "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+      "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T20:02:51+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.730218+00:00",
+      "brief": "OpenAI 发布 GPT-6.3 Astra，称其在编码、视觉设计和专业工作上设定前沿，还能端到端构建包括视频在内的作品。Plus、Pro 和 Business 用户在同一套餐下可用量较 GPT-6.2 Astra 增加 3 倍。Open",
+      "curated": true
+    },
+    {
+      "id": "591935f171ca940d",
+      "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+      "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T20:01:52+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.730425+00:00",
+      "brief": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最",
+      "curated": true
+    },
+    {
+      "id": "ed691a478a046f12",
+      "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+      "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T20:00:02+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.730626+00:00",
+      "brief": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 11 天演示 Claude 的 Background computer use 能力。在 macOS 15 或更高版本上，Claude 可在后台",
+      "curated": true
+    },
+    {
+      "id": "6fb971546ec86393",
+      "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+      "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:56:22+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.730791+00:00",
+      "brief": "OpenAI 发布 GPT-6.3 Astra，首次可直接感知动态画面与声音，能将说话人语气变化或画外音与屏幕内容关联。通过批量处理视频帧降低 token 消耗，使分析更快更省，同时在视频和动画生成与编辑上有大幅提升。 🔗 阅读原文 via",
+      "curated": true
+    },
+    {
+      "id": "23e018d54854bf94",
+      "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+      "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:18:54+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.730968+00:00",
+      "brief": "OpenRouter 宣布 OpenAI 的 GPT-6.3 Astra 上线，standard 和 fast 两种模式的服务速度比 GPT-6.2 Astra 快 25%。OpenAI 报告该模型 Terminal-Bench 4.1 得",
+      "curated": true
+    },
+    {
+      "id": "3e2a4b8810bafcdb",
+      "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+      "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:15:05+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731131+00:00",
+      "brief": "OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及",
+      "curated": true
+    },
+    {
+      "id": "77eabdaaf50b9104",
+      "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+      "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:14:57+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731293+00:00",
+      "brief": "OpenAI 宣布 GPT-6.3 Astra 在衡量模型 CLI 任务完成能力的 Terminal-Bench 4.1 上超过所有受测领先模型，且每任务成本更低。Plus、Pro 和 Business 用户在同档位下可获得的用量是 GPT",
+      "curated": true
+    },
+    {
+      "id": "632867b4e1548383",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+      "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:14:53+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731447+00:00",
+      "brief": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。它被定位为迄今最快的前沿模型，当天起可在 Codex 和 API 中使用。 🔗.",
+      "curated": true
+    },
+    {
+      "id": "02b42e0f68619f81",
+      "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+      "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:14:36+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731621+00:00",
+      "brief": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统",
+      "curated": false
+    },
+    {
+      "id": "d7cc450ae7dbeada",
+      "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+      "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:00:02+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731786+00:00",
+      "brief": "Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。Claude 会把它当作最后手段，调用顺序为 MC",
+      "curated": true
+    },
+    {
+      "id": "dd194fa83399929b",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.731947+00:00",
+      "brief": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fabl",
+      "curated": true
+    },
+    {
+      "id": "5cbcfab9b8196800",
+      "title": "商汤开源流式音视频模型 SenseNova-Realita",
+      "url": "https://aihot.news/items/k92jvc1wndp9wnzmhunf10dic",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T15:40:58+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.732119+00:00",
+      "brief": "商汤宣布开源流式音视频模型 SenseNova-Realita，可在视频仍在生成时通过文本提示进行导演式干预，约每 0.7 秒改变角色动作、姿态或表情。单次初始化可连续生成 24 小时以上，官方称测试中无画面漂移；基于 LightX2V，在",
+      "curated": false
+    },
+    {
+      "id": "bb3601e2d8188300",
+      "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+      "url": "https://aihot.news/items/aplcc8bv3le1m5vgt16bvlwz4",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T12:29:30+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.732283+00:00",
+      "brief": "Anthropic 在更新版风险报告中称，内部 Model 7 已基于观测到的进展越过自动化 AI 研究的预警阈值，公司将相应灾难性风险评级从 low 上调至 uncertain。 🔗 阅读原文 via AIHOT · https://ai",
+      "curated": false
+    },
+    {
+      "id": "18342fcef23f1ef9",
+      "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+      "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T11:20:28+00:00",
+      "first_seen_at": "2026-12-11T23:30:41.732448+00:00",
+      "brief": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献",
+      "curated": true
+    },
+    {
+      "id": "0e6525780b25591f",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T12:28:05Z",
+      "first_seen_at": "2026-12-11T23:30:46.417115+00:00",
+      "brief": "HN 热度: 1740 赞 / 857 评论 | 讨论页: https://news.ycombinator.com/item?id=50852005 | 摘要: See also: US govt and frontier AI labs",
+      "curated": true
+    },
+    {
+      "id": "1a6b30badb691c99",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T18:57:48Z",
+      "first_seen_at": "2026-12-11T23:30:46.417208+00:00",
+      "brief": "HN 热度: 923 赞 / 521 评论 | 讨论页: https://news.ycombinator.com/item?id=50857431 | 摘要: https://x.com/ArtificialAnlys/status/21",
+      "curated": true
+    },
+    {
+      "id": "aadd54951392e42a",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T08:57:01Z",
+      "first_seen_at": "2026-12-11T23:30:46.417240+00:00",
+      "brief": "HN 热度: 835 赞 / 167 评论 | 讨论页: https://news.ycombinator.com/item?id=50850418",
+      "curated": false
+    },
+    {
+      "id": "b0c79f1dab57ca92",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T08:17:03Z",
+      "first_seen_at": "2026-12-11T23:30:46.417263+00:00",
+      "brief": "HN 热度: 457 赞 / 160 评论 | 讨论页: https://news.ycombinator.com/item?id=50850084",
+      "curated": false
+    },
+    {
+      "id": "ab402e77084387c4",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T18:09:45Z",
+      "first_seen_at": "2026-12-11T23:30:46.417303+00:00",
+      "brief": "HN 热度: 427 赞 / 208 评论 | 讨论页: https://news.ycombinator.com/item?id=50856761",
+      "curated": false
+    },
+    {
+      "id": "c81598cfb837194a",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T13:13:34Z",
+      "first_seen_at": "2026-12-11T23:30:46.417322+00:00",
+      "brief": "HN 热度: 308 赞 / 79 评论 | 讨论页: https://news.ycombinator.com/item?id=50852427",
+      "curated": false
+    },
+    {
+      "id": "8f02912c44664508",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T16:36:22Z",
+      "first_seen_at": "2026-12-11T23:30:46.417343+00:00",
+      "brief": "HN 热度: 281 赞 / 226 评论 | 讨论页: https://news.ycombinator.com/item?id=50855390",
+      "curated": false
+    },
+    {
+      "id": "c5a12b9f8163b90c",
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T20:17:24Z",
+      "first_seen_at": "2026-12-11T23:30:46.417366+00:00",
+      "brief": "HN 热度: 230 赞 / 64 评论 | 讨论页: https://news.ycombinator.com/item?id=50858627",
+      "curated": false
+    },
+    {
+      "id": "afd6cada5b26de8c",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T18:53:40Z",
+      "first_seen_at": "2026-12-11T23:30:46.417386+00:00",
+      "brief": "HN 热度: 229 赞 / 42 评论 | 讨论页: https://news.ycombinator.com/item?id=50857365",
+      "curated": false
+    },
+    {
+      "id": "093ab3803c2eee35",
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T14:57:28Z",
+      "first_seen_at": "2026-12-11T23:30:46.417406+00:00",
+      "brief": "HN 热度: 225 赞 / 171 评论 | 讨论页: https://news.ycombinator.com/item?id=50853931",
+      "curated": false
+    },
+    {
+      "id": "1dff474bfb30f170",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T17:12:56Z",
+      "first_seen_at": "2026-12-11T23:30:46.417425+00:00",
+      "brief": "HN 热度: 160 赞 / 36 评论 | 讨论页: https://news.ycombinator.com/item?id=50855968",
+      "curated": false
+    },
+    {
+      "id": "60b8ad9be12a8bae",
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T18:05:42Z",
+      "first_seen_at": "2026-12-11T23:30:46.417484+00:00",
+      "brief": "HN 热度: 157 赞 / 109 评论 | 讨论页: https://news.ycombinator.com/item?id=50856699 | 摘要: https://github.com/charmbracelet/crush",
+      "curated": false
+    },
+    {
+      "id": "7d3740bfdf891b7a",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T17:42:32Z",
+      "first_seen_at": "2026-12-11T23:30:46.417509+00:00",
+      "brief": "HN 热度: 135 赞 / 48 评论 | 讨论页: https://news.ycombinator.com/item?id=50856392",
+      "curated": false
+    },
+    {
+      "id": "a784a5303c5054c8",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T21:12:51Z",
+      "first_seen_at": "2026-12-11T23:30:46.417530+00:00",
+      "brief": "HN 热度: 115 赞 / 41 评论 | 讨论页: https://news.ycombinator.com/item?id=50859326",
+      "curated": true
+    },
+    {
+      "id": "9c15e014464735eb",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.548478+00:00",
+      "brief": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings security-aud",
+      "curated": false
+    },
+    {
+      "id": "223708bc50ca802e",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.564794+00:00",
+      "brief": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude.",
+      "curated": false
+    },
+    {
+      "id": "7af51f043b61b8b5",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.619805+00:00",
+      "brief": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agen",
+      "curated": false
+    },
+    {
+      "id": "38c3408d933af173",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.623738+00:00",
+      "brief": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. https://po",
+      "curated": false
+    },
+    {
+      "id": "2619ce1c2c981c08",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.625989+00:00",
+      "brief": "Model router for agentic systems. Routes every prompt to the right model in < 50ms. Cut costs 40-70% with just an endpoi",
+      "curated": false
+    },
+    {
+      "id": "d7da047c1cfadf8e",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.627176+00:00",
+      "brief": "Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head.",
+      "curated": false
+    },
+    {
+      "id": "6165c7ee0513cba1",
+      "title": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:30:46.633019+00:00",
+      "brief": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. https://xtool.sh xtoo",
+      "curated": false
+    },
+    {
+      "id": "76a940fe4a3b3c0b",
+      "title": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-11T00:59:43+00:00",
+      "first_seen_at": "2026-12-11T23:30:46.676931+00:00",
+      "brief": "Proactive AI agent for work Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "bc4bce28b01b36a6",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "url": "http://arxiv.org/abs/2612.17334v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T18:59:32+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767314+00:00",
+      "brief": "Authors: Elvis Hsieh, Wen-Han Hsieh, Zu Wang, Jiahe Pan et al. | Abstract: For dexterous hands, kinematic demonstrations",
+      "curated": true
+    },
+    {
+      "id": "76a01ed608979f04",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "http://arxiv.org/abs/2612.17324v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T18:58:45+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767461+00:00",
+      "brief": "Authors: Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han et al. | Abstract: Coding agents improve quickly because e",
+      "curated": false
+    },
+    {
+      "id": "ebe1876d8fcfc567",
+      "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+      "url": "http://arxiv.org/abs/2612.16950v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T15:39:49+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767584+00:00",
+      "brief": "Authors: Jason Hughes, Fernando Cladera, Shenbagaraj Kannapiran, Zachary Ravichandran et al. | Abstract: Scene graphs pr",
+      "curated": false
+    },
+    {
+      "id": "eae9213f4f88b414",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "url": "http://arxiv.org/abs/2612.16918v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T15:22:19+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767703+00:00",
+      "brief": "Authors: Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao et al. | Abstract: Vision-language-action (VLA) models are promis",
+      "curated": true
+    },
+    {
+      "id": "8233b6d5d2ffabb9",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "url": "http://arxiv.org/abs/2612.16633v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T12:16:22+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767820+00:00",
+      "brief": "Authors: Sergey Arkhangelskiy, Dmitry Matov, Vladimir Yakunin, Alexander Sobol | Abstract: Benchmarking physical AI acro",
+      "curated": false
+    },
+    {
+      "id": "52fde2331a40dac4",
+      "title": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+      "url": "http://arxiv.org/abs/2612.16207v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T06:26:41+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.767910+00:00",
+      "brief": "Authors: Tongye Xu, Yumeng Liu, Yijun Fan, Jian Deng et al. | Abstract: Humanoid locomanipulation controllers act largel",
+      "curated": false
+    },
+    {
+      "id": "90d38a9c24e6e833",
+      "title": "Hold with a Plate, Act with Two Digits: An Asymmetric Hand for Supported Dexterity",
+      "url": "http://arxiv.org/abs/2612.16065v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T03:52:39+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.768002+00:00",
+      "brief": "Authors: Yirui Yuan, Chenxu Zhang, Wolin Liang, Zhanpeng Jin et al. | Abstract: Robot hand design has long been framed a",
+      "curated": true
+    },
+    {
+      "id": "9406b2055db288d4",
+      "title": "When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance",
+      "url": "http://arxiv.org/abs/2612.16040v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-10T03:27:20+00:00",
+      "first_seen_at": "2026-12-11T23:30:47.768095+00:00",
+      "brief": "Authors: Hong Li, Yue Xu, Yankang Dong, Yujun Shen et al. | Abstract: Data quality is critical to robot learning, encomp",
+      "curated": false
+    },
+    {
+      "id": "200ba69a59ee5add",
+      "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+      "url": "https://36kr.com/p/4107719853491970",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:31:04.574510+00:00",
+      "brief": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+      "curated": false
+    },
+    {
+      "id": "428ecf66eeab7b6f",
+      "title": "Personal Agent的最大增量，可能在老年人",
+      "url": "https://36kr.com/p/4107734538258177",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-11T23:31:04.574542+00:00",
+      "brief": "Personal Agent的最大增量，可能在老年人",
+      "curated": false
+    },
+    {
+      "id": "f92d5593ddc39ad4",
+      "title": "明年国补继续，OpenAI在华首家子公司落地，奥迪全新纯电轿跑路测，微软IIS零日漏洞遭黑客利用，这是今天的其他大新闻！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654714061&sn=f463511ab0bed1d714e79bb5132f6e3e",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.967716+00:00",
+      "brief": "小黑胖 2026-12-12 00:00 浙江 今天是 12 月 11 日，农历冬月初三。 今天是 12 月 11 日 农历冬月初三 早上看 TGA 直播呢 结果老梁拿奖之后 上来就是一句： 我们希望在现实世界里 善良的人能够团结在一起 邪",
+      "curated": false
+    },
+    {
+      "id": "1b19941bc2cae3aa",
+      "title": "聊一聊：有哪个瞬间，你感觉自己老了？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=5&mid=2654714061&sn=86c9bcdcf0ec91e56b482b714760da33",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.967999+00:00",
+      "brief": "聊一聊 2026-12-12 00:00 浙江 跳转微信打开",
+      "curated": false
+    },
+    {
+      "id": "972a5e913a08c45b",
+      "title": "今日最佳：别拿麦当劳不当劳。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=4&mid=2654714061&sn=f383ff2651bbe5b5977f61bd14ddb49f",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.968352+00:00",
+      "brief": "今日最佳 2026-12-12 00:00 浙江 这波自信了。 来源抖音：@慕宴南 这波自信了。 跳转微信打开",
+      "curated": false
+    },
+    {
+      "id": "da1938893e70e769",
+      "title": "想管老头乐，先得管老头？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=3&mid=2654714061&sn=914a46f9087c13d3c08bf568b2ec3ff0",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.970869+00:00",
+      "brief": "原创 脖子哥 2026-12-12 00:00 浙江 等我们成为老头，或许就没有老头乐了。。。 兄弟们，你是否在马路上遇到过这种老头乐？ 反正脖子哥是真怕了啊。 虽然这些车物抗极低，撞肯定撞不过你， 但奈何有超绝法抗，恰好弥补了这点。 再加",
+      "curated": false
+    },
+    {
+      "id": "91404fa1c8b766cf",
+      "title": "也许今年的TGA，就是故意站中间串两边。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654714061&sn=cccd6b60fd38b1590ad2dad22ea73d3b",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.973449+00:00",
+      "brief": "原创 小发 2026-12-12 00:00 浙江 你心里的年度游戏是？ 又到了一年一度 TGA 的日子，果不其然，今年的 TGA，还是选择了网友评论最爆的打法。 如果你现在还没看 TGA 的全程直播，其实也没啥必要看了，小发可以用一句话替",
+      "curated": false
+    },
+    {
+      "id": "e95f942c955b3513",
+      "title": "现在最想逆袭、重生的，可能是那帮干短剧的。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654714061&sn=2e85718fc5d0ff5ddabb597fc1a5ddae",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:04.975752+00:00",
+      "brief": "原创 差评君 2026-12-12 00:00 浙江 国内短剧，刚经历了动荡的一周。 就说一批短剧集体改名这个事儿，都快把大家伙儿给整不会了。 《学法律的玄学大师，很常见吗》变成了《双强搭档智破民俗疑案》，《阴湿反派他非要贴贴》现在叫《狡猾",
+      "curated": false
+    },
+    {
+      "id": "e200f7e73882eea5",
+      "title": "2027 年，当 AI 不再依赖云端，端侧智能会带来什么？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118859&sn=7a360cc51ec3d21230bc2df88d8ee45f",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-11T09:00:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:05.108375+00:00",
+      "brief": "原创 Moonshot 2026-12-11 17:00 江苏 当端侧智能足够好用，AI 就能留在设备本地，普惠每一个人。 作者｜Moonshot 编辑｜靖宇 过去几年，AI 行业的技术竞争主要发生在云端。模型参数规模不断扩大，能力从最初的",
+      "curated": true
+    },
+    {
+      "id": "a288b0ccc0a5108b",
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=2&mid=2653118858&sn=e1bf217edf17bc9ad2a3a727c332af02",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-11T06:59:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:05.108540+00:00",
+      "brief": "收购 DuckDB，AWS 想把这个原本让人在笔记本上就能搞定数据分析的高效工具，变成 Agent 查数据时最好用的引擎。",
+      "curated": false
+    },
+    {
+      "id": "e04354511b21aedf",
+      "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118858&sn=44e3eb6b0b3e5214c301631eae86e935",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-11T06:59:00+00:00",
+      "first_seen_at": "2026-12-11T23:31:05.111321+00:00",
+      "brief": "原创 汤一涛 2026-12-11 14:59 江苏 省下来的算力，会变成 AI 多一次迭代的机会。 作者｜汤一涛 编辑｜靖宇 过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Roboti",
+      "curated": false
+    }
+  ],
+  "updated_at": "2026-12-11T23:31:12.463027+00:00",
+  "push_status": "none"
+}

@@ -1,7 +1,145 @@
 {
-  "updated_at": "2026-12-11T13:06:34.741583+00:00",
+  "updated_at": "2026-12-11T23:31:12.469793+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "b1828b2213d3c6a6",
+      "date": "2026-12-12",
+      "category": "tools_and_ai",
+      "tag": "大模型升级",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "summary": "OpenAI 正式发布 GPT-6.3 Astra，在编码、视觉设计及专业工作上达到前沿水平，支持原生音视频输入，并在 Terminal-Bench 4.1 等测试中表现优异。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h"
+        },
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d"
+        },
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "ed691a478a046f12",
+      "date": "2026-12-12",
+      "category": "tools_and_ai",
+      "tag": "AI效率工具",
+      "title": "Anthropic Claude 后台 Computer Use 与 MCP 开启指南",
+      "summary": "Anthropic 演示并详解了 Claude 的后台 computer use 能力，配合内置 MCP 服务器可在 macOS 后台静默操作桌面应用，不干扰前台工作。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "eae9213f4f88b414",
+      "date": "2026-12-12",
+      "category": "tactile_research",
+      "tag": "具身智能与操作",
+      "title": "MiDiVLA: 基于互联网视频的多尺度解耦潜空间动作预训练",
+      "summary": "针对通用机器人操作中受限于昂贵遥操作轨迹数据的问题，MiDiVLA 提出从海量无标签互联网视频中提取多尺度解耦潜空间动作进行模型预训练。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.16918v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "bc4bce28b01b36a6",
+      "date": "2026-12-12",
+      "category": "tactile_research",
+      "tag": "灵巧手与动作生成",
+      "title": "Generative Action Synthesis: 从运动学示范推断机器人动作",
+      "summary": "研究利用动捕手套或 DexUMI 风格的外骨骼进行轻量化运动学示范，并生成对应的机器人关节指令，解决传统遥操作数据采集慢的痛点。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.17334v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "90d38a9c24e6e833",
+      "date": "2026-12-12",
+      "category": "tactile_research",
+      "tag": "触觉手设计",
+      "title": "支持式灵巧手设计：单侧托盘支撑与双指精细操作",
+      "summary": "探讨机器人灵巧手构型设计中执行器布局问题，提出“支持式灵巧手”概念——手掌一部分用于稳固持握，另一部分用于精细操作。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.16065v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "0e6525780b25591f",
+      "date": "2026-12-12",
+      "category": "tech_news",
+      "tag": "行业风向",
+      "title": "端侧智能发展趋势与 TRACE Act 政策动态引发讨论",
+      "summary": "行业热议端侧 AI 带来的低功耗变革，同时安全研究者和开源社区围绕 TRACE Act 提案对开源模型及微调生态的影响展开了辩论。",
+      "sources": [
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        },
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118859&sn=7a360cc51ec3d21230bc2df88d8ee45f"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "4a9540cfd12c4882",
       "date": "2026-12-11",
