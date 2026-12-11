@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T12:09:12.314426+00:00",
+  "daily_pushed": true,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "微软发布高性价比编码模型，开源AI权重监管法案引发热议",
+  "editor_note": "今日重点关注微软 MAI Code 2.1 带来的低成本高效编码方案，以及美国关于开源AI模型权重限制和KYC审查的政策动态。已过滤营销号卖课、水贴及纯宏观大盘播报等噪音。",
+  "source_status": {
+    "total_checked": 6,
+    "total_ok": 6,
+    "failed_names": [],
+    "competition_checked_ok": [
+      "全国大学生数学建模竞赛官网"
+    ],
+    "competition_failed": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 12,
+        "new": 12
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 6,
+        "new": 6
+      },
+      {
+        "id": "36kr_feed",
+        "name": "36氪实时快讯",
+        "category": "tech_news",
+        "ok": true,
+        "fetched": 15,
+        "new": 11
+      },
+      {
+        "id": "hn_ai_tools",
+        "name": "Hacker News 高赞 AI 与工具",
+        "category": "tools_and_ai",
+        "ok": true,
+        "fetched": 12,
+        "new": 12
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈前沿",
+        "category": "tactile_research",
+        "ok": true,
+        "fetched": 4,
+        "new": 0
+      },
+      {
+        "id": "cumcm_official",
+        "name": "全国大学生数学建模竞赛官网",
+        "category": "competitions_and_baoyan",
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 41,
+    "ai_filtered_noise": 12,
+    "merged_duplicates": 2,
+    "final_curated": 5,
+    "prompt_tokens": 9160,
+    "completion_tokens": 1084
+  },
+  "top_picks": [
+    {
+      "title": "微软 MAI Code 2.1 高性价比编码代理",
+      "tag": "效率工具",
+      "what": "微软推出 MAI Code 2.1，在编码基准上持平高端GPT模型，但成本降至1/10。",
+      "why": "对日常需要编写科研脚本和控制代码的工科学生而言，可大幅降低AI辅助编程的API开销。",
+      "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h",
+      "source_name": "卡兹克 AIHOT 精选"
+    },
+    {
+      "title": "Google 发布全新语音转写模型 Gemini Transcribe 1",
+      "tag": "前沿模型",
+      "what": "Google 推出了基于新命名体系的 Gemini Transcribe 1 语音转写与实时转写模型。",
+      "why": "高精度的语音转文字工具有助于实验记录、访谈录音整理及语音交互原型的快速搭建。",
+      "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+      "source_name": "卡兹克 AIHOT 精选"
+    },
+    {
+      "title": "美国众议院拟推进开源AI权重限制法案",
+      "tag": "政策动态",
+      "what": "两项新众议院法案拟对开源AI模型实施KYC用户身份登记和权重发布限制。",
+      "why": "密切关乎开发者与实验室能否继续自由获取和微调开源大模型，值得技术研究者持续跟踪。",
+      "url": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk",
+      "source_name": "卡兹克 AIHOT 精选"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "title": "微软 MAI Code 2.1 编码模型发布",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：高昂的AI编程助手调用成本与复杂代码任务处理瓶颈。",
+          "核心用法/亮点：在 Artificial Analysis Coding Agent Index 得分53，以约1/10的成本达到与顶级大模型同等水平，即将通过 GitHub Copilot 开放。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/hre9tyu0grzfxjlzob4grej7h"
+          }
+        ]
+      },
+      {
+        "title": "Google Gemini Transcribe 1 语音转写模型",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：传统语音转文字准确率不足、多语言实时转写延迟高。",
+          "核心用法/亮点：采用全新命名体系，提供精准的离线与实时语音转写能力，适合多场景语音交互开发。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          }
+        ]
+      },
+      {
+        "title": "Kimi Work 接入 30+ 办公插件与技能录制",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "解决痛点：跨多个办公软件检索项目进展与整理材料繁琐耗时。",
+          "核心用法/亮点：打通飞书、钉钉、Notion等30多款工具，授权后可自动协同完成综合办公任务。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [],
+    "tech_news": [
+      {
+        "title": "美国众议院拟对开源权重 AI 施加限制",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：两党法案拟要求开源模型平台实施KYC身份审查，并在特定机构认定后限制美国境内模型权重发布。",
+          "行业影响：若法案通过，将对全球开源AI社区及学术研究产生深远合规影响。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/wtc7ble487brz2wi1x42w5qkk"
+          },
+          {
+            "name": "Hacker News 高赞 AI 与工具",
+            "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+          }
+        ]
+      },
+      {
+        "title": "英国法院裁定 Stable Diffusion 模型权重不侵权",
+        "tag": "精选动态",
+        "importance": 3,
+        "summary": "",
+        "highlights": [
+          "核心事实：英国上诉法院驳回 Getty Images 上诉，认定导入英国的模型权重本身不属于侵权副本。",
+          "行业影响：为AI模型权重的跨国流通与版权合规提供了重要的司法判例参考。"
+        ],
+        "sources": [
+          {
+            "name": "卡兹克 AIHOT 精选",
+            "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72"
+          }
+        ]
+      }
+    ]
+  }
+}
