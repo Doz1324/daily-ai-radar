@@ -4,7 +4,7 @@
 1. 标准 RSS / Atom (卡兹克 AIHOT 精选、差评 RSS、公众号 RSS 等)
 2. 全国数模官网公告专用采集器 (mcm_notice：直接读官方公告列表并点进内页核对发布时间、正文与附件)
 3. arXiv 学术论文接口 (针对【触觉传感与触觉反馈】课题组方向免登录直连)
-4. Hacker News Algolia 高赞接口 (全球高信噪比 AI 工具与工程实践)
+4. Hacker News Algolia 首页与关键词接口、Hugging Face 每日论文
 5. Jina Reader 网页提取 (自动剔除图片/静态资源，防误抓无关链接)
 6. X / Twitter 精选博主白名单接口
 """
@@ -16,7 +16,7 @@ import html
 import os
 import re
 import xml.etree.ElementTree as ET
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import quote_plus, urljoin, urlparse
@@ -65,6 +65,20 @@ class RawItem:
     category: str
     published_at: str
     summary: str
+    sources: list[str] = field(default_factory=list)
+    first_seen_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+    def __post_init__(self) -> None:
+        self.sources = list(dict.fromkeys([self.source_name, *self.sources]))
+
+    def feed_entry(self) -> dict:
+        return {
+            "id": self.id, "title": self.title, "url": self.url,
+            "sources": self.sources.copy(), "source_name": self.source_name,
+            "category": self.category, "published_at": self.published_at,
+            "first_seen_at": self.first_seen_at,
+            "brief": strip_html(self.summary or self.title, 120)[:120], "curated": False,
+        }
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -215,7 +229,7 @@ def collect_rss(
                 source_id=src["id"],
                 source_name=src["name"],
                 category=src["category"],
-                published_at=(pub_dt or datetime.now(timezone.utc)).isoformat(),
+                published_at=pub_dt.isoformat() if pub_dt else "",
                 summary=summary,
             )
         )
@@ -235,7 +249,7 @@ def collect_mcm_notice(
     """
     全国大学生数学建模竞赛官网专用采集器：
     1. 直接解析官网首页真实的公告节点链接 (/html_cn/node/*.html)，绝不混入图片或导航栏；
-    2. 若页面未解析出任何公告链接，主动抛错触发「今日未能核对」提醒，绝不假报“无新通知”；
+    2. 列表结构无法识别时，记录该信源解析失败；
     3. 对未读公告点进详情页，核对真实发布时间（精确到分钟）、正文适用对象、截止日期与附件名。
     """
     base_url = src.get("url", "https://www.mcm.edu.cn/").strip()
@@ -310,7 +324,7 @@ def collect_mcm_notice(
                 source_id=src["id"],
                 source_name=src["name"],
                 category=src["category"],
-                published_at=(pub_dt or datetime.now(timezone.utc)).isoformat(),
+                published_at=pub_dt.isoformat() if pub_dt else "",
                 summary=summary,
             )
         )
@@ -333,7 +347,7 @@ def collect_arxiv(
 
     limit = int(src.get("max_items", min(max_items, 10)))
     api_url = (
-        "http://export.arxiv.org/api/query?"
+        "https://export.arxiv.org/api/query?"
         f"search_query={quote_plus(query)}&sortBy=submittedDate&sortOrder=descending&max_results={limit * 2}"
     )
     arxiv_headers = {
@@ -341,7 +355,7 @@ def collect_arxiv(
     }
     resp = requests.get(api_url, headers=arxiv_headers, timeout=25)
     if resp.status_code == 403:
-        kw_re = re.compile(r"(tactile|haptic|visuotactile|skin|touch|force|dexterous|grasp)", re.I)
+        kw_re = re.compile(r"(tactile|haptic|skin|touch|force|dexterous|grasp|piezoresistive|soft actuator|teleoperation)", re.I)
         rss_items, _ = collect_rss(
             {**src, "url": "https://rss.arxiv.org/rss/cs.RO"},
             hours=max(hours, 96),
@@ -385,7 +399,7 @@ def collect_arxiv(
                 source_id=src["id"],
                 source_name=src["name"],
                 category=src["category"],
-                published_at=(pub_dt or datetime.now(timezone.utc)).isoformat(),
+                published_at=pub_dt.isoformat() if pub_dt else "",
                 summary=summary,
             )
         )
@@ -395,30 +409,56 @@ def collect_arxiv(
     return items, 0
 
 
+def collect_hf_papers(
+    src: dict, hours: int, max_items: int, max_chars: int,
+) -> tuple[list[RawItem], int]:
+    resp = requests.get(src["url"], headers={"User-Agent": USER_AGENT}, timeout=25)
+    resp.raise_for_status()
+    cutoff = _effective_cutoff(resp, hours)
+    items = []
+    for entry in resp.json():
+        paper = entry.get("paper") or {}
+        paper_id = paper.get("id")
+        title = strip_html(paper.get("title", ""), 200)
+        if not paper_id or not title:
+            continue
+        published = parse_flexible_date(entry.get("publishedAt") or paper.get("publishedAt", ""))
+        if published and published < cutoff:
+            continue
+        url = f"https://huggingface.co/papers/{paper_id}"
+        items.append(RawItem(
+            id=make_item_id(url), title=title, url=url, source_id=src["id"],
+            source_name=src["name"], category=src["category"],
+            published_at=published.isoformat() if published else "",
+            summary=strip_html(paper.get("summary", ""), max_chars),
+        ))
+        if len(items) >= max_items:
+            break
+    return items, 0
+
+
 def collect_hn_api(
     src: dict,
     hours: int,
     max_items: int,
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
-    """通过 Hacker News Algolia 官方接口抓取高赞 AI 工具与技术热帖。"""
-    query = src.get("query", "AI")
+    """首页榜单按积分筛选，关键词订阅沿用时间窗口。"""
     min_points = int(src.get("min_points", 60))
-
-    probe = requests.get(
-        "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=1",
-        headers={"User-Agent": USER_AGENT},
-        timeout=10,
-    )
-    probe.raise_for_status()
-    cutoff_ts = int(_effective_cutoff(probe, hours).timestamp())
-
-    url = (
-        "https://hn.algolia.com/api/v1/search_by_date?"
-        f"query={quote_plus(query)}&tags=story"
-        f"&numericFilters=created_at_i>{cutoff_ts},points>{min_points}"
-        f"&hitsPerPage={max_items}"
-    )
+    if src.get("mode") == "front_page":
+        url = f"https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage={max_items}"
+    else:
+        probe = requests.get(
+            "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=1",
+            headers={"User-Agent": USER_AGENT}, timeout=10,
+        )
+        probe.raise_for_status()
+        cutoff_ts = int(_effective_cutoff(probe, hours).timestamp())
+        url = (
+            "https://hn.algolia.com/api/v1/search_by_date?"
+            f"query={quote_plus(src.get('query', 'AI'))}&tags=story"
+            f"&numericFilters=created_at_i>{cutoff_ts},points>={min_points}&hitsPerPage={max_items}"
+        )
     resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=15)
     resp.raise_for_status()
     hits = resp.json().get("hits", [])
@@ -431,7 +471,9 @@ def collect_hn_api(
         target_url = normalize_url(hit.get("url") or hn_link)
         if is_static_asset_url(target_url):
             continue
-        points = hit.get("points", 0)
+        points = hit.get("points") or 0
+        if points < min_points or not title:
+            continue
         num_comments = hit.get("num_comments", 0)
         story_text = strip_html(hit.get("story_text") or "", max_chars=max_chars - 120)
 
@@ -447,7 +489,7 @@ def collect_hn_api(
                 source_id=src["id"],
                 source_name=src["name"],
                 category=src["category"],
-                published_at=hit.get("created_at") or datetime.now(timezone.utc).isoformat(),
+                published_at=hit.get("created_at") or "",
                 summary=summary,
             )
         )
@@ -464,83 +506,63 @@ def collect_jina_web(
     if not page_url:
         return [], 0
 
-    markdown_text = ""
-    try:
-        jina_url = f"https://r.jina.ai/{page_url}"
-        resp = requests.get(
-            jina_url,
-            headers={"User-Agent": USER_AGENT, "X-Return-Format": "markdown"},
-            timeout=25,
-        )
-        if resp.ok and len(resp.text) > 100:
-            markdown_text = resp.text
-    except Exception:
-        markdown_text = ""
+    pattern = re.compile(src["url_pattern"]) if src.get("url_pattern") else None
+    best_titles: dict[str, str] = {}
+    ads = 0
 
-    extracted_links: list[tuple[str, str, str]] = []
-    if markdown_text:
-        # 负向先行断言 (?<!\!) 排除 Markdown 图片语法 ![alt](img_url)
-        for match in re.finditer(
-            r"(?<!\!)\[([^\[\]\n]{8,140})\]\((https?://[^\s\)]+)\)", markdown_text
-        ):
-            title = re.sub(r"\s+", " ", match.group(1)).strip()
-            link = normalize_url(match.group(2))
-            if is_static_asset_url(link) or title.lower().startswith("image "):
-                continue
-            start = max(0, match.start() - 40)
-            end = min(len(markdown_text), match.end() + 200)
-            ctx = re.sub(r"\s+", " ", markdown_text[start:end]).strip()
-            extracted_links.append((title, link, ctx[:max_chars]))
-    else:
+    def keep_link(href: str, label: str) -> None:
+        nonlocal ads
+        link = normalize_url(urljoin(page_url, html.unescape(href)))
+        if not link.startswith(("https://", "http://")) or is_static_asset_url(link):
+            return
+        if pattern and not pattern.match(link):
+            return
+        if urlparse(link).path in {"", "/"} and urlparse(link).netloc == urlparse(page_url).netloc:
+            return
+        title = re.sub(r"\s+", " ", label).strip(" #*\t\n")
+        if not title or (not pattern and len(title) < 8) or title.lower().startswith("image "):
+            return
+        if title in {"登录", "注册", "关于我们", "隐私政策", "联系我们", "首页", "备案"}:
+            return
+        if is_obvious_ad(title):
+            ads += 1
+            return
+        if len(title) > len(best_titles.get(link, "")):
+            best_titles[link] = title
+
+    try:
+        reader = requests.get(
+            f"https://r.jina.ai/{page_url}",
+            headers={"User-Agent": USER_AGENT, "X-Return-Format": "markdown"}, timeout=25,
+        )
+        reader.raise_for_status()
+        # 移除缩略图后，再取外层文章链接中的标题；纯图片链接没有标题。
+        markdown = re.sub(r"!\[[^\]]*\]\([^\s)]+\)", "", reader.text)
+        for match in re.finditer(r'\[((?:[^\[\]]|\[[^\[\]]*\])+)\]\(([^\s)]+)(?:\s+"[^"]*")?\)', markdown):
+            keep_link(match[2], match[1])
+    except requests.RequestException:
+        pass
+
+    if not best_titles:
         resp = requests.get(page_url, headers={"User-Agent": USER_AGENT}, timeout=20)
         resp.raise_for_status()
         resp.encoding = resp.apparent_encoding or "utf-8"
         for match in re.finditer(
-            r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',
-            resp.text,
-            flags=re.IGNORECASE | re.DOTALL,
+            r"""<a\b[^>]*?\bhref=["']([^"']+)["'][^>]*>(.*?)</a>""",
+            resp.text, flags=re.I | re.S,
         ):
-            href = normalize_url(urljoin(page_url, match.group(1).strip()))
-            title = strip_html(match.group(2), max_chars=140)
-            if len(title) >= 8 and href.startswith("http") and not is_static_asset_url(href):
-                extracted_links.append((title, href, title))
+            keep_link(match[1], strip_html(match[2], max_chars))
 
-    seen_local: set[str] = set()
-    items: list[RawItem] = []
-    pre_filtered = 0
-    ignore_words = {"登录", "注册", "关于我们", "隐私政策", "联系我们", "首页", "ICP备", "备案"}
-
-    for title, link, ctx in extracted_links:
-        if any(w in title for w in ignore_words):
-            continue
-        if is_obvious_ad(title):
-            pre_filtered += 1
-            continue
-        parsed = urlparse(link)
-        if parsed.path in {"", "/"} and parsed.netloc == urlparse(page_url).netloc:
-            continue
-
-        iid = make_item_id(link, title)
-        if iid in seen_local:
-            continue
-        seen_local.add(iid)
-
-        items.append(
-            RawItem(
-                id=iid,
-                title=title,
-                url=link,
-                source_id=src["id"],
-                source_name=src["name"],
-                category=src["category"],
-                published_at=datetime.now(timezone.utc).isoformat(),
-                summary=ctx,
-            )
-        )
+    items = []
+    for url, label in best_titles.items():
+        items.append(RawItem(
+            id=make_item_id(url), title=label[:200], url=url, source_id=src["id"],
+            source_name=src["name"], category=src["category"], published_at="",
+            summary=label[:max_chars],
+        ))
         if len(items) >= max_items:
             break
-
-    return items, pre_filtered
+    return items, ads
 
 
 def collect_twitter_api(
@@ -604,10 +626,11 @@ def fetch_all_sources(
     state_is_seen_fn,
     watch_only: bool = False,
     override_hours: int | None = None,
+    *, today_sources: dict[str, list[str]] | None = None,
 ) -> tuple[list[RawItem], dict]:
     """
     遍历启用的信源抓取未读内容，并输出精确的信源健康核对状态 (source_status)，
-    确保竞赛官网等关键源若抓取失败时，明确告知用户“今日未能核对”，绝不误报“无新通知”。
+    按规范化链接合并来源，独立记录每路抓取结果。
     """
     site_cfg = config.get("site", {})
     llm_cfg = config.get("llm", {})
@@ -619,10 +642,11 @@ def fetch_all_sources(
     )
     cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
     default_max_items = int(site_cfg.get("max_items_per_source", 15))
-    max_chars = int(llm_cfg.get("max_input_chars_per_item", 700))
+    max_chars = int(llm_cfg.get("max_input_chars_per_item", 350))
+    today_sources = today_sources or {}
 
-    collected: list[RawItem] = []
-    seen_in_batch: set[str] = set()
+    collected: dict[str, RawItem] = {}
+    notices: dict[tuple[str, str], dict] = {}
     source_details: list[dict] = []
 
     stats = {
@@ -631,6 +655,7 @@ def fetch_all_sources(
         "sources_failed": [],
         "raw_fetched": 0,
         "skipped_seen": 0,
+        "merged_duplicates": 0,
         "pre_filtered_ads": 0,
     }
 
@@ -653,6 +678,8 @@ def fetch_all_sources(
                 batch, ads = collect_arxiv(src, hours, max_items, max_chars)
             elif stype == "hn_api":
                 batch, ads = collect_hn_api(src, hours, max_items, max_chars)
+            elif stype == "hf_papers":
+                batch, ads = collect_hf_papers(src, hours, max_items, max_chars)
             elif stype == "jina_web":
                 batch, ads = collect_jina_web(src, max_items, max_chars)
             elif stype == "twitter_api":
@@ -663,22 +690,41 @@ def fetch_all_sources(
 
             stats["sources_succeeded"] += 1
             stats["pre_filtered_ads"] += ads
-            stats["raw_fetched"] += len(batch)
+            stats["raw_fetched"] += len(batch) + ads
 
             new_from_src = 0
             for item in batch:
-                if item.id in seen_in_batch or state_is_seen_fn(item.id):
+                if not item.title or not item.url:
+                    continue
+                if is_obvious_ad(item.title):
+                    stats["pre_filtered_ads"] += 1
+                    continue
+                archived_today = item.id in today_sources
+                if not archived_today and state_is_seen_fn(item.id):
                     stats["skipped_seen"] += 1
                     continue
-                seen_in_batch.add(item.id)
-                collected.append(item)
-                new_from_src += 1
+                if src.get("official_notice") and src["name"] not in today_sources.get(item.id, []):
+                    notices[(src["id"], item.id)] = {
+                        "source": src["name"], "title": item.title,
+                        "published_at": item.published_at, "url": item.url,
+                    }
+                if item.id in collected:
+                    primary = collected[item.id]
+                    primary.sources = list(dict.fromkeys(primary.sources + item.sources))
+                    if not primary.published_at:
+                        primary.published_at = item.published_at
+                    stats["merged_duplicates"] += 1
+                    continue
+                collected[item.id] = item
+                if not archived_today:
+                    new_from_src += 1
 
             source_details.append(
                 {
                     "id": src["id"],
                     "name": src["name"],
                     "category": src["category"],
+                    "official_notice": bool(src.get("official_notice")),
                     "ok": True,
                     "fetched": len(batch),
                     "new": new_from_src,
@@ -694,6 +740,7 @@ def fetch_all_sources(
                     "id": src.get("id", ""),
                     "name": src.get("name", ""),
                     "category": src.get("category", ""),
+                    "official_notice": bool(src.get("official_notice")),
                     "ok": False,
                     "fetched": 0,
                     "new": 0,
@@ -701,16 +748,18 @@ def fetch_all_sources(
                 }
             )
 
-    comp_sources = [s for s in source_details if s["category"] == "competitions_and_baoyan"]
+    comp_sources = [s for s in source_details if s["official_notice"]]
     comp_ok_names = [s["name"] for s in comp_sources if s["ok"]]
     comp_fail_names = [s["name"] for s in comp_sources if not s["ok"]]
 
     stats["source_status"] = {
+        "check_mode": "watch" if watch_only else "daily",
         "total_checked": stats["sources_checked"],
         "total_ok": stats["sources_succeeded"],
         "failed_names": [s["name"] for s in source_details if not s["ok"]],
         "competition_checked_ok": comp_ok_names,
         "competition_failed": comp_fail_names,
+        "official_notices_found": list(notices.values()),
         "details": source_details,
     }
-    return collected, stats
+    return list(collected.values()), stats

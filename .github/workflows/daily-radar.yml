@@ -1,31 +1,21 @@
 name: Daily AI Radar
 
 on:
-  # 代码推送到 main 时仅重新发布静态网页（数据自动从独立 radar-data 分支叠加）
-  push:
-    branches:
-      - main
-
-  # 双保险错峰定时（避开整点/整刻拥堵，防单次排队丢单）：
-  # 首轮 UTC 23:23 = 北京时间 07:23；备用轮 UTC 00:17 = 北京时间 08:17（若首轮已成功推过微信会自动0.1秒幂等退出）
   schedule:
     - cron: "21 23 * * *"
     - cron: "17 0 * * *"
-
   workflow_dispatch:
     inputs:
       mode:
-        description: "运行模式 (daily=每日早报, watch=重点竞赛巡检, demo=演示数据)"
-        required: true
-        default: "daily"
+        description: 日报或竞赛巡检
         type: choice
-        options:
-          - daily
-          - watch
-          - demo
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+        options: [daily, watch]
+        required: true
+        default: daily
+      scheduled:
+        description: 按定时日报的推送状态跳过重复采集
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,92 +23,117 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "daily-ai-radar"
+  group: daily-ai-radar
   cancel-in-progress: false
 
 jobs:
-  collect-and-publish:
+  publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+      SCHEDULED: ${{ github.event_name == 'schedule' || inputs.scheduled }}
     steps:
-      - name: Checkout main branch
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
-      - name: Restore persisted state from radar-data branch
+      - name: 恢复 radar-data
         run: |
-          if git ls-remote --exit-code --heads origin radar-data >/dev/null 2>&1; then
-            git fetch origin radar-data:radar-data
-            git checkout radar-data -- web/data/
-            git reset HEAD web/data/
-            echo "Restored web/data from radar-data branch."
+          target="$RUNNER_TEMP/radar-state"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git show-ref --verify --quiet refs/remotes/origin/radar-data; then
+            git worktree add --detach "$target" refs/remotes/origin/radar-data
+            rsync -a --checksum --delete "$target/web/data/" web/data/
           else
-            echo "radar-data branch not initialized yet; using seed data from main."
+            git worktree add --orphan -b radar-data "$target"
+            echo "首次运行，使用 main 中的归档种子。"
           fi
+          echo "RADAR_DATA_WORKTREE=$target" >> "$GITHUB_ENV"
 
-      - name: Set up Python 3.12
-        if: github.event_name != 'push'
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-          cache: "pip"
+          cache: pip
 
-      - name: Install lightweight dependencies
-        if: github.event_name != 'push'
-        run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt
+      - name: 离线回归守卫
+        run: python3 -m unittest discover -s tests -v
 
-      - name: Run AI Radar pipeline
-        if: github.event_name != 'push'
+      - name: 采集与两阶段归档
+        id: collect
         env:
+          MODE: ${{ inputs.mode || 'daily' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ secrets.DEEPSEEK_MODEL }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
-          WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
-          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL }}
           TWITTER_API_IO_KEY: ${{ secrets.TWITTER_API_IO_KEY }}
         run: |
-          MODE="daily"
-          EXTRA_FLAGS=""
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ inputs.mode }}"
-          elif [ "${{ github.event_name }}" = "schedule" ]; then
-            EXTRA_FLAGS="--scheduled"
-          fi
-          python src/main.py --mode "$MODE" $EXTRA_FLAGS
+          flags=()
+          if [[ "$SCHEDULED" == true ]]; then flags+=(--scheduled); fi
+          python src/main.py --mode "$MODE" --no-notify "${flags[@]}"
 
-      - name: Upload static site artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: "./web"
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
-
-      - name: Persist updated web/data to radar-data branch (keep main HEAD untouched)
-        if: github.event_name != 'push'
+      - name: 持久化归档与已读记录
+        if: steps.collect.outputs.archive_written == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          DATA_TMP=$(mktemp -d)
-          cp -R web/data/. "$DATA_TMP/"
-          if git show-ref --verify --quiet refs/heads/radar-data; then
-            git checkout -f radar-data
-          else
-            git checkout --orphan radar-data
-            git rm -rf . >/dev/null 2>&1 || true
-          fi
-          mkdir -p web/data
-          rm -rf web/data/*
-          cp -R "$DATA_TMP/." web/data/
-          git add web/data/
-          if git diff --cached --quiet; then
-            echo "No data changes to persist on radar-data."
-          else
-            git commit -m "chore(data): update radar state $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push origin radar-data
-          fi
+          bash .github/scripts/persist-data.sh
+          mkdir -p "$RUNNER_TEMP/pages"
+          rsync -a --exclude='/preview_data/' web/ "$RUNNER_TEMP/pages/"
+
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.collect.outputs.archive_written == 'true'
+        with:
+          path: ${{ runner.temp }}/pages
+
+      - uses: actions/deploy-pages@v5
+        id: deployment
+        if: steps.collect.outputs.archive_written == 'true'
+
+      - name: 验证线上当日归档
+        id: verify
+        if: steps.collect.outputs.archive_written == 'true'
+        env:
+          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL || steps.deployment.outputs.page_url }}
+          DAY: ${{ steps.collect.outputs.archive_date }}
+        run: |
+          url="${SITE_BASE_URL%/}/data/archive/$DAY.json"
+          for attempt in {1..12}; do
+            echo "[$attempt/12] 核对 $DAY 的线上归档"
+            if code=$(curl --silent --show-error --location --compressed --max-time 8 --connect-timeout 4 \
+                -o "$RUNNER_TEMP/online.json" -w '%{http_code}' \
+                "$url?run=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$attempt"); then
+              if [[ "$code" == 200 ]] && cmp -s "$RUNNER_TEMP/online.json" "web/data/archive/$DAY.json"; then
+                echo "HTTP 200，线上归档与本轮发布一致。"
+                exit 0
+              fi
+              echo "HTTP $code，尚未读到本轮归档。"
+            fi
+            if [[ "$attempt" != 12 ]]; then sleep 5; fi
+          done
+          echo "::error::线上归档核验超时，微信发送未启动。"
+          exit 1
+
+      - name: 发送本轮微信通知
+        id: notify
+        if: steps.verify.outcome == 'success' && steps.collect.outputs.notification != 'none'
+        env:
+          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL || steps.deployment.outputs.page_url }}
+          RADAR_ARCHIVE_DATE: ${{ steps.collect.outputs.archive_date }}
+          RADAR_WATCH_IDS: ${{ steps.collect.outputs.notification == 'watch' && steps.collect.outputs.watch_ids || '' }}
+          WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
+          WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
+        run: |
+          flags=()
+          if [[ "$SCHEDULED" == true ]]; then flags+=(--scheduled); fi
+          python src/main.py --mode notify-only "${flags[@]}"
+
+      - name: 持久化微信回执
+        if: "!cancelled() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure')"
+        run: bash .github/scripts/persist-data.sh

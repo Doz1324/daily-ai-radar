@@ -1,29 +1,20 @@
-"""
-AI 主编大脑模块 (Processor)
-支持双引擎自动降级策略（优先免费 Gemini，自动兜底 DeepSeek）：
-1. 仅返回本次实际送入模型精读的候选 ID 列表 (processed_ids)，未排进批次的溢出文章绝不误标已读
-2. 严禁编造“省下X小时”等不可测数字，附带真实信源核对状态 (source_status)
-3. 同时产出【微信端 Top 3 一句话速览 (top_picks)】与【网页端四大板块深度卡片 (sections)】
-"""
+"""板块内轮询组批，依次尝试 Gemini 与 DeepSeek，生成精读或降级日报。"""
 
 from __future__ import annotations
 
 import json
 import os
 import re
+from collections import deque
 from datetime import datetime
+from itertools import islice
 from typing import Any
 
 import requests
 
 from collectors import RawItem
 
-SECTION_KEYS = [
-    "competitions_and_baoyan",
-    "tools_and_ai",
-    "tactile_research",
-    "tech_news",
-]
+from state import SECTION_KEYS, make_item_id, merge_feed
 
 
 def _extract_json_object(raw_text: str) -> dict[str, Any]:
@@ -41,35 +32,26 @@ def _extract_json_object(raw_text: str) -> dict[str, Any]:
         raise
 
 
+def _round_robin(groups):
+    active = deque(iter(group) for group in groups)
+    while active:
+        group = active.popleft()
+        item = next(group, None)
+        if item is not None:
+            yield item
+            active.append(group)
+
+
 def _select_balanced_batch(items: list[RawItem], max_total: int = 60) -> list[RawItem]:
-    """按四大板块均衡采样，确保触觉传感与竞赛条目绝不被泛科技新闻挤掉；未选中的留待下次处理。"""
-    if len(items) <= max_total:
-        return items
-
-    buckets: dict[str, list[RawItem]] = {k: [] for k in SECTION_KEYS}
-    others: list[RawItem] = []
-    for it in items:
-        if it.category in buckets:
-            buckets[it.category].append(it)
-        else:
-            others.append(it)
-
-    selected: list[RawItem] = []
-    priority_quotas = {
-        "competitions_and_baoyan": 12,
-        "tactile_research": 12,
-        "tools_and_ai": 20,
-        "tech_news": 16,
-    }
-    leftovers: list[RawItem] = []
-    for key in SECTION_KEYS:
-        quota = priority_quotas[key]
-        selected.extend(buckets[key][:quota])
-        leftovers.extend(buckets[key][quota:])
-
-    leftovers.extend(others)
-    remaining_slots = max(0, max_total - len(selected))
-    selected.extend(leftovers[:remaining_slots])
+    quotas = {"competitions_and_baoyan": 12, "tools_and_ai": 20, "tactile_research": 12, "tech_news": 16}
+    buckets = {category: {} for category in quotas}
+    for item in items:
+        sources = buckets.setdefault(item.category, {})
+        sources.setdefault(item.source_id, []).append(item)
+    streams = {category: _round_robin(sources.values()) for category, sources in buckets.items()}
+    reserved = [islice(streams[category], quota) for category, quota in quotas.items()]
+    selected = list(islice(_round_robin(reserved), max_total))
+    selected.extend(islice(_round_robin(streams.values()), max_total - len(selected)))
     return selected
 
 
@@ -85,7 +67,7 @@ def _call_gemini(
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {
             "temperature": temperature,
-            "maxOutputTokens": 8192,
+            "maxOutputTokens": 4096,
             "responseMimeType": "application/json",
         },
     }
@@ -226,11 +208,6 @@ def curate_with_llm(
     )
     temperature = float(llm_cfg.get("temperature", 0.2))
 
-    if not gemini_key and not deepseek_key:
-        raise RuntimeError(
-            "未检测到 GEMINI_API_KEY 或 DEEPSEEK_API_KEY！请在 .env 或 GitHub Secrets 中配置。"
-        )
-
     batch = _select_balanced_batch(items, max_total=60)
     processed_ids = [it.id for it in batch]
     if not batch:
@@ -242,12 +219,13 @@ def curate_with_llm(
 
     indexed_lines: list[str] = []
     id_map: dict[int, RawItem] = {}
+    max_chars = min(350, int(llm_cfg.get("max_input_chars_per_item", 350)))
     for idx, item in enumerate(batch, start=1):
         id_map[idx] = item
         indexed_lines.append(
             f"[#{idx}] 来源:{item.source_name} | 预设分类:{item.category}\n"
             f"标题: {item.title}\n"
-            f"内容摘要: {item.summary}\n"
+            f"内容摘要: {item.summary[:max_chars]}\n"
         )
 
     mode_instruction = (
@@ -277,6 +255,7 @@ def curate_with_llm(
    - `competitions_and_baoyan`：写明「发布日期与适用对象」「截止时间或核心建议」
    - `tech_news`：写明「核心事实」「行业影响」
 
+每张精读卡片包含 title、tag、importance（1~5）、summary、highlights（字符串数组）、ref_ids（原文编号数组）。
 请严格输出合法的 JSON 对象（不要包含任何额外解释），格式如下：
 {{
   "headline": "25字以内客观概括今日最核心的1~2个看点",
@@ -302,51 +281,54 @@ def curate_with_llm(
 
     user_prompt = (
         f"日期：{date_str}\n"
-        f"以下是今日新采集到的 {len(batch)} 条原始候选内容（共采集未读 {len(items)} 条，本次处理前 {len(batch)} 条），请完成去广告降噪、同事件合并与精读：\n\n"
+        f"以下是今日新采集到的 {len(batch)} 条原始候选内容（共采集未读 {len(items)} 条，本次轮询抽取 {len(batch)} 条），请完成去广告降噪、同事件合并与精读：\n\n"
         + "\n---\n".join(indexed_lines)
     )
 
-    parsed: dict[str, Any] | None = None
-    usage: dict[str, Any] = {}
-    used_provider = ""
-
+    engines = []
     if gemini_key:
+        engines.append(("Gemini", _call_gemini, (gemini_key, gemini_model)))
+    if deepseek_key:
+        engines.append(("DeepSeek", _call_deepseek, (deepseek_key, deepseek_base, deepseek_model)))
+
+    for name, call, args in engines:
         try:
-            print(f"[AI] 优先尝试免费 Gemini 接口 ({gemini_model})...")
-            parsed, usage, used_provider = _call_gemini(
-                gemini_key, gemini_model, system_prompt, user_prompt, temperature
-            )
-            print(f"[OK] 已使用免费 {used_provider} 完成精读！")
-        except Exception as gemini_exc:
-            print(f"[WARN] Gemini 调用未通过，准备无缝切换至 DeepSeek 兜底: {gemini_exc}")
+            parsed, usage, provider = call(*args, system_prompt, user_prompt, temperature)
+            if not isinstance(parsed.get("sections"), dict) or not any(k in parsed["sections"] for k in SECTION_KEYS):
+                raise ValueError("模型未返回精读板块")
+            report = _hydrate_report(parsed, id_map, len(items), date_str, fetch_stats, usage, provider)
+            report["curation_status"] = "ready"
+            break
+        except Exception as exc:
+            print(f"[WARN] {name} 精读失败 ({type(exc).__name__})。")
+    else:
+        report = degraded_report(build_empty_report(date_str, fetch_stats, watch_mode))
 
-    if parsed is None:
-        if not deepseek_key:
-            raise RuntimeError("Gemini 调用失败且未配置备用的 DEEPSEEK_API_KEY。")
-        print(f"[AI] 正在使用备用 DeepSeek 接口 ({deepseek_model})...")
-        parsed, usage, used_provider = _call_deepseek(
-            deepseek_key, deepseek_base, deepseek_model, system_prompt, user_prompt, temperature
-        )
-        print(f"[OK] 已使用 {used_provider} 完成精读！")
+    report["all_feed"] = merge_feed([], [it.feed_entry() for it in items], report["sections"])
+    report["stats"]["all_feed_count"] = len(report["all_feed"])
+    return report, processed_ids if engines else []
 
-    report = _hydrate_report(
-        parsed, id_map, len(batch), date_str, fetch_stats, usage, used_provider
-    )
-    return report, processed_ids
+
+def degraded_report(base: dict) -> dict:
+    note = "今日全网速览已更新，AI 精读因接口限流暂缺"
+    return dict(base, curation_status="degraded", provider="unavailable", headline=note, editor_note=note)
 
 
 def _resolve_sources(ref_ids: Any, id_map: dict[int, RawItem]) -> list[dict[str, str]]:
     sources: list[dict[str, str]] = []
-    seen_sources: set[str] = set()
+    seen_sources = set()
     if isinstance(ref_ids, list):
         for rid in ref_ids:
             try:
                 raw_item = id_map.get(int(rid))
             except Exception:
                 raw_item = None
-            if raw_item and raw_item.source_name not in seen_sources:
-                seen_sources.add(raw_item.source_name)
-                sources.append({"name": raw_item.source_name, "url": raw_item.url})
+            if raw_item:
+                for name in raw_item.sources:
+                    key = (name, raw_item.url)
+                    if key not in seen_sources:
+                        sources.append({"name": name, "url": raw_item.url})
+                        seen_sources.add(key)
     return sources
 
 
@@ -383,6 +365,7 @@ def _hydrate_report(
             ][:4]
 
             hydrated_card = {
+                "id": make_item_id(sources[0]["url"], str(card["title"])),
                 "title": str(card["title"]).strip(),
                 "tag": str(card.get("tag") or "精选动态").strip(),
                 "importance": importance,
@@ -394,55 +377,37 @@ def _hydrate_report(
             all_cards_flat.append(hydrated_card)
             total_curated += 1
 
-    # 解析微信端专属 Top 3 速览
-    hydrated_picks: list[dict] = []
-    for pick in (ai_json.get("top_picks") or []):
-        if not isinstance(pick, dict) or not pick.get("title"):
+    # 模型给出的推荐必须能追溯到入选卡片。同一卡片的多个原文只占一个名额。
+    by_url = {src["url"]: card for card in all_cards_flat for src in card["sources"]}
+    picks = {}
+    for pick in ai_json.get("top_picks") or []:
+        if not isinstance(pick, dict):
             continue
-        sources = _resolve_sources(pick.get("ref_ids", []), id_map)
-        if not sources:
-            continue
-        hydrated_picks.append(
-            {
-                "title": str(pick["title"]).strip(),
-                "tag": str(pick.get("tag") or "重点推荐").strip(),
-                "what": str(pick.get("what") or "").strip(),
-                "why": str(pick.get("why") or "").strip(),
-                "url": sources[0]["url"],
-                "source_name": sources[0]["name"],
-            }
-        )
-        if len(hydrated_picks) >= 3:
-            break
+        refs = _resolve_sources(pick.get("ref_ids"), id_map)
+        card = next((by_url[s["url"]] for s in refs if s["url"] in by_url), None)
+        if card:
+            picks.setdefault(card["id"], (card, pick))
+    for card in sorted(all_cards_flat, key=lambda c: c["importance"], reverse=True):
+        picks.setdefault(card["id"], (card, {}))
 
-    # 兜底：若模型未返回满 top_picks，按重要度自动补齐前 3 条
-    if len(hydrated_picks) < min(3, len(all_cards_flat)):
-        existing_urls = {p["url"] for p in hydrated_picks}
-        for c in sorted(all_cards_flat, key=lambda x: x.get("importance", 3), reverse=True):
-            u = c["sources"][0]["url"]
-            if u in existing_urls:
-                continue
-            first_sentence = re.split(r"[。！？]", c.get("summary", ""))[0].strip()
-            first_hl = (c.get("highlights") or ["值得进一步阅读详情"])[0]
-            hydrated_picks.append(
-                {
-                    "title": c["title"],
-                    "tag": c["tag"],
-                    "what": first_sentence or c["title"],
-                    "why": first_hl,
-                    "url": u,
-                    "source_name": c["sources"][0]["name"],
-                }
-            )
-            existing_urls.add(u)
-            if len(hydrated_picks) >= 3:
-                break
+    hydrated_picks = []
+    for card, pick in islice(picks.values(), 3):
+        source = card["sources"][0]
+        first_sentence = re.split(r"[。！？]", card["summary"])[0].strip()
+        highlights = card["highlights"]
+        hydrated_picks.append({
+            "title": str(pick.get("title") or card["title"]).strip(),
+            "tag": str(pick.get("tag") or card["tag"]).strip(),
+            "what": str(pick.get("what") or first_sentence or card["title"]).strip(),
+            "why": str(pick.get("why") or (highlights[0] if highlights else card["summary"])).strip(),
+            "url": source["url"], "source_name": source["name"],
+        })
 
     ai_filtered = int(ai_json.get("ai_filtered_noise_count", 0)) + int(
         fetch_stats.get("pre_filtered_ads", 0)
     )
-    merged_dups = int(ai_json.get("merged_duplicates_count", 0))
-    total_scanned = batch_count + int(fetch_stats.get("pre_filtered_ads", 0))
+    merged_dups = int(ai_json.get("merged_duplicates_count", 0)) + int(fetch_stats.get("merged_duplicates", 0))
+    total_scanned = int(fetch_stats.get("raw_fetched", batch_count))
 
     return {
         "date": date_str,
@@ -490,13 +455,16 @@ def build_empty_report(date_str: str, fetch_stats: dict, watch_mode: bool = Fals
         "generated_at": datetime.now().astimezone().isoformat(),
         "daily_pushed": False,
         "provider": "rule-only",
+        "curation_status": "ready",
+        "all_feed": [],
         "headline": headline,
         "editor_note": editor_note,
         "source_status": src_status,
         "stats": {
             "raw_scanned": int(fetch_stats.get("raw_fetched", 0)),
             "ai_filtered_noise": int(fetch_stats.get("pre_filtered_ads", 0)),
-            "merged_duplicates": 0,
+            "merged_duplicates": int(fetch_stats.get("merged_duplicates", 0)),
+            "all_feed_count": 0,
             "final_curated": 0,
         },
         "top_picks": [],

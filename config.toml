@@ -9,14 +9,14 @@ subtitle = "AI 工具 · 触觉传感 · 竞赛保研 · 科技动态"
 timezone = "Asia/Shanghai"
 lookback_hours = 28          # 每日早报回溯过去多少小时的新内容（留4小时缓冲防漏）
 watch_lookback_hours = 6     # 白天重点巡检模式回溯小时数
-max_items_per_source = 15    # 单个信源单次最多抓取条数（防刷屏、省 Token）
+max_items_per_source = 15    # 单个信源单次最多抓取条数（采集上限，返回的有效条目全部归档）
 
 [llm]
 # 默认优先走免费 Gemini API，额度不足时自动无缝切换至 DeepSeek (deepseek-chat)
 base_url = "https://api.deepseek.com"
 model = "deepseek-chat"
 temperature = 0.2
-max_input_chars_per_item = 700
+max_input_chars_per_item = 350
 
 [profile]
 reader_bio = """
@@ -35,19 +35,7 @@ noise_filter_rules = """
 3. 政治争吵、情绪宣泄、纯恶搞玩梗、毫无实质干货的噱头标题党、纯宏观大盘涨跌播报。
 """
 
-# ==============================================================================
-# 订阅信源列表 [[sources]]
-# type 支持:
-#   - "rss"           : 标准 RSS / Atom 链接（AIHOT 精选、差评 RSS、公众号订阅源等）
-#   - "mcm_notice"    : 全国数模官网公告专用解析（直读最新公告列表并点进内页核对时间与正文）
-#   - "arxiv"         : 免登录直连 arXiv 学术接口，精准追踪课题组论文
-#   - "hn_api"        : 免登录直连 Hacker News 官方高赞接口，捕捉全球最新好工具
-#   - "jina_web"      : 网页正文链接提取（自动剔除图片与静态资源）
-#   - "twitter_api"   : 精选 X 博主白名单（配合 TwitterAPI.io Key）
-# ==============================================================================
-
-# ----------------- 已启用主力信源（6 路免登录高信噪比源） -----------------
-
+# 工具与 AI 实操（8）
 [[sources]]
 id = "aihot_news"
 name = "卡兹克 AIHOT 精选"
@@ -55,7 +43,155 @@ type = "rss"
 url = "https://aihot.news/feed.xml"
 category = "tools_and_ai"
 enabled = true
-watch = false
+
+[[sources]]
+id = "wx_qbitai"
+name = "量子位"
+type = "rss"
+url = "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml"
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "wx_xinzhiyuan"
+name = "新智元"
+type = "rss"
+url = "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml"
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "sspai_feed"
+name = "少数派"
+type = "rss"
+url = "https://sspai.com/feed"
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "ruanyifeng_weekly"
+name = "阮一峰科技爱好者周刊"
+type = "rss"
+url = "https://www.ruanyifeng.com/blog/atom.xml"
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "hn_front_page"
+name = "Hacker News 首页高赞"
+type = "hn_api"
+mode = "front_page"
+min_points = 80
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "github_trending"
+name = "GitHub 每日热门开源"
+type = "rss"
+url = "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+category = "tools_and_ai"
+enabled = true
+
+[[sources]]
+id = "product_hunt"
+name = "Product Hunt 今日新品"
+type = "rss"
+url = "https://www.producthunt.com/feed"
+category = "tools_and_ai"
+enabled = true
+
+# 触觉传感与机器人前沿（5）
+[[sources]]
+id = "arxiv_tactile"
+name = "arXiv 触觉传感与反馈"
+type = "arxiv"
+query = 'all:"tactile sensor" OR all:"tactile sensing" OR all:"visuotactile" OR all:"haptic feedback" OR all:"electronic skin" OR all:"piezoresistive" OR all:"tactile array" OR all:"flexible tactile" OR all:"soft actuator" OR all:"teleoperation"'
+category = "tactile_research"
+max_items = 8
+enabled = true
+
+[[sources]]
+id = "nature_sensors"
+name = "Nature 传感器与生物传感"
+type = "rss"
+url = "https://www.nature.com/subjects/sensors-and-biosensors.rss"
+category = "tactile_research"
+enabled = true
+
+[[sources]]
+id = "ieee_robotics"
+name = "IEEE Spectrum 机器人前沿"
+type = "rss"
+url = "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+category = "tactile_research"
+enabled = true
+
+[[sources]]
+id = "hf_daily_papers"
+name = "Hugging Face 每日热门论文"
+type = "hf_papers"
+url = "https://huggingface.co/api/daily_papers"
+category = "tactile_research"
+enabled = true
+
+[[sources]]
+id = "wx_jiqizhixin"
+name = "机器之心"
+type = "rss"
+url = "https://wechat2rss.xlab.app/feed/51e92aad2728acdd1fda7314be32b16639353001.xml"
+category = "tactile_research"
+enabled = true
+
+# 学科竞赛与科研学习（3），参与白天巡检。
+[[sources]]
+id = "caairobot_official"
+name = "中国机器人及人工智能大赛"
+type = "jina_web"
+url = "https://www.caairobot.com/"
+url_pattern = '^https://www\.caairobot\.com/post/'
+category = "competitions_and_baoyan"
+enabled = true
+watch = true
+
+[[sources]]
+id = "tianchi_ai"
+name = "阿里云天池 AI 竞赛"
+type = "jina_web"
+url = "https://tianchi.aliyun.com/competition/gameList/activeList"
+url_pattern = '^https://tianchi\.aliyun\.com/competition/entrance/\d+'
+category = "competitions_and_baoyan"
+enabled = true
+watch = true
+
+[[sources]]
+id = "wx_datawhale"
+name = "Datawhale 开源学习与 AI 竞赛"
+type = "rss"
+url = "https://wechat2rss.xlab.app/feed/4d620d988cb21cfeefd2263207221f0dc70df9ff.xml"
+category = "competitions_and_baoyan"
+enabled = true
+watch = true
+official_notice = false
+
+# 科技数码与商业大事（5）
+[[sources]]
+id = "36kr_morning_brief"
+name = "36氪·8点1氪早报"
+type = "jina_web"
+url = "https://36kr.com/motif/327686782977"
+url_pattern = '^https://36kr\.com/p/\d+'
+category = "tech_news"
+enabled = true
+
+[[sources]]
+id = "36kr_hot_list"
+name = "36氪 24小时热榜"
+type = "jina_web"
+url = "https://36kr.com/hot-list/catalog"
+url_pattern = '^https://36kr\.com/p/\d+'
+category = "tech_news"
+enabled = true
 
 [[sources]]
 id = "wx_chaping"
@@ -64,49 +200,25 @@ type = "rss"
 url = "https://wechat2rss.xlab.app/feed/8d839de8dd3290a1f1be7a94423cccb30c1b087d.xml"
 category = "tech_news"
 enabled = true
-watch = false
 
 [[sources]]
-id = "36kr_feed"
-name = "36氪实时快讯"
-type = "jina_web"
-url = "https://36kr.com/newsflashes"
+id = "wx_geekpark"
+name = "极客公园"
+type = "rss"
+url = "https://wechat2rss.xlab.app/feed/1a5aec98e71c707c8ca092bc2c255b9d4bac477d.xml"
 category = "tech_news"
 enabled = true
-watch = false
 
 [[sources]]
-id = "hn_ai_tools"
-name = "Hacker News 高赞 AI 与工具"
-type = "hn_api"
-query = "AI"
-min_points = 60
-category = "tools_and_ai"
+id = "ifanr_feed"
+name = "爱范儿"
+type = "rss"
+url = "https://www.ifanr.com/feed"
+category = "tech_news"
 enabled = true
-watch = false
 
-[[sources]]
-id = "arxiv_tactile"
-name = "arXiv 触觉传感与反馈前沿"
-type = "arxiv"
-query = 'all:"tactile sensor" OR all:"tactile sensing" OR all:"visuotactile" OR all:"haptic feedback" OR all:"electronic skin"'
-category = "tactile_research"
-max_items = 8
-enabled = true
-watch = false
-
-[[sources]]
-id = "cumcm_official"
-name = "全国大学生数学建模竞赛官网"
-type = "mcm_notice"
-url = "https://www.mcm.edu.cn/"
-category = "competitions_and_baoyan"
-enabled = true
-watch = true   # 重点竞赛源：点进内页核对时间与正文；若抓取失败将在微信和网页显式告警“今日未能核对”
-
-# ----------------- 可选扩展信源（建议先单号验证稳定后再扩充） -----------------
-# 提示：原 cooderl/wewe-rss 已于 2026-05-11 归档；公开大号优先查 wechat2rss.xlab.app 现成 RSS，
-# 自建订阅建议仅留给最难替代的垂直小众号（如特定触觉传感器公众号），先挑 1 个连续对照几次发文再扩充。
+# 备选 RSS 槽位（enabled = false，启用前填入对应订阅地址）
+# 夕小瑶科技说、PaperWeekly、我爱计算机视觉、小众软件、阿虚同学、IT之家
 
 [[sources]]
 id = "wx_sensor"
