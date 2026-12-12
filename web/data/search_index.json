@@ -1,7 +1,122 @@
 {
-  "updated_at": "2026-12-11T23:31:23.907915+00:00",
+  "updated_at": "2026-12-12T23:31:17.865788+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "ec7956f05c1dc24a",
+      "date": "2026-12-13",
+      "category": "tools_and_ai",
+      "tag": "大模型升级",
+      "title": "OpenAI 旗舰模型 GPT-6.3 Astra 发布：支持24小时持续推理与原生音视频",
+      "summary": "OpenAI 正式推出 GPT-6.3 Astra，具备原生音视频跨帧追踪、最长 24 小时“持久模式”（Persistent Mode）自主推理及自我纠错能力，API 速度提升 25% 且成本大幅下降。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731474&sn=b14c52ce2e9a3d6f7dd6884199b83e21"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c"
+        },
+        {
+          "name": "Product Hunt 今日新品",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1700660"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652748459&sn=a96dbae5971be4fd0c74fc759aef4d06"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4108533341095683"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "e57e66b9af769a2f",
+      "date": "2026-12-13",
+      "category": "tools_and_ai",
+      "tag": "开发提效",
+      "title": "Claude Code 推出 Learn by Doing 输出风格",
+      "summary": "Anthropic 开发者关系团队演示了 Claude Code 的全新交互风格，模型在给出任务拆解后会暂停，等待用户写完代码确认后再进行点评与后续指导。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bdd2b28e2b1e2625",
+      "date": "2026-12-13",
+      "category": "tactile_research",
+      "tag": "具身与控制",
+      "title": "北大 DAGroup 提出具身智能新范式：代码动作统一表征实现双臂真机零样本操控",
+      "summary": "北京大学 DAGroup 团队提出全新的代码动作统一表征方法，成功让纯仿真环境训练的 27B 模型在双臂真机上实现零样本、实时稳健操控，速度与成功率双双超越前沿基准。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651080178&sn=682b28793807fbe176c0e90a603856aa"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "f237317c346017ef",
+      "date": "2026-12-13",
+      "category": "tactile_research",
+      "tag": "交叉科研",
+      "title": "谷歌 DeepMind 发布 AlphaFold Kinome 预测细胞信号传导网络",
+      "summary": "DeepMind 基于 AlphaFold 3 架构推出 Kinome 模型，用于精准预测激酶如何为蛋白质贴上磷酸标签，并一口气公开了超 1.5 亿条非商业免费预测数据。",
+      "sources": [
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652748459&sn=1a9e8276ae178748f95235a0f0e619ba"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4108462954857988"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "fac2cd713ae57638",
+      "date": "2026-12-13",
+      "category": "tech_news",
+      "tag": "产业动态",
+      "title": "华为徐直军：今年营收有望首次突破 1 万亿元，昇腾发货量破百万",
+      "summary": "华为轮值董事长徐直军在核心供应伙伴大会上透露，华为今年整体经营情况好于预期，营收有望首破万亿，昇腾 AI 芯片发货量已突破 100 万枚。",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654714248&sn=e4f4f229ccfd89aa385f681a44709324"
+        }
+      ],
+      "importance": 4
+    },
     {
       "id": "b1828b2213d3c6a6",
       "date": "2026-12-12",
