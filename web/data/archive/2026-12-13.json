@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "generated_at": "2026-12-12T23:31:17.860264+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "OpenAI发布GPT-6.3 Astra；多款具身智能与生信AI模型迎重大突破",
   "editor_note": "今日重点关注OpenAI旗舰模型GPT-6.3 Astra的重磅发布及其核心功能升级，同时关注北大DAGroup双臂真机具身新范式与谷歌AlphaFold Kinome在生信领域的进展。已过滤掉营销软文、保研机构卖课及纯娱乐八卦等噪声内容。",
@@ -1292,6 +1292,6 @@
       "curated": true
     }
   ],
-  "updated_at": "2026-12-12T23:31:28.658017+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-12T23:31:30.582725+00:00",
+  "push_status": "sent"
 }
