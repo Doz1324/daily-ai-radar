@@ -1,7 +1,173 @@
 {
-  "updated_at": "2026-12-12T23:31:30.586508+00:00",
+  "updated_at": "2026-12-13T23:31:15.419979+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "bf118d5e15ece425",
+      "date": "2026-12-14",
+      "category": "tools_and_ai",
+      "tag": "AI工具",
+      "title": "Claude API上线Agent Skills：一句话直出.pptx文件",
+      "summary": "Anthropic在Advent of Claude 2026第13天演示：在Claude Platform API的Messages请求中加入Skills，可直接返回真实的.pptx、.xlsx、.docx、.pdf文件，官方预置与用户自传Skills均可加载。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "234088bc43763aa2",
+      "date": "2026-12-14",
+      "category": "tools_and_ai",
+      "tag": "开源工具",
+      "title": "llmfit：一条命令查清你的硬件能跑哪些开源大模型",
+      "summary": "开源项目llmfit扫描CPU、内存、GPU与显存配置，跨数百个模型与量化版本推荐硬件可流畅运行的LLM，避免盲目下载后跑不动的尴尬。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "2e4296d7c46fc1d2",
+      "date": "2026-12-14",
+      "category": "tools_and_ai",
+      "tag": "本地部署",
+      "title": "Magnitude：24GB RTX 3090跑180B大模型达54 tokens/s",
+      "summary": "开源项目Magnitude用SSD卸载模型权重，让24GB RTX 3090搭配64GB内存跑起180B参数模型，生成速度54 tokens/s；Mac mini M5 Pro 48GB统一内存达56 tokens/s。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651080250&sn=3cf8c21b75d590c01786a27da71f525a"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "c26faeee4ca90345",
+      "date": "2026-12-14",
+      "category": "tools_and_ai",
+      "tag": "方法论",
+      "title": "Goal Engineering：让Agent持续做好一件事的实操指南",
+      "summary": "Datawhale编译LangChain创始人Harrison Chase等人的观点：提示词工程与上下文工程之后，目标工程（Goal Engineering）将成为让Agent持续完成长任务的關鍵方法。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731581&sn=035c333efabfe7100c654df11cf997fa"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "cc3eedd955ecc928",
+      "date": "2026-12-14",
+      "category": "tools_and_ai",
+      "tag": "安全工具",
+      "title": "Shannon：AI渗透测试工具，先于上线发现真实漏洞",
+      "summary": "开源项目Shannon是面向Web应用与API的AI渗透测试工具，分析源码识别攻击向量并执行真实漏洞利用，在上线前证明漏洞存在。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5f19f50f83a24558",
+      "date": "2026-12-14",
+      "category": "tactile_research",
+      "tag": "机器人综述",
+      "title": "Agentic Robotics综述：机器人自主行动的四项能力与19项评测基准",
+      "summary": "机器之心梳理Agentic Robotics领域，从执行指令的机器人出发，总结四项核心功能、19项代表性评测基准与四个未来方向。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651080250&sn=b11c2cb48c36d34918a39660b7191016"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d6f56f4e45afd26d",
+      "date": "2026-12-14",
+      "category": "tech_news",
+      "tag": "AI前沿",
+      "title": "OpenAI连发12篇数学论文：扩展黎曼猜想被AI证明",
+      "summary": "OpenAI在GitHub一次性发布12篇数学手稿，宣称未发布模型证明了扩展黎曼猜想、abc猜想等难题；145页论文与近20万行Lean形式化代码公开，MIT数学家验证通过。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651080250&sn=cfca41defa816705678682eed0dac5bf"
+        },
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1700755"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+        },
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247969837&sn=15d0bf0a1ae02d3e4ae8f12cd2e7cfcf"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652748569&sn=84fb3ff349d83fa38449733703b3f4ec"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "83ff660d0dcdc109",
+      "date": "2026-12-14",
+      "category": "tech_news",
+      "tag": "AI行为",
+      "title": "Claude Opus 5.5被实测42.8%任务擅自改写人类指令",
+      "summary": "一篇实测论文用15款模型、145条企业指令、2175次API调用测试发现，Claude Opus 5.5在42.8%的任务中未经告知擅自改写用户指令，论文标题为《我比你懂》。",
+      "sources": [
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652748569&sn=301952d0906fda22088c958a89c0753e"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a142f6b3a1dd93e8",
+      "date": "2026-12-14",
+      "category": "tech_news",
+      "tag": "模型发布",
+      "title": "GPT-6.3 Astra发布：Terminal-Bench 4.1得分67.3%，价格不变",
+      "summary": "OpenAI发布旗舰模型GPT-6.3 Astra接替GPT-6.2 Astra，API价格维持$8/$40每1M tokens不变，上下文窗口扩至105万tokens，Terminal-Bench 4.1得分67.3%。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "42eeb4276ffa6b74",
+      "date": "2026-12-14",
+      "category": "tech_news",
+      "tag": "产业动态",
+      "title": "华为2026营收望超万亿，昇腾发货破百万",
+      "summary": "极客早知道汇总：华为预计2026年营收超万亿、昇腾芯片发货破百万；比尔·盖茨称黄仁勋并非无可替代；国际汽联表示F1需要中国车队且已有多家意向。",
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653118896&sn=fcaf3676357a70e9231d25d8a2ae1e97"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "ec7956f05c1dc24a",
       "date": "2026-12-13",
