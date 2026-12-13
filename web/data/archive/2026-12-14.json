@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "generated_at": "2026-12-13T23:31:15.416403+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "DeepSeek (deepseek-chat)",
   "headline": "OpenAI连发12篇数学论文，Claude Agent Skills可直出PPT",
   "editor_note": "今日重点看OpenAI数学证明的行业冲击与Claude Agent Skills的实操价值；触觉传感与竞赛板块今日无高质量新内容，已过滤招聘广告、商业软文与纯玩梗内容。",
@@ -1006,6 +1006,6 @@
       "curated": true
     }
   ],
-  "updated_at": "2026-12-13T23:31:25.772558+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-13T23:31:27.767292+00:00",
+  "push_status": "sent"
 }
