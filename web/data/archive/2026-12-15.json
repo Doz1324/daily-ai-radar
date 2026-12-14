@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "generated_at": "2026-12-14T23:31:24.281253+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "OpenAI发布GPT-6.3 Astra与DeepSeek新版更新，触觉传感与软体机器人前沿进展瞩目",
   "editor_note": "今日重点关注OpenAI GPT-6.3 Astra大模型发布及触觉传感与软体机器人领域最新论文。已严格过滤商业引流软文及无关跨界资讯。",
@@ -1858,6 +1858,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-14T23:31:49.940254+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-14T23:31:52.388677+00:00",
+  "push_status": "sent"
 }

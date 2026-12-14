@@ -1,19 +1,19 @@
-<!-- Summary: 12-14 早报｜精选 10 条 -->
+<!-- Summary: 12-15 早报｜精选 5 条 -->
 
-## 12-14 AI 与科研早报
+## 12-15 AI 与科研早报
 信源在线 21/21
 
-**1. [Claude Agent Skills直出.pptx](https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj)**
-- 发生了什么：Claude API新增Agent Skills，请求中加载即可直接返回真实.pptx文件
-- 为什么值得看：做组会汇报或竞赛答辩PPT时，可让Claude直接生成可编辑文件，省去手动排版
+**1. [高延伸性增材制造电容式触觉与接近传感器研究](http://arxiv.org/abs/2612.18760v1)**
+- 发生了什么：利用增材制造技术开发高延伸性、具备触觉与接近感知能力的软体机器人传感方案。
+- 为什么值得看：契合触觉传感与柔性电子皮肤课题组核心方向，为软体机器人触觉阵列提供新制造思路。
 
-**2. [OpenAI连发12篇数学论文](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651080250&sn=cfca41defa816705678682eed0dac5bf)**
-- 发生了什么：OpenAI用未发布模型证明扩展黎曼猜想等难题，公开145页论文与Lean代码
-- 为什么值得看：了解AI for Math最新边界，对工科生理解AI辅助科研范式有直接启发
+**2. [OpenAI 推出 GPT-6.3 Astra 并迎来 Chat 与 Work 重大合并](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652748782&sn=0d53daae981506a7a75df0581b489523)**
+- 发生了什么：OpenAI 官方宣布 GPT-6.3 Astra 正式上线并融入 Chat 界面，与 Codex 共用额度。
+- 为什么值得看：顶级大模型能力升级，直接影响日常代码编写、复杂科研论文推导与AI辅助效率。
 
-**3. [llmfit一键查硬件能跑啥模型](https://github.com/AlexsJones/llmfit)**
-- 发生了什么：开源工具llmfit扫描CPU/GPU/显存，推荐硬件可流畅运行的开源大模型
-- 为什么值得看：课题组本地部署视觉或触觉大模型前，可先快速评估现有显卡是否够用
+**3. [DeepSeek-V4.1-Flash-1214 模型重磅更新发布](https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654714656&sn=e447ee450326733c061f7f1f2b6ab293)**
+- 发生了什么：DeepSeek 宣布 V4.1-Flash 迭代至最新版本，由英伟达与昇腾950DT联合训练。
+- 为什么值得看：国产大模型底层训练架构演进，API调用价格保持不变，适合日常科研低成本高频调用。
 
-精选 10 条 · 全网速览 40 条
-[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-14)
+精选 5 条 · 全网速览 107 条
+[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-15)
