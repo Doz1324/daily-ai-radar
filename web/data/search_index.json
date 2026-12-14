@@ -1,7 +1,102 @@
 {
-  "updated_at": "2026-12-13T23:31:27.770142+00:00",
+  "updated_at": "2026-12-14T23:31:24.286448+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "d15c17f48bff74fc",
+      "date": "2026-12-15",
+      "category": "tools_and_ai",
+      "tag": "AI 工具",
+      "title": "OpenAI 发布 GPT-6.3 Astra 并更新订阅计划",
+      "summary": "OpenAI 推出 GPT-6.3 Astra，并将 Chat 与 Work 模块在本周合并进入 Chat，同时调整订阅额度策略，ChatGPT 与 Codex 开始共用使用额度。",
+      "sources": [
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652748782&sn=0d53daae981506a7a75df0581b489523"
+        },
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/post/120643"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/uyzps2a3zb3z3ejw7g2991lay"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "26eb558cb4fc73f7",
+      "date": "2026-12-15",
+      "category": "tools_and_ai",
+      "tag": "开源大模型",
+      "title": "DeepSeek-V4.1-Flash-1214 模型上线",
+      "summary": "DeepSeek 推出 V4.1-Flash-1214 版本，采用英伟达与华为昇腾950DT联合训练，保持原有 API 价格与调用方式不变。",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654714656&sn=e447ee450326733c061f7f1f2b6ab293"
+        },
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        },
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1701279"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "197dd12cf5c18632",
+      "date": "2026-12-15",
+      "category": "tactile_research",
+      "tag": "触觉传感",
+      "title": "面向软体机器人系统的高延伸性增材制造电容式触觉与接近传感器",
+      "summary": "该研究探讨了利用增材制造（3D打印）技术开发高度可拉伸的电容式接近与触觉传感器，旨在赋予全协作软体机器人安全且高灵敏的分布式触觉感知能力。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.18760v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "71286421d18346f1",
+      "date": "2026-12-15",
+      "category": "tactile_research",
+      "tag": "灵巧手感知",
+      "title": "面向人形机器人全身体操与灵巧操作的统一学习框架 Σ-0",
+      "summary": "提出 Σ-0 框架，旨在无缝整合来自不同遥操作控制器、可穿戴动捕及公共数据集的多源异构人类示范，实现人形机器人灵巧全身操作策略的高效学习。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.18396v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "85e02537f200bfeb",
+      "date": "2026-12-15",
+      "category": "tech_news",
+      "tag": "行业动态",
+      "title": "豆包手机系统级智能体服务面临下线调整",
+      "summary": "初代与二代豆包手机宣布将下线“系统级智能体”服务，原有的跨APP识屏、模拟点击及自动化执行等核心卖点进行战略调整。",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654714656&sn=71a3e942d3019d8ab96328486730281f"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "bf118d5e15ece425",
       "date": "2026-12-14",
