@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-15T16:54:32.822730+00:00",
+  "updated_at": "2026-12-16T23:31:21.429516+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "2d3778b67def12cd",
+      "date": "2026-12-17",
+      "category": "tools_and_ai",
+      "tag": "开源提效",
+      "title": "上交大开源 Roller：打破多环境壁垒的 Agent 轨迹采集与评测框架",
+      "summary": "针对大模型 Agent 开发中各运行环境与评测基准（Harness & Benchmark）接口不统一的痛点，上海交通大学研究团队开源了 Roller 框架，实现从任务接入、执行到评分和轨迹导出的全流程打通。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=4&mid=2247970791&sn=85a2ea4c0012572a4b1605dbb3d25e15"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "d691ba79bdf3acf5",
+      "date": "2026-12-17",
+      "category": "tactile_research",
+      "tag": "触觉鲁棒性",
+      "title": "RoboTouch：视触觉操作在触觉观测失效下的鲁棒性评测基准",
+      "summary": "触觉传感器工作于物理接触界面，极易受到磨损、污染和信号延迟的影响。该研究提出了 RoboTouch 基准，系统评估视触觉操作模型在触觉观测失效时的表现。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.24575v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "2cf2a939b75d8d85",
+      "date": "2026-12-17",
+      "category": "tactile_research",
+      "tag": "柔性电子皮肤",
+      "title": "智能触觉物体（STOs）：人机抓取交互中的对象中心化触觉传感",
+      "summary": "通过将触觉传感直接嵌入日常物体中，在不限制人类自然运动或受限于基于视觉系统的遮挡问题的前提下，捕获丰富的人机手物交互数据。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.24003v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "693731a33453d2b4",
+      "date": "2026-12-17",
+      "category": "tactile_research",
+      "tag": "视触觉融合",
+      "title": "UViP：自适应视触觉操作的动作对齐传感器效用学习",
+      "summary": "针对视触觉操作中触觉与视觉数据融合权重难以确定的问题，提出了 UViP 算法，在模仿学习中显式监督动作所需的传感器效用。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.23979v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "152bf118d4867c1c",
+      "date": "2026-12-17",
+      "category": "tech_news",
+      "tag": "AI工程化",
+      "title": "Anthropic 内部曝光：5300名员工运行4.3万个 Agent，工作时长激增500倍",
+      "summary": "Anthropic 内部研究报告显示，至 2026 年 10 月，其员工与 Agent 比例接近 1:8，最头部 10% 的员工能够同时驱动超过 50 个 Agent 进行研发与日常任务。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651081103&sn=1b67ebd1fc90ac938ca1f70d485afd06"
+        }
+      ],
+      "importance": 4
+    },
     {
       "id": "d15c17f48bff74fc",
       "date": "2026-12-15",

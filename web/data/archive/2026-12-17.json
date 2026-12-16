@@ -1,0 +1,1844 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T23:31:21.421687+00:00",
+  "daily_pushed": false,
+  "provider": "Gemini (gemini-3.5-flash-lite)",
+  "headline": "Anthropic与亚马逊推进Agent管理及代码验证，前沿触觉与密码学迎突破",
+  "editor_note": "今日重点关注Anthropic的大规模Agent工程化实践、上交大开源的Agent评测对齐工具，以及密码学与触觉传感前沿。已严格过滤保研卖课引流、营销软文及纯宏观杂音。",
+  "source_status": {
+    "check_mode": "daily",
+    "total_checked": 21,
+    "total_ok": 21,
+    "failed_names": [],
+    "competition_checked_ok": [],
+    "competition_failed": [],
+    "official_notices_found": [],
+    "details": [
+      {
+        "id": "aihot_news",
+        "name": "卡兹克 AIHOT 精选",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "wx_qbitai",
+        "name": "量子位",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "wx_xinzhiyuan",
+        "name": "新智元",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "sspai_feed",
+        "name": "少数派",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 4,
+        "new": 4
+      },
+      {
+        "id": "ruanyifeng_weekly",
+        "name": "阮一峰科技爱好者周刊",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "hn_front_page",
+        "name": "Hacker News 首页高赞",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "github_trending",
+        "name": "GitHub 每日热门开源",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 12,
+        "new": 10
+      },
+      {
+        "id": "product_hunt",
+        "name": "Product Hunt 今日新品",
+        "category": "tools_and_ai",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      },
+      {
+        "id": "arxiv_tactile",
+        "name": "arXiv 触觉传感与反馈",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 8,
+        "new": 7
+      },
+      {
+        "id": "nature_sensors",
+        "name": "Nature 传感器与生物传感",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "ieee_robotics",
+        "name": "IEEE Spectrum 机器人前沿",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 1,
+        "new": 1
+      },
+      {
+        "id": "hf_daily_papers",
+        "name": "Hugging Face 每日热门论文",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "wx_jiqizhixin",
+        "name": "机器之心",
+        "category": "tactile_research",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 3
+      },
+      {
+        "id": "caairobot_official",
+        "name": "中国机器人及人工智能大赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 9,
+        "new": 0
+      },
+      {
+        "id": "tianchi_ai",
+        "name": "阿里云天池 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 0
+      },
+      {
+        "id": "wx_datawhale",
+        "name": "Datawhale 开源学习与 AI 竞赛",
+        "category": "competitions_and_baoyan",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 0,
+        "new": 0
+      },
+      {
+        "id": "36kr_morning_brief",
+        "name": "36氪·8点1氪早报",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 15
+      },
+      {
+        "id": "36kr_hot_list",
+        "name": "36氪 24小时热榜",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 15,
+        "new": 12
+      },
+      {
+        "id": "wx_chaping",
+        "name": "差评君",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 7,
+        "new": 7
+      },
+      {
+        "id": "wx_geekpark",
+        "name": "极客公园",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 3,
+        "new": 3
+      },
+      {
+        "id": "ifanr_feed",
+        "name": "爱范儿",
+        "category": "tech_news",
+        "official_notice": false,
+        "ok": true,
+        "fetched": 5,
+        "new": 5
+      }
+    ]
+  },
+  "stats": {
+    "raw_scanned": 137,
+    "ai_filtered_noise": 21,
+    "merged_duplicates": 4,
+    "final_curated": 5,
+    "prompt_tokens": 8968,
+    "completion_tokens": 1565,
+    "all_feed_count": 107
+  },
+  "top_picks": [
+    {
+      "title": "RoboTouch：触觉观测失效下的视触觉操作鲁棒性基准",
+      "tag": "触觉感知基准",
+      "what": "针对视触觉传感器在物理接触中易损、信号延迟和污染的问题，提出了RoboTouch基准测试。",
+      "why": "为实验室开展接触密集型任务、提升视触觉控制算法的鲁棒性提供了标准评估平台。",
+      "url": "http://arxiv.org/abs/2612.24575v1",
+      "source_name": "arXiv 触觉传感与反馈"
+    },
+    {
+      "title": "上交大开源 Roller：一站式 Agent 轨迹采集与评测框架",
+      "tag": "科研效率工具",
+      "what": "上海交通大学开源的 Roller 将分散的 Agent 运行环境日志、任务基准、评分与轨迹导出连成一线。",
+      "why": "免去为不同 Benchmark 编写重复适配脚本的烦恼，极大地加速了大模型 Agent 的实验迭代效率。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=4&mid=2247970791&sn=85a2ea4c0012572a4b1605dbb3d25e15",
+      "source_name": "量子位"
+    },
+    {
+      "title": "智能触觉物体（STOs）：人机抓取交互中的对象中心化触觉传感",
+      "tag": "柔性电子皮肤",
+      "what": "通过将触觉传感直接嵌入日常物体中，在不限制人类自然运动或受限于基于视觉系统的遮挡问题的前提下，捕获丰富的人机手物交互数据",
+      "why": "传感方案：将触觉传感器分布式嵌入日常抓取对象中（Smart Tangible Objects）。",
+      "url": "http://arxiv.org/abs/2612.24003v1",
+      "source_name": "arXiv 触觉传感与反馈"
+    }
+  ],
+  "sections": {
+    "competitions_and_baoyan": [],
+    "tools_and_ai": [
+      {
+        "id": "2d3778b67def12cd",
+        "title": "上交大开源 Roller：打破多环境壁垒的 Agent 轨迹采集与评测框架",
+        "tag": "开源提效",
+        "importance": 5,
+        "summary": "针对大模型 Agent 开发中各运行环境与评测基准（Harness & Benchmark）接口不统一的痛点，上海交通大学研究团队开源了 Roller 框架，实现从任务接入、执行到评分和轨迹导出的全流程打通。",
+        "highlights": [
+          "解决痛点：免去为不同评测基准重复编写适配脚本、整理分散日志的繁琐工作。",
+          "核心用法：开发者只需提供任务和自定义环境，即可实现多模型、多 Harness 的无缝接入与评测。"
+        ],
+        "sources": [
+          {
+            "name": "量子位",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=4&mid=2247970791&sn=85a2ea4c0012572a4b1605dbb3d25e15"
+          }
+        ]
+      }
+    ],
+    "tactile_research": [
+      {
+        "id": "d691ba79bdf3acf5",
+        "title": "RoboTouch：视触觉操作在触觉观测失效下的鲁棒性评测基准",
+        "tag": "触觉鲁棒性",
+        "importance": 5,
+        "summary": "触觉传感器工作于物理接触界面，极易受到磨损、污染和信号延迟的影响。该研究提出了 RoboTouch 基准，系统评估视触觉操作模型在触觉观测失效时的表现。",
+        "highlights": [
+          "传感方案：面向多模态视触觉传感器（Vision-tactile）在复杂物理接触任务中的失效场景。",
+          "核心创新：建立了标准化的观测失效测试集，为触觉算法的鲁棒性提升提供量化评测方案。",
+          "课题组启发：在做灵巧手触觉感知时，必须考虑传感器物理磨损与信号延迟带来的鲁棒性退化问题。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.24575v1"
+          }
+        ]
+      },
+      {
+        "id": "2cf2a939b75d8d85",
+        "title": "智能触觉物体（STOs）：人机抓取交互中的对象中心化触觉传感",
+        "tag": "柔性电子皮肤",
+        "importance": 4,
+        "summary": "通过将触觉传感直接嵌入日常物体中，在不限制人类自然运动或受限于基于视觉系统的遮挡问题的前提下，捕获丰富的人机手物交互数据。",
+        "highlights": [
+          "传感方案：将触觉传感器分布式嵌入日常抓取对象中（Smart Tangible Objects）。",
+          "核心创新：摆脱了传统视觉系统的遮挡限制，实现了非侵入式、高保真的人机抓取触觉流捕获。",
+          "课题组启发：对于灵巧手与日常物体交互数据集的采集，可借鉴这种“对象中心化”的硬件传感设计思路。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.24003v1"
+          }
+        ]
+      },
+      {
+        "id": "693731a33453d2b4",
+        "title": "UViP：自适应视触觉操作的动作对齐传感器效用学习",
+        "tag": "视触觉融合",
+        "importance": 4,
+        "summary": "针对视触觉操作中触觉与视觉数据融合权重难以确定的问题，提出了 UViP 算法，在模仿学习中显式监督动作所需的传感器效用。",
+        "highlights": [
+          "传感方案：视觉与触觉多模态自适应融合控制。",
+          "核心创新：学习动作对齐的传感器效用（Action-Aligned Sensor Utility），根据接触状态演化动态决定信任视觉还是触觉。",
+          "课题组启发：视触觉融合不应采用固定权重，动态评估不同模态的决策贡献是提升操作成功率的关键。"
+        ],
+        "sources": [
+          {
+            "name": "arXiv 触觉传感与反馈",
+            "url": "http://arxiv.org/abs/2612.23979v1"
+          }
+        ]
+      }
+    ],
+    "tech_news": [
+      {
+        "id": "152bf118d4867c1c",
+        "title": "Anthropic 内部曝光：5300名员工运行4.3万个 Agent，工作时长激增500倍",
+        "tag": "AI工程化",
+        "importance": 4,
+        "summary": "Anthropic 内部研究报告显示，至 2026 年 10 月，其员工与 Agent 比例接近 1:8，最头部 10% 的员工能够同时驱动超过 50 个 Agent 进行研发与日常任务。",
+        "highlights": [
+          "核心事实：大模型公司的 Agent 规模化落地已进入“一人多 Agent”的深度工程化阶段。",
+          "行业影响：标志着软件工程与科研范式正从“Vibe Coding”向高密度 Agentic Engineering 演进。"
+        ],
+        "sources": [
+          {
+            "name": "机器之心",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651081103&sn=1b67ebd1fc90ac938ca1f70d485afd06"
+          }
+        ]
+      }
+    ]
+  },
+  "curation_status": "ready",
+  "all_feed": [
+    {
+      "id": "ebb8357e1d837595",
+      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+      "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T21:39:50+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.809095+00:00",
+      "brief": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-K",
+      "curated": false
+    },
+    {
+      "id": "318d83eba2626237",
+      "title": "Suno 专访韩国榜首 AI 歌曲背后创作者 MEOMURU",
+      "url": "https://aihot.news/items/rskxk14s6xxba9gd2s65kz90f",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T21:23:05+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.809354+00:00",
+      "brief": "Suno 发布对 MEOMURU 的访谈帖，介绍了韩国第一歌曲《The Adult I Dreamed of》背后创作者的故事。其引用的 @PopBase 内容提到，这首 AI 生成歌曲达成 Perfect All-Kill，登顶韩国各大流",
+      "curated": false
+    },
+    {
+      "id": "8799096b2af8ba6d",
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.809614+00:00",
+      "brief": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI",
+      "curated": false
+    },
+    {
+      "id": "db6c9e6e23bf31b4",
+      "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.809837+00:00",
+      "brief": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/au5oijc16fue2ul",
+      "curated": false
+    },
+    {
+      "id": "0dfe1f036cd2d710",
+      "title": "GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩",
+      "url": "https://aihot.news/items/fs8xncfrkzytocys6yoyqj01u",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:41:49+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.810071+00:00",
+      "brief": "作者转发 @arcprize 的测试结果，GPT-6.3 Astra 在 ARC-AGI（Verified）上，ARC-AGI-3 为 100.0%（$12.9K，provider adapter）和 83.0%（$22.1K，standa",
+      "curated": false
+    },
+    {
+      "id": "01edceedc9501342",
+      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+      "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:29:31+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.810284+00:00",
+      "brief": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 h",
+      "curated": false
+    },
+    {
+      "id": "8b67b6862f37d818",
+      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:00:02+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.810523+00:00",
+      "brief": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复",
+      "curated": false
+    },
+    {
+      "id": "33b6b247ffcef890",
+      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+      "url": "https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T18:08:16+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.810733+00:00",
+      "brief": "Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与",
+      "curated": false
+    },
+    {
+      "id": "d4e53b36553f87ac",
+      "title": "Perplexity 开放 Hydra 1 Flash 模型权重并发布论文",
+      "url": "https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T17:11:18+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.810961+00:00",
+      "brief": "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hu",
+      "curated": false
+    },
+    {
+      "id": "4548c39025286eb5",
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.811171+00:00",
+      "brief": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.ne",
+      "curated": false
+    },
+    {
+      "id": "be6a0fb76fd3ac18",
+      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+      "url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T14:21:39+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.811375+00:00",
+      "brief": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/ite",
+      "curated": false
+    },
+    {
+      "id": "3766619fbcac2ee5",
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+      "url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T07:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.811620+00:00",
+      "brief": "Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Mus",
+      "curated": false
+    },
+    {
+      "id": "9fc4658dcf25569d",
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T03:04:55+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.811831+00:00",
+      "brief": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助",
+      "curated": false
+    },
+    {
+      "id": "c13d413451ef11e2",
+      "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
+      "url": "https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.812035+00:00",
+      "brief": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。 🔗 阅读原文 via AIHOT · https://aihot.news",
+      "curated": false
+    },
+    {
+      "id": "98b6c60898f6eff5",
+      "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+      "url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+      "sources": [
+        "卡兹克 AIHOT 精选"
+      ],
+      "source_name": "卡兹克 AIHOT 精选",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.812254+00:00",
+      "brief": "Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 3",
+      "curated": false
+    },
+    {
+      "id": "625d86f6fe009a93",
+      "title": "量子位编辑作者招聘",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=5&mid=2247970791&sn=4ae27eddcb4ca8dd61d63b7b32612e85",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:48.998208+00:00",
+      "brief": "关注前沿科技 2026-12-16 18:05 北京 3个岗位（含实习），不设边界 编辑部 发自 凹非寺 量子位 | 公众号 QbitAI AI热潮还在汹涌，但如果你还不知道如何参与……那为什么不来 量子位 呢？ 我们是一家以 追踪AI新进",
+      "curated": false
+    },
+    {
+      "id": "2d3778b67def12cd",
+      "title": "不用再给每个运行环境写一遍脚本！上交大开源工具把Agent采集、评分、数据导出连成了一条线",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=4&mid=2247970791&sn=85a2ea4c0012572a4b1605dbb3d25e15",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:49.001258+00:00",
+      "brief": "关注前沿科技 2026-12-16 18:05 北京 7种运行环境+4项评测基准接入 Roller团队 投稿 量子位 | 公众号QbitAI 开发和训练Agent，首先要面对的是分散的运行与评测体系。 不同Harness有不同的接口和日志，",
+      "curated": true
+    },
+    {
+      "id": "0be2040fc5ce7acb",
+      "title": "清华博士后单人论文刷屏！37页详解椭圆曲线密码学核心难题",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=3&mid=2247970791&sn=968ca5fcf9e27d2097cf34af718ac56f",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:49.005753+00:00",
+      "brief": "原创 关注前沿科技 2026-12-16 18:05 北京 手握8枚算法金牌，这次拉上AI坐镇 一水 发自 凹非寺 量子位 | 公众号 QbitAI 就在刚刚，一篇来自清华大学的单人署名论文， 宣称首次给出了适用于任意有限域上椭圆曲线离散对",
+      "curated": false
+    },
+    {
+      "id": "01c45d4cc7aab2c2",
+      "title": "算力资源极致利用、超节点驱动高效Token 工厂、后训练嵌入场景，AI Infra换打法了｜中科类脑常峰@MEET2027",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247970791&sn=0db2d9d0b86d7881e21c20f931bb6e77",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:49.008790+00:00",
+      "brief": "关注前沿科技 2026-12-16 18:05 北京 从释放算力效能走向释放Token价值 编辑部 整理自 MEET2027 量子位 | 公众号 QbitAI 当AI基础设施走向规模化落地，行业同时面对一组反差极强的数字： 全国日均Toke",
+      "curated": false
+    },
+    {
+      "id": "0e6f8fd1eff6b438",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247970791&sn=18b252b8e644c5c6fa558909ab6f1c8f",
+      "sources": [
+        "量子位"
+      ],
+      "source_name": "量子位",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:05:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:49.013094+00:00",
+      "brief": "原创 关注前沿科技 2026-12-16 18:05 北京 用上了5年前的芯片 金磊 发自 凹非寺 量子位 | 公众号 QbitAI 没想到，再次见到 李连杰 的身影，竟然是跟Seedance有关。 就在刚刚，字节在今年的火山引擎FORCE",
+      "curated": false
+    },
+    {
+      "id": "4c4bf9ebb39dac8b",
+      "title": "有关后量子加密，你值得了解的这些事",
+      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T07:23:01+00:00",
+      "first_seen_at": "2026-12-16T23:30:50.638038+00:00",
+      "brief": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自",
+      "curated": false
+    },
+    {
+      "id": "4a875be7cdd2cf68",
+      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+      "url": "https://sspai.com/post/94969",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T06:47:30+00:00",
+      "first_seen_at": "2026-12-16T23:30:50.638184+00:00",
+      "brief": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。 查看全文",
+      "curated": false
+    },
+    {
+      "id": "536af9dac69ece07",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "url": "https://sspai.com/post/118379",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T03:08:23+00:00",
+      "first_seen_at": "2026-12-16T23:30:50.638315+00:00",
+      "brief": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。 查看全文",
+      "curated": false
+    },
+    {
+      "id": "6eafdae1dab40448",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+      "url": "https://sspai.com/post/120800",
+      "sources": [
+        "少数派"
+      ],
+      "source_name": "少数派",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T01:30:35+00:00",
+      "first_seen_at": "2026-12-16T23:30:50.638485+00:00",
+      "brief": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
+      "curated": false
+    },
+    {
+      "id": "ce029cb48018689e",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T18:58:40Z",
+      "first_seen_at": "2026-12-16T23:30:52.240290+00:00",
+      "brief": "HN 热度: 1941 赞 / 432 评论 | 讨论页: https://news.ycombinator.com/item?id=50924202",
+      "curated": false
+    },
+    {
+      "id": "ebba7d7b1d91adf3",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T16:03:28Z",
+      "first_seen_at": "2026-12-16T23:30:52.240343+00:00",
+      "brief": "HN 热度: 609 赞 / 291 评论 | 讨论页: https://news.ycombinator.com/item?id=50921547",
+      "curated": false
+    },
+    {
+      "id": "aaa6c19cded24313",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T15:54:59Z",
+      "first_seen_at": "2026-12-16T23:30:52.240376+00:00",
+      "brief": "HN 热度: 540 赞 / 214 评论 | 讨论页: https://news.ycombinator.com/item?id=50921426",
+      "curated": false
+    },
+    {
+      "id": "27e88fcdd4c75603",
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:58:25Z",
+      "first_seen_at": "2026-12-16T23:30:52.240441+00:00",
+      "brief": "HN 热度: 508 赞 / 165 评论 | 讨论页: https://news.ycombinator.com/item?id=50925154",
+      "curated": false
+    },
+    {
+      "id": "11a94563aec9dbf1",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T10:14:21Z",
+      "first_seen_at": "2026-12-16T23:30:52.240473+00:00",
+      "brief": "HN 热度: 429 赞 / 85 评论 | 讨论页: https://news.ycombinator.com/item?id=50917360",
+      "curated": false
+    },
+    {
+      "id": "d753bf71acade803",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T15:19:06Z",
+      "first_seen_at": "2026-12-16T23:30:52.240502+00:00",
+      "brief": "HN 热度: 397 赞 / 104 评论 | 讨论页: https://news.ycombinator.com/item?id=50920909",
+      "curated": false
+    },
+    {
+      "id": "1f799485aff43d49",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T14:29:14Z",
+      "first_seen_at": "2026-12-16T23:30:52.240531+00:00",
+      "brief": "HN 热度: 394 赞 / 181 评论 | 讨论页: https://news.ycombinator.com/item?id=50920167",
+      "curated": false
+    },
+    {
+      "id": "137ac446390a37cd",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T16:22:03Z",
+      "first_seen_at": "2026-12-16T23:30:52.240558+00:00",
+      "brief": "HN 热度: 385 赞 / 295 评论 | 讨论页: https://news.ycombinator.com/item?id=50921788",
+      "curated": false
+    },
+    {
+      "id": "76b5e6c25a21ec2b",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T16:23:17Z",
+      "first_seen_at": "2026-12-16T23:30:52.240586+00:00",
+      "brief": "HN 热度: 326 赞 / 146 评论 | 讨论页: https://news.ycombinator.com/item?id=50921804",
+      "curated": false
+    },
+    {
+      "id": "8c3e034efc42cc5f",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:19:40Z",
+      "first_seen_at": "2026-12-16T23:30:52.240612+00:00",
+      "brief": "HN 热度: 273 赞 / 76 评论 | 讨论页: https://news.ycombinator.com/item?id=50924548",
+      "curated": false
+    },
+    {
+      "id": "65813f7641660250",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T12:02:30Z",
+      "first_seen_at": "2026-12-16T23:30:52.240638+00:00",
+      "brief": "HN 热度: 269 赞 / 118 评论 | 讨论页: https://news.ycombinator.com/item?id=50918356",
+      "curated": false
+    },
+    {
+      "id": "bae759d1b1362378",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T18:45:47Z",
+      "first_seen_at": "2026-12-16T23:30:52.240664+00:00",
+      "brief": "HN 热度: 214 赞 / 62 评论 | 讨论页: https://news.ycombinator.com/item?id=50923985",
+      "curated": false
+    },
+    {
+      "id": "c3b58ac48be9a6e9",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T14:01:47Z",
+      "first_seen_at": "2026-12-16T23:30:52.240689+00:00",
+      "brief": "HN 热度: 205 赞 / 77 评论 | 讨论页: https://news.ycombinator.com/item?id=50919789",
+      "curated": false
+    },
+    {
+      "id": "82c960500bae17b2",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T20:07:25Z",
+      "first_seen_at": "2026-12-16T23:30:52.240714+00:00",
+      "brief": "HN 热度: 190 赞 / 79 评论 | 讨论页: https://news.ycombinator.com/item?id=50925298",
+      "curated": false
+    },
+    {
+      "id": "75ff4be922ef8944",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "sources": [
+        "Hacker News 首页高赞"
+      ],
+      "source_name": "Hacker News 首页高赞",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T19:15:05Z",
+      "first_seen_at": "2026-12-16T23:30:52.240740+00:00",
+      "brief": "HN 热度: 118 赞 / 69 评论 | 讨论页: https://news.ycombinator.com/item?id=50924467",
+      "curated": false
+    },
+    {
+      "id": "f36df30631aaa417",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.313820+00:00",
+      "brief": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under p",
+      "curated": false
+    },
+    {
+      "id": "531c7968331cd567",
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.320740+00:00",
+      "brief": "A fast, native Microsoft Teams chat client. https://danieldaeschle.github.io/rusty-teams/ Rusty Teams A native Microsoft",
+      "curated": false
+    },
+    {
+      "id": "beef767476532531",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.372806+00:00",
+      "brief": "from vibe coding to agentic engineering - practice makes claude perfect https://linkedin.com/in/shanraisshan claude-code",
+      "curated": false
+    },
+    {
+      "id": "637c99109af31ed2",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.378932+00:00",
+      "brief": "Skills for Real Engineers. Straight from my .agents directory. https://aihero.dev/skills Skills For Real Engineers My ag",
+      "curated": false
+    },
+    {
+      "id": "3aa32745f514d339",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.387480+00:00",
+      "brief": "Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: We’r",
+      "curated": false
+    },
+    {
+      "id": "dba76d4fbbf719f4",
+      "title": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.395628+00:00",
+      "brief": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own.",
+      "curated": false
+    },
+    {
+      "id": "04dd280685a49f89",
+      "title": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.412127+00:00",
+      "brief": "The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems.",
+      "curated": false
+    },
+    {
+      "id": "4f07eea645524bc8",
+      "title": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.416289+00:00",
+      "brief": "Community maintained hardware plugin for vLLM on Huawei Ascend https://docs.vllm.ai/projects/ascend vLLM Ascend Plugin |",
+      "curated": false
+    },
+    {
+      "id": "2303616314696cdd",
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.418727+00:00",
+      "brief": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more htt",
+      "curated": false
+    },
+    {
+      "id": "c7faf1fe2db2f94c",
+      "title": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "sources": [
+        "GitHub 每日热门开源"
+      ],
+      "source_name": "GitHub 每日热门开源",
+      "category": "tools_and_ai",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:30:52.430321+00:00",
+      "brief": "⚡️ Express inspired web framework written in Go https://gofiber.io Fiber is an Express inspired web framework built on t",
+      "curated": false
+    },
+    {
+      "id": "3e029374eabbd443",
+      "title": "Opendive",
+      "url": "https://www.producthunt.com/products/opendive-2",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T04:42:39+00:00",
+      "first_seen_at": "2026-12-16T23:30:52.518324+00:00",
+      "brief": "Open-source Skydive alternative for Windows and macOS Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "8f1db2bf036f3ecc",
+      "title": "Clypy Teams",
+      "url": "https://www.producthunt.com/products/clypy",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T06:20:19+00:00",
+      "first_seen_at": "2026-12-16T23:30:52.518741+00:00",
+      "brief": "Saved replies for your whole team, on every device Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "d27462d6ef73fa88",
+      "title": "Insta360 Toast",
+      "url": "https://www.producthunt.com/products/insta-360",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T05:07:47+00:00",
+      "first_seen_at": "2026-12-16T23:30:52.519080+00:00",
+      "brief": "A tiny color E Ink photo frame you can update from anywhere Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "b4955263c590c8b4",
+      "title": "Nemotron 3.5 Decision",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T04:39:03+00:00",
+      "first_seen_at": "2026-12-16T23:30:52.519430+00:00",
+      "brief": "Intelligent Decision-Making for AI Agents Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "364b6090dc9e1554",
+      "title": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "sources": [
+        "Product Hunt 今日新品"
+      ],
+      "source_name": "Product Hunt 今日新品",
+      "category": "tools_and_ai",
+      "published_at": "2026-12-16T03:12:05+00:00",
+      "first_seen_at": "2026-12-16T23:30:52.519564+00:00",
+      "brief": "Take meeting notes without inviting a bot Discussion | Link",
+      "curated": false
+    },
+    {
+      "id": "82ad2b80702d1388",
+      "title": "Toward Accessible Surgical Robotics Research: Wrist-Mapped Teleoperation of a 7-DoF Industrial Manipulator",
+      "url": "http://arxiv.org/abs/2612.24847v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T16:42:23+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.583335+00:00",
+      "brief": "Authors: Lou Genoud, Richard Clough, Etienne Burdet, Joshua Brown | Abstract: Industrial robotic arms could broaden acce",
+      "curated": false
+    },
+    {
+      "id": "d691ba79bdf3acf5",
+      "title": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
+      "url": "http://arxiv.org/abs/2612.24575v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T14:39:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.583518+00:00",
+      "brief": "Authors: Lei Yang, Ziyang Liu, Ziying Song, Lei Ye et al. | Abstract: Tactile sensing is essential for precise robotic m",
+      "curated": true
+    },
+    {
+      "id": "783fc7644c51ff23",
+      "title": "Self-Iterating Scientific Agent for Electronic-Structure and Quantum-Transport Research: Chirality-Wide Case Study on Carbon Nanotubes",
+      "url": "http://arxiv.org/abs/2612.24180v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T10:33:12+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.583660+00:00",
+      "brief": "Authors: Yitian Yang, Jijie Zou, Zhanghao Zhouyin, Guanghui Wang et al. | Abstract: Multi-stage electronic-structure and",
+      "curated": false
+    },
+    {
+      "id": "2cf2a939b75d8d85",
+      "title": "Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction",
+      "url": "http://arxiv.org/abs/2612.24003v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T08:32:35+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.583801+00:00",
+      "brief": "Authors: Yatao Leng, Yitao Zhang, Jingtong Zhang, Xiyan Huang et al. | Abstract: Embedding tactile sensing into everyday",
+      "curated": true
+    },
+    {
+      "id": "693731a33453d2b4",
+      "title": "UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation",
+      "url": "http://arxiv.org/abs/2612.23979v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T08:11:45+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.583915+00:00",
+      "brief": "Authors: Zihao Wang, Xinlei Xu, Shutong Liu, Ruizhe Liu et al. | Abstract: Effective visuotactile manipulation requires.",
+      "curated": true
+    },
+    {
+      "id": "19a0893deca5def3",
+      "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+      "url": "http://arxiv.org/abs/2612.23741v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T05:06:16+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.584064+00:00",
+      "brief": "Authors: Yongxin Zhang, Xiaodong Ma, Shuai Song, Yipeng Liu et al. | Abstract: We present Lumo-2-PT (PT stands for post-",
+      "curated": false
+    },
+    {
+      "id": "7e89cf19457d130a",
+      "title": "$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+      "url": "http://arxiv.org/abs/2612.23701v1",
+      "sources": [
+        "arXiv 触觉传感与反馈"
+      ],
+      "source_name": "arXiv 触觉传感与反馈",
+      "category": "tactile_research",
+      "published_at": "2026-12-15T04:15:52+00:00",
+      "first_seen_at": "2026-12-16T23:30:53.584182+00:00",
+      "brief": "Authors: Zerong Guan, Xuhua Song, Duo Liu, Erxin Guo et al. | Abstract: Humanoid loco-manipulation requires a robot to p",
+      "curated": false
+    },
+    {
+      "id": "c38f46698018d317",
+      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+      "sources": [
+        "IEEE Spectrum 机器人前沿"
+      ],
+      "source_name": "IEEE Spectrum 机器人前沿",
+      "category": "tactile_research",
+      "published_at": "2026-12-16T15:00:02+00:00",
+      "first_seen_at": "2026-12-16T23:30:54.033406+00:00",
+      "brief": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that.",
+      "curated": false
+    },
+    {
+      "id": "35db78808647f995",
+      "title": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651081103&sn=131163c4ff76babb58fc6d7121ad76ba",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-16T13:43:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:54.382126+00:00",
+      "brief": "直接取出递归骨干里现成的 CLS token 隐状态，在中间检查点做 PCA 和二均值聚类（K-means），把隐空间划成「成功富集区」和「失败富集区」。",
+      "curated": false
+    },
+    {
+      "id": "152bf118d4867c1c",
+      "title": "Anthropic内部曝光：5300名员工，4.3万个Agent，AI工作时长暴增500倍",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651081103&sn=1b67ebd1fc90ac938ca1f70d485afd06",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-16T13:43:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:54.385346+00:00",
+      "brief": "机器之心 2026-12-16 21:43 上海 AI 时代，一个人就是一支队伍。 机器之心编辑部 AI 时代，「 一个 人就是 一支队伍 」不再是夸张。 一个人能指挥多少个 Agent？在 Anthropic，这个问题的答案可能是「 10",
+      "curated": true
+    },
+    {
+      "id": "a76432c481165eef",
+      "title": "火山引擎亮出Managed Agents！一个API搞定Agent托管",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651081103&sn=e8fb054b654d0b4080d73bd880194be8",
+      "sources": [
+        "机器之心"
+      ],
+      "source_name": "机器之心",
+      "category": "tactile_research",
+      "published_at": "2026-12-16T13:43:00+00:00",
+      "first_seen_at": "2026-12-16T23:30:54.389159+00:00",
+      "brief": "原创 关注Agent的 2026-12-16 21:43 上海 大模型时代的云生意，在Agent身上再做一遍。 编辑｜杜伟 「 一家企业，一天竟然要调用 200 多万个 Agent。 」 这是机器之心在几天前的一次采访中从火山引擎了解到的一",
+      "curated": false
+    },
+    {
+      "id": "70cb6d8f1830d086",
+      "title": "研究团队给AI设了个陷阱，它真跑进去打了两个小时游戏",
+      "url": "https://36kr.com/p/4114823171413888",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.313944+00:00",
+      "brief": "研究团队给AI设了个陷阱，它真跑进去打了两个小时游戏",
+      "curated": false
+    },
+    {
+      "id": "193f2407191a6ccc",
+      "title": "90后集体掌权AI，大厂的老人们也该挪挪位子了",
+      "url": "https://36kr.com/p/4114803421021702",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.313976+00:00",
+      "brief": "90后集体掌权AI，大厂的老人们也该挪挪位子了",
+      "curated": false
+    },
+    {
+      "id": "b451f3b2e39761bf",
+      "title": "Anthropic阿莫迪：AI刹车限速，盖茨：+1",
+      "url": "https://36kr.com/p/4114775892346376",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.313992+00:00",
+      "brief": "Anthropic阿莫迪：AI刹车限速，盖茨：+1",
+      "curated": false
+    },
+    {
+      "id": "fcac785c509d53cd",
+      "title": "AI电商这几年，到底有没有让商家真正变好？",
+      "url": "https://36kr.com/p/4114735752566657",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314004+00:00",
+      "brief": "AI电商这几年，到底有没有让商家真正变好？",
+      "curated": false
+    },
+    {
+      "id": "1750243b2152da0e",
+      "title": "看够了技术精英们的暴论。",
+      "url": "https://36kr.com/p/4114755505063428",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314016+00:00",
+      "brief": "看够了技术精英们的暴论。",
+      "curated": false
+    },
+    {
+      "id": "8916911369212ad5",
+      "title": "当 OpenAI 用月付最高 $500 的 Skydive 引爆“实时电脑操作”讨论，来自中国的具身交互公司 CyboPal 旗下 CyboPal Lab 紧随推出实验性实时操作助手 PauliBot——面向全球开启免费邀请制内测，走向开源，不仅能秒级响应真实桌面任务，还能用同一句话让机械臂把屏幕抬到你眼前。",
+      "url": "https://36kr.com/p/4114607440856580",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314027+00:00",
+      "brief": "当 OpenAI 用月付最高 $500 的 Skydive 引爆“实时电脑操作”讨论，来自中国的具身交互公司 CyboPal 旗下 CyboPal Lab 紧随推出实验性实时操作助手 PauliBot——面向全球开启免费邀请制内测，走向开源",
+      "curated": false
+    },
+    {
+      "id": "aefc064a1c57dc66",
+      "title": "AI江湖变天：下场的CEO、集权的90后与重划的战区",
+      "url": "https://36kr.com/p/4114738650400516",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314039+00:00",
+      "brief": "AI江湖变天：下场的CEO、集权的90后与重划的战区",
+      "curated": false
+    },
+    {
+      "id": "429d6afb3b8a87f3",
+      "title": "让九款个人 AI 助理管理一个月日常生活，谁最靠谱？",
+      "url": "https://36kr.com/p/4114720336856583",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314050+00:00",
+      "brief": "让九款个人 AI 助理管理一个月日常生活，谁最靠谱？",
+      "curated": false
+    },
+    {
+      "id": "5ea2f66e10314b98",
+      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款：让Claude和Codex同台组队写代码",
+      "url": "https://36kr.com/p/4114596138010112",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314061+00:00",
+      "brief": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款：让Claude和Codex同台组队写代码",
+      "curated": false
+    },
+    {
+      "id": "33218e302449a253",
+      "title": "炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI",
+      "url": "https://36kr.com/p/4114520898520580",
+      "sources": [
+        "36氪·8点1氪早报",
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314073+00:00",
+      "brief": "炸场的Skydive，两位中国学生三年前就想到了？还有个加入了OpenAI",
+      "curated": false
+    },
+    {
+      "id": "24f316dfd60d76d2",
+      "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "url": "https://36kr.com/p/4114596027729414",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314084+00:00",
+      "brief": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+      "curated": false
+    },
+    {
+      "id": "187bc2f2c6d6d651",
+      "title": "很快的Skydive，和昂贵的“AI速度”",
+      "url": "https://36kr.com/p/4114574706067201",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314094+00:00",
+      "brief": "很快的Skydive，和昂贵的“AI速度”",
+      "curated": false
+    },
+    {
+      "id": "7fdd1caf0d13fcae",
+      "title": "当规则的发展未能跟上技术的脚步，制度的细节与责任的边界依然需要被讨论。",
+      "url": "https://36kr.com/p/4114597858526984",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314105+00:00",
+      "brief": "当规则的发展未能跟上技术的脚步，制度的细节与责任的边界依然需要被讨论。",
+      "curated": false
+    },
+    {
+      "id": "94d5bac7297eaec5",
+      "title": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+      "url": "https://36kr.com/p/4114581493515783",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314117+00:00",
+      "brief": "豆包工作DAU超过1200万，它解了企业Agent极难的一道题",
+      "curated": false
+    },
+    {
+      "id": "97e6fea673d9b4b6",
+      "title": "同一个模型，为什么你的Agent就是干不过别人？",
+      "url": "https://36kr.com/p/4114374566823683",
+      "sources": [
+        "36氪·8点1氪早报"
+      ],
+      "source_name": "36氪·8点1氪早报",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.314128+00:00",
+      "brief": "同一个模型，为什么你的Agent就是干不过别人？",
+      "curated": false
+    },
+    {
+      "id": "892403d528f07c4f",
+      "title": "8点1氪丨巴菲特把员工写进遗嘱，每人至少10万美元；新国标充电宝部分售价达400元；三只羊电商公司拟注销",
+      "url": "https://36kr.com/p/4114152385136134",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562002+00:00",
+      "brief": "8点1氪丨巴菲特把员工写进遗嘱，每人至少10万美元；新国标充电宝部分售价达400元；三只羊电商公司拟注销",
+      "curated": false
+    },
+    {
+      "id": "7d03a0d5d5e4f24f",
+      "title": "全人类，正在严肃进入「睡大觉时代」",
+      "url": "https://36kr.com/p/4114205238298369",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562031+00:00",
+      "brief": "全人类，正在严肃进入「睡大觉时代」",
+      "curated": false
+    },
+    {
+      "id": "6c84ab199024287c",
+      "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "url": "https://36kr.com/p/4114073028626177",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562046+00:00",
+      "brief": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+      "curated": false
+    },
+    {
+      "id": "1aec48fb3cd04722",
+      "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+      "url": "https://36kr.com/p/4114212328785665",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562058+00:00",
+      "brief": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+      "curated": false
+    },
+    {
+      "id": "c66a6600f5718d0f",
+      "title": "看了SkyDive，我发现人类对6.3 Astra的开发不足1%",
+      "url": "https://36kr.com/p/4113471639799298",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562071+00:00",
+      "brief": "看了SkyDive，我发现人类对6.3 Astra的开发不足1%",
+      "curated": false
+    },
+    {
+      "id": "c812740df0ba777e",
+      "title": "将同行的进步纳入自己的商业回报里。",
+      "url": "https://36kr.com/p/4113471893751305",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562084+00:00",
+      "brief": "将同行的进步纳入自己的商业回报里。",
+      "curated": false
+    },
+    {
+      "id": "c3f30e268fd74182",
+      "title": "挖到一座冷门避寒小城！均温20℃，物价超低，躺平逛吃太舒服了",
+      "url": "https://36kr.com/p/4114333287368450",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562096+00:00",
+      "brief": "挖到一座冷门避寒小城！均温20℃，物价超低，躺平逛吃太舒服了",
+      "curated": false
+    },
+    {
+      "id": "1b0b7665bbe96280",
+      "title": "《复联 5》口碑出炉，看电影前你需要知道这些",
+      "url": "https://36kr.com/p/4114398903682819",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562108+00:00",
+      "brief": "《复联 5》口碑出炉，看电影前你需要知道这些",
+      "curated": false
+    },
+    {
+      "id": "1fb47037d7c74dbe",
+      "title": "一群苹果旧部，把Skydive 做成了Siri梦想中的样子",
+      "url": "https://36kr.com/p/4113462178912129",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562119+00:00",
+      "brief": "一群苹果旧部，把Skydive 做成了Siri梦想中的样子",
+      "curated": false
+    },
+    {
+      "id": "f3febdbb99b28608",
+      "title": "对抗“脑腐”：用深度阅读来修复被碎片化信息伤害的大脑",
+      "url": "https://36kr.com/p/4078846907683975",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562163+00:00",
+      "brief": "对抗“脑腐”：用深度阅读来修复被碎片化信息伤害的大脑",
+      "curated": false
+    },
+    {
+      "id": "346701019b1a86d0",
+      "title": "估值暴涨7900%，23岁亿万富豪摊上事了",
+      "url": "https://36kr.com/p/4113145124095745",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562174+00:00",
+      "brief": "估值暴涨7900%，23岁亿万富豪摊上事了",
+      "curated": false
+    },
+    {
+      "id": "605505bc190ccdb8",
+      "title": "真正能提升幸福感的消费是买时间——前提是你知道怎么用。",
+      "url": "https://36kr.com/p/4079045764174979",
+      "sources": [
+        "36氪 24小时热榜"
+      ],
+      "source_name": "36氪 24小时热榜",
+      "category": "tech_news",
+      "published_at": "",
+      "first_seen_at": "2026-12-16T23:31:14.562186+00:00",
+      "brief": "真正能提升幸福感的消费是买时间——前提是你知道怎么用。",
+      "curated": false
+    },
+    {
+      "id": "dbfda045704731f6",
+      "title": "iOS版微信小微AI助手已支持手动开启，字节CEO称视频生成Token占比1.4%，OpenAI自研芯片交答卷，大众谈判破裂，这是今天的其他大新闻！",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=6&mid=2654715136&sn=f86b1156954de6d19d502796c7f8e1dd",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.665828+00:00",
+      "brief": "小黑胖 2026-12-17 00:00 浙江 今天是 12 月 16 日，农历冬月初八。 今天是 12 月 16 日 农历冬月初八 微信新搞了个 “ 声音清晰度增强 ” 功能 说是能通过智能算法 对听障用户 难以听清的频率 进行自动增强.",
+      "curated": false
+    },
+    {
+      "id": "e961871f1f0c4fa6",
+      "title": "聊一聊：你用过最顺手的手机是哪部？",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=5&mid=2654715136&sn=b2bffee6c42e147820caed0756eb5b86",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.666173+00:00",
+      "brief": "聊一聊 2026-12-17 00:00 浙江 跳转微信打开",
+      "curated": false
+    },
+    {
+      "id": "828afd582165fea3",
+      "title": "今日最佳：捡到一群大学生。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=4&mid=2654715136&sn=f08410075aa58b986426184a951fb2cd",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.666592+00:00",
+      "brief": "今日最佳 2026-12-17 00:00 浙江 大学生意识太差了，万一小孩是人贩子呢？ 来源抖音：@野生小帅 大学生意识太差了，万一小孩是人贩子呢？ 跳转微信打开",
+      "curated": false
+    },
+    {
+      "id": "dfa249446c63ec90",
+      "title": "美国打算彻底禁掉中国车，这次真的有点离谱了。。。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=3&mid=2654715136&sn=9adfadae5e145e9b8f082dfbd6d8d430",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.669663+00:00",
+      "brief": "原创 脖子哥 2026-12-17 00:00 浙江 美国众议院全票通过封杀中国汽车？ 上周三，美国众议院难得一点拉扯没有，畅通无阻地通过了《2026 年联网车辆安全法案》。 只要接下来参议院通过，总统再签个字，这就会成为第一部真正针对中国",
+      "curated": false
+    },
+    {
+      "id": "d8bafb91d6d092cf",
+      "title": "中国创新药企，把欧美巨头们卷到怀疑人生了。。。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=2&mid=2654715136&sn=4a9e48d935e31d59ec2491c2e2754b80",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.673288+00:00",
+      "brief": "原创 差评君 2026-12-17 00:00 浙江 “制药行业正在迎来属于自己的 DeepSeek 时刻。” “十年后，美国市场上的许多新药，可能都会来自中国实验室。” 差友们可能想不到，这两句话并不是出自国内媒体的报道，而是出自《华尔街",
+      "curated": false
+    },
+    {
+      "id": "7c3e292a5468b22e",
+      "title": "字节又出了新模型？这次你甚至可以实时探索。",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654715136&sn=09d5a8426578f1f1da94a0dfab75aaee",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.676481+00:00",
+      "brief": "原创 差评君 2026-12-17 00:00 浙江 打开了新世界的大门。 有时候差评君觉得，咱们这代人可能真的没白活。 上学的时候看《 头号玩家 》，觉得有生之年要是能进去玩一把，这辈子也算是值了。 长大以后发现，按照现在 AI 的发展速",
+      "curated": false
+    },
+    {
+      "id": "1ae67ff38b516cac",
+      "title": "MUST 提名图鉴｜新能源SUV & 新能源轿车",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654714909&sn=289025fdbe7dc2ca787b07f185d4c9ab",
+      "sources": [
+        "差评君"
+      ],
+      "source_name": "差评君",
+      "category": "tech_news",
+      "published_at": "2026-12-16T07:00:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.676933+00:00",
+      "brief": "从空间、续航到智能体验，新能源SUV不断拓展家庭出行与多元用车场景。MUST年度新能源SUV共收录4款提名产品。 从设计、性能到驾乘体验，新能源轿车持续探索电动时代的出行新可能。MUST年度新能源轿车共收录4款提名产品。 你心中的年度新能源",
+      "curated": false
+    },
+    {
+      "id": "ba8f07e37775ae6d",
+      "title": "从分发流量到组织智能，字节跳动的下一次进化",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119227&sn=519a86b31c07d03483d1f72b3bc4e4a2",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-16T13:45:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.821521+00:00",
+      "brief": "火山引擎，正在成为字节跳动对未来自身核心价值的那个「新设计」。",
+      "curated": false
+    },
+    {
+      "id": "bdd6ac8653576bc4",
+      "title": "从 45 秒到 4K，阿里云看到了 AI 影视的下一个机会",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119214&sn=6c2cc2fdfd81674525b5b6a7d3d0009d",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-16T12:13:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.821702+00:00",
+      "brief": "影像制作的成本曲线，正在被 AI 重写。当一支 4K 商业片的花费压进千元，精品化不再取决于预算，而取决于创作者的想象力。",
+      "curated": false
+    },
+    {
+      "id": "46eba5a638d5e6b2",
+      "title": "AI 硬件的「013」法则：零短板、一个期望属性、三个魅力属性",
+      "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119189&sn=fe23a85248006d9a9348034373b814d9",
+      "sources": [
+        "极客公园"
+      ],
+      "source_name": "极客公园",
+      "category": "tech_news",
+      "published_at": "2026-12-16T05:13:00+00:00",
+      "first_seen_at": "2026-12-16T23:31:14.821921+00:00",
+      "brief": "当 AI 以月为单位进化，硬件创业者如何做好 18 个月后的产品？",
+      "curated": false
+    },
+    {
+      "id": "a39bed311d9ffd0c",
+      "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+      "url": "https://www.ifanr.com/1702019",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-16T22:55:08+00:00",
+      "first_seen_at": "2026-12-16T23:31:15.872506+00:00",
+      "brief": "当「强到不能公开」成为 AI 厂商的新营销话术 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "61937dc8ca9da852",
+      "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+      "url": "https://www.ifanr.com/1701988",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-16T13:50:15+00:00",
+      "first_seen_at": "2026-12-16T23:31:15.872663+00:00",
+      "brief": "你今日睇咗未？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "62b649098f51245f",
+      "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+      "url": "https://www.ifanr.com/1701064",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-16T09:31:35+00:00",
+      "first_seen_at": "2026-12-16T23:31:15.872803+00:00",
+      "brief": "AI 时代需要一朵安全云 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "2384e209cd395779",
+      "title": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+      "url": "https://www.ifanr.com/1701883",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-16T06:16:54+00:00",
+      "first_seen_at": "2026-12-16T23:31:15.872931+00:00",
+      "brief": "依旧是视频生成 Top 1 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "curated": false
+    },
+    {
+      "id": "d484f9af63d4eea1",
+      "title": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+      "url": "https://www.ifanr.com/1701805",
+      "sources": [
+        "爱范儿"
+      ],
+      "source_name": "爱范儿",
+      "category": "tech_news",
+      "published_at": "2026-12-16T00:18:55+00:00",
+      "first_seen_at": "2026-12-16T23:31:15.873091+00:00",
+      "brief": "· DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常 · 国行 Switch 将于 12 月 31 日停止维修 · 问界新 M7 上市，增程版 28.98 万元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr",
+      "curated": false
+    }
+  ],
+  "updated_at": "2026-12-16T23:31:21.421687+00:00",
+  "push_status": "none"
+}
