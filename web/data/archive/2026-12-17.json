@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "generated_at": "2026-12-16T23:31:21.421687+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "Anthropic与亚马逊推进Agent管理及代码验证，前沿触觉与密码学迎突破",
   "editor_note": "今日重点关注Anthropic的大规模Agent工程化实践、上交大开源的Agent评测对齐工具，以及密码学与触觉传感前沿。已严格过滤保研卖课引流、营销软文及纯宏观杂音。",
@@ -1839,6 +1839,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-16T23:31:30.485408+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-16T23:31:32.517706+00:00",
+  "push_status": "sent"
 }
