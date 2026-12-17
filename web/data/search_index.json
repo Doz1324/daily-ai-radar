@@ -1,7 +1,143 @@
 {
-  "updated_at": "2026-12-16T23:31:32.522953+00:00",
+  "updated_at": "2026-12-17T23:31:19.828446+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "1ee30c88d8b50fa9",
+      "date": "2026-12-18",
+      "category": "competitions_and_baoyan",
+      "tag": "竞赛动态",
+      "title": "60万奖金！OPC能力大赛新增FDE揭榜赛道",
+      "summary": "由商汤小浣熊与上咨集团联合主办的OPC（一人全栈能力）挑战赛新增FDE赛道，将企业经营真实任务交给AI求解。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731759&sn=c4736800f77d7148b7567a313ddf0677"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "4b4bc0da1179f62f",
+      "date": "2026-12-18",
+      "category": "tools_and_ai",
+      "tag": "科研提效工具",
+      "title": "Anthropic 推出 Claude Conjectures 资助计划",
+      "summary": "Anthropic开放由智能体从DNA等数据中挖掘出的数万个候选猜想，并提供最高1亿美元资助科学家进行实验验证。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6"
+        },
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "d2c5683a0005f254",
+      "date": "2026-12-18",
+      "category": "tools_and_ai",
+      "tag": "开源大模型",
+      "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版",
+      "summary": "Mistral与NVIDIA合作推出Mistral 5家族，其中Nano可在单张NVIDIA Hopper GPU上高效运行。",
+      "sources": [
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "25d4946375f170d4",
+      "date": "2026-12-18",
+      "category": "tactile_research",
+      "tag": "触觉感知算法",
+      "title": "Efficient Graph-based Tactile Processing with Canonical Marker Coding",
+      "summary": "针对标记视触觉传感器（marker-VBTS），提出基于图神经网络的高效处理方法，消除了对实时网格生成的依赖。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.26967v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "385580bd9c5a42e0",
+      "date": "2026-12-18",
+      "category": "tactile_research",
+      "tag": "灵巧手触觉",
+      "title": "DextraVerse: 具身智能双臂灵巧操作统一研究平台",
+      "summary": "提出DextraVerse平台，旨在整合碎片化的硬件、传感模态与学习算法，赋能触觉丰富的双臂灵巧操作。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.25982v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "0334186115a0498a",
+      "date": "2026-12-18",
+      "category": "tactile_research",
+      "tag": "触觉传感反馈",
+      "title": "基于Stribeck接触的微滑移与抓取失败分离方法",
+      "summary": "研究指尖触觉传感器在抓取成功时与失败前的微滑移区别，通过多夹爪仿真评估交叉夹爪FiLM触觉-腕力融合方案。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.25707v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "fa68c2803c8f427e",
+      "date": "2026-12-18",
+      "category": "tech_news",
+      "tag": "空间智能",
+      "title": "清华等团队荣获 SIGGRAPH Asia 2026 稀疏视角挑战赛冠军",
+      "summary": "清华大学灵境智能交叉创新群体联合京东、凌云光在VVC26挑战赛中夺冠，实现仅用6台相机的高质量三维动态重建。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651081201&sn=2cca0ef0a732a635b178ab59dafea7b7"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "243168db2b249965",
+      "date": "2026-12-18",
+      "category": "tech_news",
+      "tag": "科技商业",
+      "title": "美国参议院与调查报告披露Nvidia先进芯片走私管道",
+      "summary": "参议院要求Nvidia高管就芯片走私作证，相关报告揭露了通过空壳公司经台湾周边网络向中国走私 Blackwell 芯片的管道。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "2d3778b67def12cd",
       "date": "2026-12-17",
