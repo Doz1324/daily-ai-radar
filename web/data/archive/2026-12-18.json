@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "generated_at": "2026-12-17T23:31:19.685460+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "清华等斩获SIGGRAPH Asia挑战赛冠军，Anthropic发布Claude Conjectures",
   "editor_note": "今日重点关注触觉与视觉交叉的具身智能前沿、清华团队在稀疏视角3D重建挑战赛夺冠，以及Anthropic推进AI猜想验证的项目。过滤了多条商业广告引流、手机壳盲盒及宏观情绪播报。",
@@ -1613,6 +1613,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-17T23:31:30.000469+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-17T23:31:32.244313+00:00",
+  "push_status": "sent"
 }
