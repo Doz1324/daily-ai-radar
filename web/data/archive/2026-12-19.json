@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "generated_at": "2026-12-18T23:33:09.981931+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "DeepSeek (deepseek-chat)",
   "headline": "ViViTac多模态夹爪与Gemini Helium全球推送",
   "editor_note": "今日重点看触觉课题组相关的 ViViTac 多模态夹爪与 Gemini Helium 全球推送；已过滤招聘广告、商业推广、音乐影视推荐及无实质干货的标题党。",
@@ -2059,6 +2059,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-18T23:33:18.662421+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-18T23:33:21.390818+00:00",
+  "push_status": "sent"
 }
