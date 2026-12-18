@@ -1,7 +1,270 @@
 {
-  "updated_at": "2026-12-17T23:31:32.248781+00:00",
+  "updated_at": "2026-12-18T23:33:09.987902+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "d5f66f509930544b",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "AI工具",
+      "title": "Gemini Helium 全球推送并成为 Gemini Agent 默认模型",
+      "summary": "Google 宣布 Gemini Helium 向全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API；同时新模型配备 minimal thinking level，成为 Gemini agent 默认模型。",
+      "sources": [
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "573af9bb6f8b0c4c",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "效率方法",
+      "title": "Claude Code 本地规划加云端执行混合工作流",
+      "summary": "Anthropic 员工分享 Claude Code 使用循环：本地做规划并提交推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a8a92b7dba3b0b86",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "AI工具",
+      "title": "DeepSeek Harness 生态精选 8 个实用插件",
+      "summary": "Datawhale 梳理 DeepSeek Harness 开源 Agent 执行框架的社区插件生态，主仓库 GitHub 星标约 29.5 万，awesome-dsh-plugin 收录插件超 8200 个。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731772&sn=1fe7f223fffd4dad1561467d49e4aabe"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "ba2f65fec6168e7a",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "开源工具",
+      "title": "google-gemini/gemini-skills：Gemini API 技能库",
+      "summary": "Google 开源 Gemini API、SDK 与模型/Agent 交互的技能库，帮助模型跟上快速变化的开发库与 API。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8c6014a36ca90e3f",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "开源工具",
+      "title": "obra/superpowers：面向编码 Agent 的技能框架与方法论",
+      "summary": "Superpowers 是一套面向编码 Agent 的软件开发方法论，基于可组合技能与初始指令，确保 Agent 按流程使用技能。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "529574b1cc191285",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "模型动态",
+      "title": "GPT-6.3 Astra (Medium) 在 Arena 限时开放 Direct Mode",
+      "summary": "Arena 宣布用户可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT），此后仍在 Battle 和 Agent Mode 提供。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "5e5a5579885a31f4",
+      "date": "2026-12-19",
+      "category": "tools_and_ai",
+      "tag": "效率工具",
+      "title": "Lokey：主打离线与原生手感的 iOS 中文输入法",
+      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在还原原生键盘手感的同时支持自定义词库、本地纠错和多种拼音输入方案。",
+      "sources": [
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/post/119798"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "b54b2acf863cd85d",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "触觉传感",
+      "title": "ViViTac：融合视觉、振动与触觉的铰链工具操作夹爪",
+      "summary": "ViViTac 是一种线性驱动多模态夹爪，通过柔顺力控驱动剪刀、钳子等无固定铰链工具，同时追踪工具几何、杠杆臂与行程进度。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.28134v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "4d9811a61865818f",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "触觉反馈",
+      "title": "可穿戴心跳同步触觉设备对心理健康的影响",
+      "summary": "研究通过可穿戴心跳同步触觉设备增强内感受信号，检验放大身体信号是否能因果性改善心理健康。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.27892v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "bf13335a34ae602d",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "机器人学习",
+      "title": "EgoCraft：将人类第一视角经验转化为机器人技能",
+      "summary": "EgoCraft 利用大规模第一视角人类视频学习操作技能，解决其缺少可靠动作标签、视觉视角与末端执行器差异的问题。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.29351v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "dd4a12b0f7fe8347",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "仿真基准",
+      "title": "ToyBlocks：可扩展、可控的机器人操作仿真框架",
+      "summary": "ToyBlocks 提供仿真框架，可独立变化相机视角、物体布局与任务结构，用于评估机器人基础模型的泛化与失败原因。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.27334v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "e9ad271a4d2e0f63",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "数据采集",
+      "title": "Imitative Autonomous Play：为机器人世界模型采集数据",
+      "summary": "研究提出模仿式自主玩耍数据采集方法，为机器人世界模型提供更丰富的动力学训练数据。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.29261v1"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "0c303bf34230c26a",
+      "date": "2026-12-19",
+      "category": "tactile_research",
+      "tag": "机器人导航",
+      "title": "RAC-Nav：动态人群中的社交机器人导航基准",
+      "summary": "RAC-Nav 提出 Reach、Avoid、Comply 三目标闭环基准 RAC-NavBench 与实时安全 harness，评估机器人在人群中的导航。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.28726v1"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "03d500db30683cf7",
+      "date": "2026-12-19",
+      "category": "tech_news",
+      "tag": "标准动态",
+      "title": "《机器人产品标识码》国家标准发布，2027 年 2 月实施",
+      "summary": "国家市场监督管理总局、国家标准化管理委员会发布推荐性国家标准《机器人产品标识码》（GB/T 48541-2026），将于 2027 年 2 月 1 日起实施。",
+      "sources": [
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4116971585914889"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "a49a5fc1be93d1bf",
+      "date": "2026-12-19",
+      "category": "tech_news",
+      "tag": "材料前沿",
+      "title": "0℃ 超导：富氢化合物超导转变温度推至 270K",
+      "summary": "吉林大学等团队在 Nature 连发三篇论文，将高压富氢化合物超导转变温度推至 270K（0℃），打破 LaH10 保持的约 250K 纪录，并有独立实验验证。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247971157&sn=3661b7166f0c43949af7ddf5c5072289"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "d9ef44db10126b85",
+      "date": "2026-12-19",
+      "category": "tech_news",
+      "tag": "芯片动态",
+      "title": "地平线发布征程 7P 智驾芯片，HSD 冲击千公里一次接管",
+      "summary": "地平线公布新一代旗舰智驾芯片征程 7P，并称下一代 HSD 目标冲击千公里一次接管。",
+      "sources": [
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1702630"
+        }
+      ],
+      "importance": 2
+    },
+    {
+      "id": "ab6291d0d99f3fa3",
+      "date": "2026-12-19",
+      "category": "tech_news",
+      "tag": "科技商业",
+      "title": "欧盟重罚 TikTok 137 亿元，苹果收紧账号地区限制",
+      "summary": "欧盟对 TikTok 开出 137 亿元罚单，TikTok 将上诉；苹果收紧中国大陆 Apple 账户限制；谷歌推出 Gemini Live 1 与 Gemini Live Duplex 1 实时语音模型。",
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119370&sn=a1605c8788c0bc23f15c12dce2ef7000"
+        }
+      ],
+      "importance": 2
+    },
     {
       "id": "1ee30c88d8b50fa9",
       "date": "2026-12-18",
