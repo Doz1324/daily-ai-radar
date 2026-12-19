@@ -571,8 +571,10 @@ def collect_twitter_api(
     max_items: int,
     max_chars: int,
 ) -> tuple[list[RawItem], int]:
-    """通过 TwitterAPI.io 拉取白名单博主的原创干货推文。"""
-    api_key = os.getenv("TWITTER_API_IO_KEY", "").strip()
+    """拉取白名单博主的原创推文，每轮只请求一页。"""
+    blipbird_key = os.getenv("BLIPBIRD_API_KEY", "").strip()
+    api_key = blipbird_key or os.getenv("TWITTER_API_IO_KEY", "").strip()
+    host = "api.blipbird.com" if blipbird_key else "api.twitterapi.io"
     accounts = src.get("accounts", [])
     if not api_key or not accounts:
         return [], 0
@@ -581,13 +583,19 @@ def collect_twitter_api(
     query = f"({from_clause}) -is:retweet -is:reply"
 
     resp = requests.get(
-        "https://api.twitterapi.io/twitter/tweet/advanced_search",
+        f"https://{host}/twitter/tweet/advanced_search",
         params={"query": query, "queryType": "Latest"},
         headers={"X-API-Key": api_key, "User-Agent": USER_AGENT},
         timeout=20,
+        allow_redirects=False,
     )
     resp.raise_for_status()
-    tweets = resp.json().get("tweets", [])
+    if resp.is_redirect:
+        raise ValueError("X 搜索返回重定向")
+    payload = resp.json()
+    if not isinstance(payload, dict) or payload.get("status") == "error" or not isinstance(payload.get("tweets"), list):
+        raise ValueError("X 搜索结果异常")
+    tweets = payload["tweets"]
 
     items: list[RawItem] = []
     for tw in tweets:
