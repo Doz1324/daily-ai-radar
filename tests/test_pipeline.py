@@ -619,5 +619,41 @@ echo 200
             self.assertIn("HTTP 200，线上归档与本轮发布一致" if not rc else "线上归档核验超时", result.stdout)
 
 
+class CuratedXTest(unittest.TestCase):
+    def collect(self):
+        source = {"accounts": ["@alice"], "category": TOOLS, "id": "x_curated_builders"}
+        return collectors.collect_twitter_api(source, datetime(2026, 1, 1, tzinfo=timezone.utc), 1, 40)
+
+    @patch.dict(os.environ, {"BLIPBIRD_API_KEY": " new ", "TWITTER_API_IO_KEY": "old"})
+    def test_search_uses_one_page_and_separate_key(self):
+        tweet = {"author": {"userName": "alice"}, "id": "17", "text": "original post " * 4}
+        body = {"tweets": [tweet], "has_next_page": True, "next_cursor": "more"}
+        with patch.object(requests, "get", return_value=response(body)) as get:
+            items, _ = self.collect()
+        self.assertEqual(items[0].url, "https://x.com/alice/status/17")
+        get.assert_called_once()
+        self.assertEqual(get.call_args.args[0], "https://api.blipbird.com/twitter/tweet/advanced_search")
+        self.assertEqual(get.call_args.kwargs["headers"]["X-API-Key"], "new")
+        self.assertFalse(get.call_args.kwargs["allow_redirects"])
+        self.assertIn("from:alice", get.call_args.kwargs["params"]["query"])
+
+    @patch.dict(os.environ, {"BLIPBIRD_API_KEY": " ", "TWITTER_API_IO_KEY": "old"})
+    def test_legacy_410_does_not_switch_hosts(self):
+        with patch.object(requests, "get", return_value=response({}, 410)) as get:
+            with self.assertRaises(requests.HTTPError):
+                self.collect()
+        get.assert_called_once()
+        self.assertIn("api.twitterapi.io/", get.call_args.args[0])
+
+    @patch.dict(os.environ, {}, clear=True)
+    def test_unconfigured_and_failed_are_distinct(self):
+        with patch.object(requests, "get", return_value=response({"status": "error", "tweets": []})) as get:
+            self.assertEqual(self.collect(), ([], 0))
+            get.assert_not_called()
+            os.environ["BLIPBIRD_API_KEY"] = "fake"
+            with self.assertRaises(ValueError):
+                self.collect()
+
+
 if __name__ == "__main__":
     unittest.main()
