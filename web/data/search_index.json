@@ -1,7 +1,83 @@
 {
-  "updated_at": "2026-12-18T23:33:21.397177+00:00",
+  "updated_at": "2026-12-19T23:31:20.659064+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "a185bcd7122ce3cd",
+      "date": "2026-12-20",
+      "category": "tools_and_ai",
+      "tag": "科研提效技巧",
+      "title": "Grok核心工程师分享Token节省40%的Agent提示词技巧",
+      "summary": "硅谷技术圈与Cursor/Grok Bot核心工程师“土豆姐”分享了一套针对Agent的提示词调优方案，通过剔除不必要的代码注释和Docstrings，大幅减少大模型处理代码库时的Token消耗。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247971238&sn=0315132a0f07f524f4a203f2af1530a2"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e01c98a41c8ce871",
+      "date": "2026-12-20",
+      "category": "tools_and_ai",
+      "tag": "前沿开发工具",
+      "title": "Anthropic开源全新编程语言Rattle",
+      "summary": "Anthropic在GitHub上以Apache 2.0协议悄然开源了一门名为Rattle的编程语言，引发开发者社区对系统级语言演进及AI原生编程语言的广泛讨论。",
+      "sources": [
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4118543804600585"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4118543804600585"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4118320614428935"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4118320614428935"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "30f9c09c3aae8708",
+      "date": "2026-12-20",
+      "category": "tactile_research",
+      "tag": "柔性电子皮肤",
+      "title": "生态设计闭环可回收的柔性压力传感器与电子皮肤平台",
+      "summary": "Nature期刊近期发表了关于生态设计柔性压力传感器的研究，实现了闭环可回收以及数字可追溯的电子皮肤平台构建，兼顾高性能传感与绿色可持续性。",
+      "sources": [
+        {
+          "name": "Nature 传感器与生物传感",
+          "url": "https://www.nature.com/articles/s41467-026-80566-w"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "0cc0648a1addcc75",
+      "date": "2026-12-20",
+      "category": "tech_news",
+      "tag": "大模型动态",
+      "title": "谷歌发布轻量化模型Gemini Helium",
+      "summary": "谷歌于12月中旬迅速推出全新轻量化模型Gemini Helium，进一步加剧了行业在“中杯模型”和极致推理速度上的竞争态势。",
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119481&sn=d9788ddc6081f51b79abd07abd2e8a0b"
+        },
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1702691"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "d5f66f509930544b",
       "date": "2026-12-19",
