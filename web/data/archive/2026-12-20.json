@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "generated_at": "2026-12-19T23:31:20.654562+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "Anthropic开源Rattle编程语言，谷歌发布Helium模型",
   "editor_note": "今日重点关注AI在底层开发与轻量化模型上的新动向（如Anthropic开源Rattle与高效提示词技巧），同时已严格过滤掉商业招聘、自媒体求职软文及与工科科研无关的泛娱乐资讯。",
@@ -1043,6 +1043,6 @@
       "curated": true
     }
   ],
-  "updated_at": "2026-12-19T23:31:31.373028+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-19T23:31:33.426379+00:00",
+  "push_status": "sent"
 }
