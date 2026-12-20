@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "generated_at": "2026-12-20T23:31:12.955169+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "灵巧手触觉行为先验模型发布，Anthropic限制大模型预训练引发争议",
   "editor_note": "今日重点关注灵巧手触觉感知前沿进展与Datawhale AI冬令营报名信息；已严格过滤大盘涨跌播报、商业恰饭软广及泛娱乐营销等噪音。",
@@ -1056,6 +1056,6 @@
       "curated": true
     }
   ],
-  "updated_at": "2026-12-20T23:31:20.837810+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-20T23:31:23.273041+00:00",
+  "push_status": "sent"
 }
