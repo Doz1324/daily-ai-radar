@@ -1,7 +1,94 @@
 {
-  "updated_at": "2026-12-19T23:31:33.429652+00:00",
+  "updated_at": "2026-12-20T23:31:12.960312+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "03ed27810b782893",
+      "date": "2026-12-21",
+      "category": "competitions_and_baoyan",
+      "tag": "竞赛与实训",
+      "title": "Datawhale 2027 AI 冬令营火热报名中",
+      "summary": "Datawhale 发起面向在校学生的线上 AI 实训冬令营，首批合作单位包括 AMD、NVIDIA、浙江大学未来学习中心等，提供项目实践机会及实习证明。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731834&sn=cb2aefa5c6ce148061ef2a934fe4ff53"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3eacb4655aba2497",
+      "date": "2026-12-21",
+      "category": "tools_and_ai",
+      "tag": "高效开发工具",
+      "title": "antirez/ds4：DeepSeek 4 本地推理引擎开源",
+      "summary": "Redis 作者 antirez 开源的 DeepSeek 4 Flash 和 PRO 本地推理引擎 DwarfStar，专为消费级硬件（Metal, CUDA, ROCm）优化。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/antirez/ds4"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6f533ca357b8b9b0",
+      "date": "2026-12-21",
+      "category": "tactile_research",
+      "tag": "触觉与灵巧手",
+      "title": "TacBPM：基于触觉先验的灵巧手姿态控制模型",
+      "summary": "Sharpa Robotics 提出的 TacBPM 模型通过引入触觉引导的行为先验，将 22 维关节动作空间中的复杂接触操作压缩为紧凑的潜空间控制接口，大幅提升了物体抓取与重定向的成功率。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=3&mid=2247971343&sn=f81a97325850b3d2705190cef1db7eec"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "bed0abaca412404e",
+      "date": "2026-12-21",
+      "category": "tech_news",
+      "tag": "行业动态",
+      "title": "Anthropic 限制外部用户利用 Claude 进行大模型预训练研究",
+      "summary": "Anthropic 宣布自下一代 Claude Opus 起，全面禁止外部用户利用其模型开展预训练数据、架构及 Scaling 等方向的研究，引发图灵奖得主杨立昆等人的公开批评。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652750205&sn=36912c094cce58d7806b234c0f2cd04b"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "704aed7112d6a941",
+      "date": "2026-12-21",
+      "category": "tech_news",
+      "tag": "前沿科学",
+      "title": "OpenAI 宣称利用 AI 模型取得数学猜想新进展",
+      "summary": "OpenAI 宣称其内部 AI 模型对千禧年大奖难题 Birch and Swinnerton-Dyer 猜想的弱形式提出解法，并发布了相关证明文档与 Lean 形式化代码。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/boi4fn05liwezqfdwpa68reup"
+        },
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1702743"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "a185bcd7122ce3cd",
       "date": "2026-12-20",
