@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "generated_at": "2026-12-21T23:32:00.163442+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "DeepSeek (deepseek-chat)",
   "headline": "Haptic SLAM统一触觉操作；Claude Opus 5.6研究基准翻倍",
   "editor_note": "今日重点看触觉课题组的两项进展：Haptic SLAM 将触觉感知、规划与控制统一起来，以及 TacMimic 的触觉世界模型；AI 工具方面，Claude Opus 5.6 在未公开研究问题基准上表现突出。已过滤保研卖课、公众号尾部推广、纯情绪玩梗与无实质干货的标题党。",
@@ -1967,6 +1967,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-21T23:32:10.085122+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-21T23:32:12.381313+00:00",
+  "push_status": "sent"
 }

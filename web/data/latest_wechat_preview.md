@@ -1,19 +1,19 @@
-<!-- Summary: 12-21 早报｜精选 5 条 -->
+<!-- Summary: 12-22 早报｜精选 21 条 -->
 
-## 12-21 AI 与科研早报
+## 12-22 AI 与科研早报
 信源在线 21/21
 
-**1. [Sharpa 发布 TacBPM：赋予灵巧手触觉行为先验，显著提升抓取成功率](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=3&mid=2247971343&sn=f81a97325850b3d2705190cef1db7eec)**
-- 发生了什么：提出以触觉信息为条件的行为先验模型 TacBPM，将接触密集型操作压缩为潜空间控制接口。
-- 为什么值得看：高度契合课题组方向，直接解决灵巧手重定向与滑动中的接触中断痛点，值得深入研读。
+**1. [Haptic SLAM：触觉感知规划控制统一](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651081869&sn=8e918c930931ecd219c0eade39d51105)**
+- 发生了什么：T-RO 论文提出 Haptic SLAM，把 SLAM 引入接触操作，统一触觉感知、规划与控制。
+- 为什么值得看：直接对应触觉反馈与灵巧操作课题，可借鉴其内部模型与力觉预测思路。
 
-**2. [Datawhale 2027 AI 冬令营正式开放报名，提供项目实践与实习机会](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731834&sn=cb2aefa5c6ce148061ef2a934fe4ff53)**
-- 发生了什么：Datawhale 联合 AMD、NVIDIA 等企业及高校发起线上开源 AI 实训冬令营。
-- 为什么值得看：大二学生积累项目经验、寻找开源实战和提升工程能力的好机会，全程免费且提供实习证明。
+**2. [TacMimic：触觉世界模型做灵巧手跟踪](http://arxiv.org/abs/2612.30622v1)**
+- 发生了什么：arXiv 提出 TacMimic，用触觉感知世界模型解决灵巧手物体跟踪控制。
+- 为什么值得看：接触丰富场景下的模型强化学习方案，对触觉传感与灵巧手研究有直接启发。
 
-**3. [Anthropic 限制外部用户用 Claude 研究预训练，引发科技界争议](https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv)**
-- 发生了什么：Anthropic 宣布限制外部用户利用下一代 Claude Opus 进行预训练相关研究。
-- 为什么值得看：反映了头部大模型厂商在模型架构与安全封锁上的最新动向，对AI开源和研究生态有深远影响。
+**3. [Claude Opus 5.6 研究基准接近翻倍](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**
+- 发生了什么：Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%，前代为 38.9%。
+- 为什么值得看：了解当前前沿模型在科研推理上的真实能力边界，辅助判断 AI 科研工具可用性。
 
-精选 5 条 · 全网速览 50 条
-[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-21)
+精选 21 条 · 全网速览 94 条
+[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-22)
