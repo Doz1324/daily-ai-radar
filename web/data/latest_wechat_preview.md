@@ -1,19 +1,19 @@
-<!-- Summary: 12-22 早报｜精选 21 条 -->
+<!-- Summary: 12-23 早报｜精选 10 条 -->
 
-## 12-22 AI 与科研早报
+## 12-23 AI 与科研早报
 信源在线 21/21
 
-**1. [Haptic SLAM：触觉感知规划控制统一](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651081869&sn=8e918c930931ecd219c0eade39d51105)**
-- 发生了什么：T-RO 论文提出 Haptic SLAM，把 SLAM 引入接触操作，统一触觉感知、规划与控制。
-- 为什么值得看：直接对应触觉反馈与灵巧操作课题，可借鉴其内部模型与力觉预测思路。
+**1. [Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731928&sn=035f84cfff8bb6b3c8318c126260711a)**
+- 发生了什么：Anthropic 发布新旗舰 Claude 5.6 系列，强化 3D 物理模拟与代码级控制能力。
+- 为什么值得看：具备直接生成机械拆解图与控制脚本能力，但护栏变严且引发部分开发者争议。
 
-**2. [TacMimic：触觉世界模型做灵巧手跟踪](http://arxiv.org/abs/2612.30622v1)**
-- 发生了什么：arXiv 提出 TacMimic，用触觉感知世界模型解决灵巧手物体跟踪控制。
-- 为什么值得看：接触丰富场景下的模型强化学习方案，对触觉传感与灵巧手研究有直接启发。
+**2. [柔性触觉传感器历史依赖性响应模型与少样本标定](http://arxiv.org/abs/2612.35391v1)**
+- 发生了什么：UBC 团队提出共享响应模型，解决柔性触觉传感器受加载历史影响的标定难题。
+- 为什么值得看：直击柔性传感迟滞与批次离散痛点，对课题组提升电容/压阻皮肤标定效率极具参考价值。
 
-**3. [Claude Opus 5.6 研究基准接近翻倍](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**
-- 发生了什么：Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%，前代为 38.9%。
-- 为什么值得看：了解当前前沿模型在科研推理上的真实能力边界，辅助判断 AI 科研工具可用性。
+**3. [Claude Artifacts 正式支持调用摄像头与麦克风构建实时交互](https://aihot.news/items/o0umggin4885g0xlny6v6tli7)**
+- 发生了什么：Anthropic 为 Claude 的 Artifacts 运行环境增加了调用本机摄像头和麦克风的权限接口，支持开发者一键构建动作捕捉、语音交互及声学响应的前端小应用
+- 为什么值得看：解决痛点：免去复杂的本地音视频推流环境搭建，在前端沙箱内快速原型化多模态交互应用
 
-精选 21 条 · 全网速览 94 条
-[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-22)
+精选 10 条 · 全网速览 103 条
+[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-23)
