@@ -1,7 +1,217 @@
 {
-  "updated_at": "2026-12-21T23:32:12.385116+00:00",
+  "updated_at": "2026-12-22T23:32:07.730663+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "0f52b27f774181cb",
+      "date": "2026-12-23",
+      "category": "tools_and_ai",
+      "tag": "开发工具",
+      "title": "Claude Artifacts 正式支持调用摄像头与麦克风构建实时交互",
+      "summary": "Anthropic 为 Claude 的 Artifacts 运行环境增加了调用本机摄像头和麦克风的权限接口，支持开发者一键构建动作捕捉、语音交互及声学响应的前端小应用。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/o0umggin4885g0xlny6v6tli7"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a4d6ba461725508c",
+      "date": "2026-12-23",
+      "category": "tools_and_ai",
+      "tag": "API技巧",
+      "title": "OpenRouter 详解批处理与 Prompt Caching 叠加降本策略",
+      "summary": "OpenRouter 披露了针对大模型 API 批量处理（Batch）与提示词缓存（Prompt Caching）的组合省费机制，可大幅削减大批量离线评估或清洗数据的 Token 成本。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/mjqlt5wvlnw062gh2qn5xq126"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "de044838cf947b19",
+      "date": "2026-12-23",
+      "category": "tools_and_ai",
+      "tag": "开源工具",
+      "title": "NVIDIA 开源大语言模型安全与脆弱性扫描工具 garak",
+      "summary": "NVIDIA 维护的开源红队评估工具 garak 提供了超过 190 种探针，用于全面检测 LLM 系统的幻觉、提示词注入、数据泄漏与恶意越狱漏洞。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/NVIDIA/garak"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "3e5bf4c21d6822ce",
+      "date": "2026-12-23",
+      "category": "tools_and_ai",
+      "tag": "科研工具",
+      "title": "Mistral 发布面向科研群体的 Frontier AI 平台 Mistral Discovery",
+      "summary": "Mistral AI 推出专门针对科学研究人员设计的 Mistral Discovery 平台，旨在将前沿开源模型与工具链引入学术探索与科学发现流程。",
+      "sources": [
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ],
+      "importance": 3
+    },
+    {
+      "id": "8822555880ec63bc",
+      "date": "2026-12-23",
+      "category": "tactile_research",
+      "tag": "柔性传感",
+      "title": "Touch Has Memory: 基于共享响应模型的柔性触觉传感器少样本标定",
+      "summary": "不列颠哥伦比亚大学团队针对柔性触觉传感器在量产与使用中普遍存在的响应漂移及历史加载依赖性（迟滞效应），提出了基于少样本学习的共享物理响应标定方法，大幅简化高精度力估计标定流程。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.35391v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "fc4011b8cbcb1a13",
+      "date": "2026-12-23",
+      "category": "tactile_research",
+      "tag": "灵巧操作",
+      "title": "DexWLA: 面向灵巧操作具身大模型的规模化扩展架构",
+      "summary": "针对视觉-语言模型（VLM）在物理接触操作中计算开销高、容易退化为开环控制的问题，新研究提出了 DexWLA 架构，实现端到端的高频物理交互闭环控制，提升多指灵巧手操作的稳定性与泛化性。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.35449v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "816c7fbfc55a6d2a",
+      "date": "2026-12-23",
+      "category": "tactile_research",
+      "tag": "可穿戴器件",
+      "title": "纺织纤维纱线上液态金属稳固锚定技术用于可穿戴传感",
+      "summary": "发表于 Nature 系列期刊的研究提出了一种将液态金属（Liquid Metal）稳固锚定在纺织纤维纱线上的新工艺，解决了液态金属在柔性织物上易脱落、流动性不可控的难题，为制造耐磨洗的智能电子皮肤提供新途径。",
+      "sources": [
+        {
+          "name": "Nature 传感器与生物传感",
+          "url": "https://www.nature.com/articles/s41467-026-81201-4"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "3514c036acb78bf3",
+      "date": "2026-12-23",
+      "category": "tactile_research",
+      "tag": "灵巧手数据",
+      "title": "东阳光未来实验室开源 400Hz 高频裸手灵巧操作数据集",
+      "summary": "东阳光北京未来实验室公布了新一代灵巧操作数据采集系统，完全摆脱数据手套与外加传感器约束，利用 8 台同步高速相机在 400Hz 采样率下捕获千万帧裸手与物体的高动态交互数据。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247972401&sn=be135ba46f274b4a734c7a427321d371"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "8b92342db5434aae",
+      "date": "2026-12-23",
+      "category": "tech_news",
+      "tag": "大模型动态",
+      "title": "Anthropic 推出 Claude 5.6 旗舰系列，模型物理交互能力大涨但护栏收紧",
+      "summary": "Anthropic 正式推出 Claude Opus 5.6 与 Sonnet 5.6。新模型在空间建模、Blender 操作与复杂机械代码生成上表现亮眼，在第三方 Agent 榜单名列前茅；但社区也反映其安全护栏机制更为严格，引发误拦截争论。",
+      "sources": [
+        {
+          "name": "Datawhale 开源学习与 AI 竞赛",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg%3D%3D&idx=1&mid=2247731928&sn=035f84cfff8bb6b3c8318c126260711a"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652750962&sn=48d4ae75cd66b7677cfddd93ae2897c1"
+        },
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119728&sn=789d9bd89e57622376f99ddadc361261"
+        },
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=2&mid=2651082263&sn=9a53ea67d5187abbe8eded16fea043b7"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4123331972747272"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=3&mid=2652750935&sn=2a4c70265b9b8a8c7bf2b7abbac271b0"
+        },
+        {
+          "name": "极客公园",
+          "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ%3D%3D&idx=1&mid=2653119667&sn=2f1974687d68e07d11951535f78b5b96"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4122560022728963"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4122206271115272"
+        },
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651082263&sn=1c3bc57c41759bba34ce9d6de57ee12b"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=2&mid=2652750935&sn=854adffe08219a5eaae85b12fa4146e7"
+        },
+        {
+          "name": "新智元",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&idx=1&mid=2652750935&sn=3bfb99613b719ca19b5fac2248a76dbc"
+        },
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/post/121210"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4122738762305544"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "30af416d92305993",
+      "date": "2026-12-23",
+      "category": "tech_news",
+      "tag": "国产大模型",
+      "title": "月之暗面推出 Kimi 首款 Flash 低时延模型，对齐行业超低资费",
+      "summary": "月之暗面宣布推出首款 Flash 轻量化低延迟大模型，定位高性价比推理调用，API 定价直接对齐行业低价标准，加速极速响应场景的落地覆盖。",
+      "sources": [
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1703628"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4123280544028552"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "5685e97eef09b169",
       "date": "2026-12-22",
