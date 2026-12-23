@@ -1,7 +1,101 @@
 {
-  "updated_at": "2026-12-22T23:32:20.293369+00:00",
+  "updated_at": "2026-12-23T23:31:25.921039+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "c489e6fb5febf2ab",
+      "date": "2026-12-24",
+      "category": "tools_and_ai",
+      "tag": "开源提效",
+      "title": "阿里巴巴开源 OpenCodeReview：大厂规模验证的混合架构代码评审助手",
+      "summary": "阿里巴巴开源OpenCodeReview，采用“确定性管道+LLM Agent”混合架构，提供精确到行级的代码审查注释，内置企业级多语言安全规则集。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/alibaba/open-code-review"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "f19e3bd023d091ad",
+      "date": "2026-12-24",
+      "category": "tactile_research",
+      "tag": "灵巧手训练",
+      "title": "DexWAM：清华与生数科技让机器人灵巧手复用人类经验",
+      "summary": "针对多指灵巧手关节多、协同难、训练数据匮乏的问题，清华大学与生数科技联合推出DexWAM，将人类丰富操作经验转化为多指训练的有效教材。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651082444&sn=182b3e35393a3ddcdd4e0d89f9a177b4"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "f1dde7cc9af22b2d",
+      "date": "2026-12-24",
+      "category": "tactile_research",
+      "tag": "视触觉替代",
+      "title": "4DTac：将触觉感知转化为3D几何视觉，摆脱实体传感器依赖",
+      "summary": "针对触觉传感器造价高、易损坏且缺乏数据集的痛点，研究团队提出4DTac，通过将触觉建模为3D几何，使机器人策略在无物理触觉传感器情况下预测接触状态。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.36281v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "3411a747c1f844d9",
+      "date": "2026-12-24",
+      "category": "tactile_research",
+      "tag": "触觉表征",
+      "title": "CAFT：基于时间轴接触锚定力的统一触觉编码框架",
+      "summary": "针对不同触觉传感器模态差异大、可测力分量不统一导致的表征复用难题，提出CAFT（Contact-Anchored Force over Time）统一触觉编码方案。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.36765v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "6724e1ac7931fd01",
+      "date": "2026-12-24",
+      "category": "tech_news",
+      "tag": "物理仿真",
+      "title": "英伟达开源物理仿真引擎 Newton 迎来重大升级：引入全新刚柔耦合求解器",
+      "summary": "由英伟达、Google DeepMind等合作开发的物理仿真引擎Newton迎来重大升级，其针对布料、软体形变物体的物理求解器SolverStyle3D提供全新刚体-柔体双向耦合方案。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=1&mid=2247972798&sn=4dec861a9bb8bb4789dcdad38e5ebd4d"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "7fbe638a5ff916bd",
+      "date": "2026-12-24",
+      "category": "tech_news",
+      "tag": "航天科技",
+      "title": "SpaceX星舰实现「一塔双捕」，航天正式告别一次性时代",
+      "summary": "星舰完成一二级全部回收，实现机械臂「一塔双捕」，人类航天全面迈向完全复用时代。",
+      "sources": [
+        {
+          "name": "爱范儿",
+          "url": "https://www.ifanr.com/1703952"
+        },
+        {
+          "name": "36氪 24小时热榜",
+          "url": "https://36kr.com/p/4124077355307271"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "0f52b27f774181cb",
       "date": "2026-12-23",
