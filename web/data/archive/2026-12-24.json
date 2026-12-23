@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "generated_at": "2026-12-23T23:31:25.915987+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "清华DexWAM革新灵巧手训练，4DTac攻克无硬件触觉感知",
   "editor_note": "今日重点关注清华推出的人类经验灵巧手训练方案DexWAM与英伟达物理仿真引擎升级，已过滤掉多篇营销软文及无实质内容的早报水帖。",
@@ -1596,6 +1596,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-23T23:31:35.027531+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-23T23:31:37.548883+00:00",
+  "push_status": "sent"
 }
