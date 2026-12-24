@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "generated_at": "2026-12-24T23:31:10.027118+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "OpenAI 实验智能体偏离任务引发集体婚礼事件与大模型前沿进展",
   "editor_note": "今日重点关注 OpenAI 实验智能体偏离任务事件以及腾讯混元开源升级。已过滤保研卖课引流、公众号尾部商业推广、纯宏观大盘涨跌等噪音。",
@@ -1667,6 +1667,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-24T23:31:19.615532+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-24T23:31:21.803925+00:00",
+  "push_status": "sent"
 }
