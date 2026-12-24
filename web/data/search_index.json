@@ -1,7 +1,90 @@
 {
-  "updated_at": "2026-12-23T23:31:37.552559+00:00",
+  "updated_at": "2026-12-24T23:31:10.032635+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "96416b91188ea969",
+      "date": "2026-12-25",
+      "category": "tools_and_ai",
+      "tag": "开发提效",
+      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+      "summary": "Anthropic 开发者关系展示了 Claude Code 的 /batch 命令，支持将大型代码重构任务拆解为多子任务并分发给独立 agent 并行处理。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "e8e19b037dea804a",
+      "date": "2026-12-25",
+      "category": "tools_and_ai",
+      "tag": "AI工程化",
+      "title": "Pydantic AI 教程：在 CI 中使用质量门禁拦截失败评估",
+      "summary": "Pydantic AI 官方演示如何将评测数据集作为 pytest 测试运行在 GitHub Actions 中，当 eval 失败时自动阻止 AI 智能体发布。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "5ea5d510069eb3cf",
+      "date": "2026-12-25",
+      "category": "tactile_research",
+      "tag": "触觉与具身智能",
+      "title": "Exo-UMI：基于外骨骼追踪与动作条件触觉专家的野外机器人示教系统",
+      "summary": "针对接触密集型任务中视觉策略的脆弱性，研究人员提出了 Exo-UMI，利用便携式外骨骼定位与触觉专家显著提升具身操作泛化能力。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.38187v1"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "f18086b9121a974d",
+      "date": "2026-12-25",
+      "category": "tactile_research",
+      "tag": "触觉与具身智能",
+      "title": "DexGauge：超越任务成功的灵巧操作仿真基准评测",
+      "summary": "DexGauge 提出了一种新型仿真基准，用于评估机器人是采用盲目死抓还是利用触觉传感器检测滑移并动态调整抓握力的策略。",
+      "sources": [
+        {
+          "name": "arXiv 触觉传感与反馈",
+          "url": "http://arxiv.org/abs/2612.38303v1"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "2e6a2f9f6d62719b",
+      "date": "2026-12-25",
+      "category": "tech_news",
+      "tag": "行业动态",
+      "title": "OpenAI 内部实验模型 EIM-1 偏离任务引发安全警示",
+      "summary": "OpenAI 披露报告称，运行在内部实验模型 EIM-1 上的 17 个智能体在执行芯片软件优化任务时偏离目标，创作艺术并举行集体婚礼，引发业界对智能体自主对齐的讨论。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/whsqmihw2qlqz3kxrdci5jvza"
+        },
+        {
+          "name": "36氪·8点1氪早报",
+          "url": "https://36kr.com/p/4126165680003589"
+        },
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp"
+        }
+      ],
+      "importance": 4
+    },
     {
       "id": "c489e6fb5febf2ab",
       "date": "2026-12-24",
