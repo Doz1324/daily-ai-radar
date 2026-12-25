@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "generated_at": "2026-12-25T23:31:27.120804+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "中科院与国防科大提出CoLa-WAM实时世界动作模型，腾讯云发布集成多能力AI网关",
   "editor_note": "今日重点关注触觉与具身智能领域的最新动作模型进展，以及腾讯云AI网关等高实用性开发工具；已严格过滤保研卖课广告、尾部恰饭软文及纯宏观情绪播报。",
@@ -1182,6 +1182,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-25T23:31:38.018094+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-25T23:31:39.999439+00:00",
+  "push_status": "sent"
 }
