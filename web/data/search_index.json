@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-24T23:31:21.817170+00:00",
+  "updated_at": "2026-12-25T23:31:27.125045+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "4f14f92a211c35f8",
+      "date": "2026-12-26",
+      "category": "tools_and_ai",
+      "tag": "高效开发",
+      "title": "腾讯云 AI 网关新版本发布：打通模型、MCP 与 Agent 三大网关",
+      "summary": "腾讯云于12月23日面向全球发布AI网关新版本，集成模型网关、MCP网关和Agent网关三大核心能力，并推出配套的AI注册中心，将微服务治理经验延伸至大模型与智能体时代。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247973285&sn=3fb554a7f829fb834c5d4b34bf5188df"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "d2a7a092fdfe6639",
+      "date": "2026-12-26",
+      "category": "tools_and_ai",
+      "tag": "大模型API",
+      "title": "Moonshot 首个 Flash 模型 Kimi K3.2 Flash 上线 OpenRouter",
+      "summary": "月之暗面的 Kimi K3.2 Flash 正式上线 OpenRouter，主打快速与低成本，面向编码、推理和智能体任务，支持 1M 上下文及原生图像视频输入。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "88e5706462ec97c5",
+      "date": "2026-12-26",
+      "category": "tactile_research",
+      "tag": "具身智能动作",
+      "title": "中科院与国防科大提出 CoLa-WAM：实现 60Hz 实时闭环控制的世界动作模型",
+      "summary": "中科院工业人工智能研究所徐凯研究员团队联合国防科技大学等单位推出 CoLa-WAM，通过将密集视觉特征压缩至紧凑隐空间，成功将世界动作模型的推理速度提升至 0.5B 模型 60Hz 真实双臂操作水平。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651083111&sn=fa9090d260c954563693543a4dc86a88"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "b8b69127cde93de0",
+      "date": "2026-12-26",
+      "category": "tactile_research",
+      "tag": "开源具身控制",
+      "title": "潜界开源 Versal：利用开源数据打穿具身预训练，打造听话的动作接口",
+      "summary": "针对依赖云端闭源模型带来的延迟与迭代受限问题，潜界开源了 Versal 具身预训练系统，为 Agent 提供通用且可本地部署的物理动作接口。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651083111&sn=9a4f99eed8d2ac62d4711199560d7d8b"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "cf08a34a776d1af5",
+      "date": "2026-12-26",
+      "category": "tech_news",
+      "tag": "即时配送",
+      "title": "美团、淘宝闪购全面取消超时罚款，并试点红灯停表功能",
+      "summary": "美团和淘宝闪购近期宣布全面取消一刀切的超时罚款处罚，并试点红灯停表功能，将红灯等待时间计入配送时长，以缓解骑手安全压力。",
+      "sources": [
+        {
+          "name": "差评君",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA%3D%3D&idx=1&mid=2654716582&sn=35da1f6b0a81a94984906ac9ea4c37a3"
+        }
+      ],
+      "importance": 3
+    },
     {
       "id": "96416b91188ea969",
       "date": "2026-12-25",
