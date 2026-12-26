@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "generated_at": "2026-12-26T23:31:13.542127+00:00",
-  "daily_pushed": false,
+  "daily_pushed": true,
   "provider": "Gemini (gemini-3.5-flash-lite)",
   "headline": "字节等发布VTA机器人模型，AI自主科研与Agent开发工具迎密集更新",
   "editor_note": "今日重点关注字节与清华等提出的VTA机器人泛化模型，以及Claude Code与Agent生态的系列实用开发技巧。已过滤大量AI行业融资播报、商业盲盒及与工科科研无关的泛科技新闻噪音。",
@@ -1261,6 +1261,6 @@
       "curated": false
     }
   ],
-  "updated_at": "2026-12-26T23:31:21.548194+00:00",
-  "push_status": "pending"
+  "updated_at": "2026-12-26T23:31:24.010062+00:00",
+  "push_status": "sent"
 }

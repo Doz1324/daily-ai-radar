@@ -1,20 +1,20 @@
-<!-- Summary: 12-26 早报｜精选 5 条 -->
+<!-- Summary: 12-27 早报｜精选 5 条 -->
 
-## 12-26 AI 与科研早报
+## 12-27 AI 与科研早报
 信源在线 20/21
 未能读取：Nature 传感器与生物传感
 
-**1. [中科院、国防科大联合提出 CoLa-WAM 60Hz实时世界动作模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651083111&sn=fa9090d260c954563693543a4dc86a88)**
-- 发生了什么：从中科院和国防科大联合提出的 CoLa-WAM 模型来看，它通过将密集特征转化为紧凑隐空间，实现了 60Hz 的实时世界动作生成。
-- 为什么值得看：对从事视触觉与具身操作研究的同学极具参考价值，为解决机器人高频闭环控制延迟问题提供了新方案。
+**1. [字节Seed与清华等提出VTA模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651083275&sn=bf06d80d3ec0b5dbb4dd6f37e858939f)**
+- 发生了什么：仅用20小时机器人数据，便实现了未见任务的强泛化与细粒度指令跟随。
+- 为什么值得看：对从事触觉传感与具身智能的课题组极具参考价值，展示了高效的数据复用与泛化方案。
 
-**2. [腾讯云 AI 网关新版本发布：集成模型、MCP 与 Agent 三大网关](https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247973285&sn=3fb554a7f829fb834c5d4b34bf5188df)**
-- 发生了什么：腾讯云正式发布集成模型、MCP 和 Agent 网关的全新版本，并推出配套的 AI 注册中心。
-- 为什么值得看：能够帮助我们在搭建智能体和多模态控制系统时，高效实现服务发现与流量调度，提升多模型联调效率。
+**2. [Addy Osmani 分享 Claude Code 12条高级技巧](https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9)**
+- 发生了什么：提供了让 Claude Code 承接更大复杂任务的 12 条工程实践与可复用提示词。
+- 为什么值得看：能直接提升日常编写科研代码、处理复杂数据流和调试硬件上位机程序的效率。
 
-**3. [潜界开源 Versal：打穿具身预训练的通用动作接口](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=1&mid=2651083111&sn=9a4f99eed8d2ac62d4711199560d7d8b)**
-- 发生了什么：潜界基于开源数据推出了 Versal 具身预训练动作模型，旨在为 Agent 提供通用的物理动作接口。
-- 为什么值得看：有助于摆脱对闭源云端大模型的依赖，实现端侧低延迟、高稳定的机器人操作控制。
+**3. [开源 Python 安全沙箱 Monty](https://github.com/pydantic/monty)**
+- 发生了什么：由 Pydantic 团队使用 Rust 编写的安全 Python 沙箱，专为 AI 生成的代码设计。
+- 为什么值得看：摆脱了传统容器沙箱的高延迟与高成本，适合用于测试和运行大模型生成的自动化控制脚本。
 
-精选 5 条 · 全网速览 60 条
-[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-26)
+精选 5 条 · 全网速览 65 条
+[打开今日日报](https://Doz1324.github.io/daily-ai-radar/?date=2026-12-27)
