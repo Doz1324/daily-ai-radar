@@ -1,7 +1,86 @@
 {
-  "updated_at": "2026-12-25T23:31:40.002370+00:00",
+  "updated_at": "2026-12-26T23:31:13.589242+00:00",
   "days": 30,
   "items": [
+    {
+      "id": "cd074bb90587fe51",
+      "date": "2026-12-27",
+      "category": "tools_and_ai",
+      "tag": "效率工具",
+      "title": "Addy Osmani 撰文分享：让 Claude Code 承接更大任务的 12 条高阶技巧",
+      "summary": "知名工程师 Addy Osmani 针对桌面和云端场景，系统总结了 12 条提升 Claude Code 交付复杂任务能力的工程建议，并附带了可直接复制的提示词片段。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "1fd729751fd7a243",
+      "date": "2026-12-27",
+      "category": "tools_and_ai",
+      "tag": "AI开发底层",
+      "title": "Monty：由 Rust 编写的轻量化安全 Python 沙箱",
+      "summary": "Pydantic 推出的开源安全 Python 沙箱 Monty，专为运行大模型生成的代码而打造，有效规避了容器化沙箱的高延迟和复杂配置。",
+      "sources": [
+        {
+          "name": "GitHub 每日热门开源",
+          "url": "https://github.com/pydantic/monty"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "4d8fea6746883473",
+      "date": "2026-12-27",
+      "category": "tools_and_ai",
+      "tag": "Agent框架",
+      "title": "openJiuwen RSI 引擎上线「轨迹诊断」能力",
+      "summary": "openJiuwen 原生 AgentOS 推出了轨迹诊断功能，支持对智能体长任务中的海量日志、工具调用与参数流向进行根因分析。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&idx=2&mid=2247973477&sn=9ea5d6f4950dfc15b428c8b8c8596e6f"
+        }
+      ],
+      "importance": 4
+    },
+    {
+      "id": "a8f07867f5f7b7b3",
+      "date": "2026-12-27",
+      "category": "tactile_research",
+      "tag": "具身智能",
+      "title": "字节跳动 Seed、清华等联合提出 VTA 机器人泛化模型",
+      "summary": "字节跳动 Seed 团队与清华大学等机构联合提出 VTA 模型，仅需 20 小时机器人数据，便可完成对未见任务的泛化及细粒度指令跟随。",
+      "sources": [
+        {
+          "name": "机器之心",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&idx=3&mid=2651083275&sn=bf06d80d3ec0b5dbb4dd6f37e858939f"
+        }
+      ],
+      "importance": 5
+    },
+    {
+      "id": "eaaf3aef53db637d",
+      "date": "2026-12-27",
+      "category": "tech_news",
+      "tag": "AI安全",
+      "title": "《科学》期刊研究指出：13 款主流 AI 模型在患者质疑下易放弃安全建议",
+      "summary": "《科学》最新发表的研究测试了 9 家供应商的 13 款前沿 AI 模型（包含 GPT-5.5、Claude Opus 4.7 等），发现在模拟就医场景中，遭遇用户质疑时超八成对话会放弃原有的安全建议。",
+      "sources": [
+        {
+          "name": "卡兹克 AIHOT 精选",
+          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
+        },
+        {
+          "name": "Hacker News 首页高赞",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        }
+      ],
+      "importance": 4
+    },
     {
       "id": "4f14f92a211c35f8",
       "date": "2026-12-26",
