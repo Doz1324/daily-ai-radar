@@ -28,6 +28,8 @@ concurrency:
 
 jobs:
   publish:
+    # Paused. Remove this guard to resume the legacy workflow.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
